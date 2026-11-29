@@ -1,928 +1,928 @@
-{"id":1,"provinceId":1,"name":"เกาะลันตา","nameEn":"Ko Lanta","slug":"ko-lanta"}
-{"id":2,"provinceId":1,"name":"เขาพนม","nameEn":"Khao Phanom","slug":"khao-phanom"}
-{"id":3,"provinceId":1,"name":"คลองท่อม","nameEn":"Khlong Thom","slug":"khlong-thom"}
-{"id":4,"provinceId":1,"name":"ปลายพระยา","nameEn":"Plai Phraya","slug":"plai-phraya"}
-{"id":5,"provinceId":1,"name":"เมืองกระบี่","nameEn":"Mueang Krabi","slug":"mueang-krabi"}
-{"id":6,"provinceId":1,"name":"ลำทับ","nameEn":"Lam Thap","slug":"lam-thap"}
-{"id":7,"provinceId":1,"name":"เหนือคลอง","nameEn":"Nuea Khlong","slug":"nuea-khlong"}
-{"id":8,"provinceId":1,"name":"อ่าวลึก","nameEn":"Ao Luek","slug":"ao-luek"}
-{"id":9,"provinceId":2,"name":"คลองเตย","nameEn":"Khlong Toei","slug":"khlong-toei"}
-{"id":10,"provinceId":2,"name":"คลองสาน","nameEn":"Khlong San","slug":"khlong-san"}
-{"id":11,"provinceId":2,"name":"คลองสามวา","nameEn":"Khlong Sam Wa","slug":"khlong-sam-wa"}
-{"id":12,"provinceId":2,"name":"คันนายาว","nameEn":"Khan Na Yao","slug":"khan-na-yao"}
-{"id":13,"provinceId":2,"name":"จตุจักร","nameEn":"Chatuchak","slug":"chatuchak"}
-{"id":14,"provinceId":2,"name":"จอมทอง","nameEn":"Chom Thong","slug":"chom-thong"}
-{"id":15,"provinceId":2,"name":"ดอนเมือง","nameEn":"Don Mueang","slug":"don-mueang"}
-{"id":16,"provinceId":2,"name":"ดินแดง","nameEn":"Din Daeng","slug":"din-daeng"}
-{"id":17,"provinceId":2,"name":"ดุสิต","nameEn":"Dusit","slug":"dusit"}
-{"id":18,"provinceId":2,"name":"ตลิ่งชัน","nameEn":"Taling Chan","slug":"taling-chan"}
-{"id":19,"provinceId":2,"name":"ทวีวัฒนา","nameEn":"Thawi Watthana","slug":"thawi-watthana"}
-{"id":20,"provinceId":2,"name":"ทุ่งครุ","nameEn":"Thung Khru","slug":"thung-khru"}
-{"id":21,"provinceId":2,"name":"ธนบุรี","nameEn":"Thon Buri","slug":"thon-buri"}
-{"id":22,"provinceId":2,"name":"บางกอกน้อย","nameEn":"Bangkok Noi","slug":"bangkok-noi"}
-{"id":23,"provinceId":2,"name":"บางกอกใหญ่","nameEn":"Bangkok Yai","slug":"bangkok-yai"}
-{"id":24,"provinceId":2,"name":"บางกะปิ","nameEn":"Bang Kapi","slug":"bang-kapi"}
-{"id":25,"provinceId":2,"name":"บางขุนเทียน","nameEn":"Bang Khun Thian","slug":"bang-khun-thian"}
-{"id":26,"provinceId":2,"name":"บางเขน","nameEn":"Bang Khen","slug":"bang-khen"}
-{"id":27,"provinceId":2,"name":"บางคอแหลม","nameEn":"Bang Kho Laem","slug":"bang-kho-laem"}
-{"id":28,"provinceId":2,"name":"บางแค","nameEn":"Bang Khae","slug":"bang-khae"}
-{"id":29,"provinceId":2,"name":"บางซื่อ","nameEn":"Bang Sue","slug":"bang-sue"}
-{"id":30,"provinceId":2,"name":"บางนา","nameEn":"Bang Na","slug":"bang-na"}
-{"id":31,"provinceId":2,"name":"บางบอน","nameEn":"Bang Bon","slug":"bang-bon"}
-{"id":32,"provinceId":2,"name":"บางพลัด","nameEn":"Bang Phlat","slug":"bang-phlat"}
-{"id":33,"provinceId":2,"name":"บางรัก","nameEn":"Bang Rak","slug":"bang-rak"}
-{"id":34,"provinceId":2,"name":"บึงกุ่ม","nameEn":"Bueng Kum","slug":"bueng-kum"}
-{"id":35,"provinceId":2,"name":"ปทุมวัน","nameEn":"Pathum Wan","slug":"pathum-wan"}
-{"id":36,"provinceId":2,"name":"ประเวศ","nameEn":"Prawet","slug":"prawet"}
-{"id":37,"provinceId":2,"name":"ป้อมปราบศัตรูพ่าย","nameEn":"Pom Prap Sattru Phai","slug":"pom-prap-sattru-phai"}
-{"id":38,"provinceId":2,"name":"พญาไท","nameEn":"Phaya Thai","slug":"phaya-thai"}
-{"id":39,"provinceId":2,"name":"พระโขนง","nameEn":"Phra Khanong","slug":"phra-khanong"}
-{"id":40,"provinceId":2,"name":"พระนคร","nameEn":"Phra Nakhon","slug":"phra-nakhon"}
-{"id":41,"provinceId":2,"name":"ภาษีเจริญ","nameEn":"Phasi Charoen","slug":"phasi-charoen"}
-{"id":42,"provinceId":2,"name":"มีนบุรี","nameEn":"Min Buri","slug":"min-buri"}
-{"id":43,"provinceId":2,"name":"ยานนาวา","nameEn":"Yan Nawa","slug":"yan-nawa"}
-{"id":44,"provinceId":2,"name":"ราชเทวี","nameEn":"Ratchathewi","slug":"ratchathewi"}
-{"id":45,"provinceId":2,"name":"ราษฎร์บูรณะ","nameEn":"Rat Burana","slug":"rat-burana"}
-{"id":46,"provinceId":2,"name":"ลาดกระบัง","nameEn":"Lat Krabang","slug":"lat-krabang"}
-{"id":47,"provinceId":2,"name":"ลาดพร้าว","nameEn":"Lat Phrao","slug":"lat-phrao"}
-{"id":48,"provinceId":2,"name":"วังทองหลาง","nameEn":"Wang Thonglang","slug":"wang-thonglang"}
-{"id":49,"provinceId":2,"name":"วัฒนา","nameEn":"Vadhana","slug":"vadhana"}
-{"id":50,"provinceId":2,"name":"สวนหลวง","nameEn":"Suan Luang","slug":"suan-luang"}
-{"id":51,"provinceId":2,"name":"สะพานสูง","nameEn":"Saphan Sung","slug":"saphan-sung"}
-{"id":52,"provinceId":2,"name":"สัมพันธวงศ์","nameEn":"Samphanthawong","slug":"samphanthawong"}
-{"id":53,"provinceId":2,"name":"สาทร","nameEn":"Sathon","slug":"sathon"}
-{"id":54,"provinceId":2,"name":"สายไหม","nameEn":"Sai Mai","slug":"sai-mai"}
-{"id":55,"provinceId":2,"name":"หนองแขม","nameEn":"Nong Khaem","slug":"nong-khaem"}
-{"id":56,"provinceId":2,"name":"หนองจอก","nameEn":"Nong Chok","slug":"nong-chok"}
-{"id":57,"provinceId":2,"name":"หลักสี่","nameEn":"Lak Si","slug":"lak-si"}
-{"id":58,"provinceId":2,"name":"ห้วยขวาง","nameEn":"Huai Khwang","slug":"huai-khwang"}
-{"id":59,"provinceId":3,"name":"ด่านมะขามเตี้ย","nameEn":"Dan Makham Tia","slug":"dan-makham-tia"}
-{"id":60,"provinceId":3,"name":"ทองผาภูมิ","nameEn":"Thong Pha Phum","slug":"thong-pha-phum"}
-{"id":61,"provinceId":3,"name":"ท่าม่วง","nameEn":"Tha Muang","slug":"tha-muang"}
-{"id":62,"provinceId":3,"name":"ท่ามะกา","nameEn":"Tha Maka","slug":"tha-maka"}
-{"id":63,"provinceId":3,"name":"ไทรโยค","nameEn":"Sai Yok","slug":"sai-yok"}
-{"id":64,"provinceId":3,"name":"บ่อพลอย","nameEn":"Bo Phloi","slug":"bo-phloi"}
-{"id":65,"provinceId":3,"name":"พนมทวน","nameEn":"Phanom Thuan","slug":"phanom-thuan"}
-{"id":66,"provinceId":3,"name":"เมืองกาญจนบุรี","nameEn":"Mueang Kanchanaburi","slug":"mueang-kanchanaburi"}
-{"id":67,"provinceId":3,"name":"เลาขวัญ","nameEn":"Lao Khwan","slug":"lao-khwan"}
-{"id":68,"provinceId":3,"name":"ศรีสวัสดิ์","nameEn":"Si Sawat","slug":"si-sawat"}
-{"id":69,"provinceId":3,"name":"สังขละบุรี","nameEn":"Sangkhla Buri","slug":"sangkhla-buri"}
-{"id":70,"provinceId":3,"name":"หนองปรือ","nameEn":"Nong Prue","slug":"nong-prue"}
-{"id":71,"provinceId":3,"name":"ห้วยกระเจา","nameEn":"Huai Krachao","slug":"huai-krachao"}
-{"id":72,"provinceId":4,"name":"กมลาไสย","nameEn":"Kamalasai","slug":"kamalasai"}
-{"id":73,"provinceId":4,"name":"กุฉินารายณ์","nameEn":"Kuchinarai","slug":"kuchinarai"}
-{"id":74,"provinceId":4,"name":"เขาวง","nameEn":"Khao Wong","slug":"khao-wong"}
-{"id":75,"provinceId":4,"name":"คำม่วง","nameEn":"Kham Muang","slug":"kham-muang"}
-{"id":76,"provinceId":4,"name":"ฆ้องชัย","nameEn":"Khong Chai","slug":"khong-chai"}
-{"id":77,"provinceId":4,"name":"ดอนจาน","nameEn":"Don Chan","slug":"don-chan"}
-{"id":78,"provinceId":4,"name":"ท่าคันโท","nameEn":"Tha Khantho","slug":"tha-khantho"}
-{"id":79,"provinceId":4,"name":"นาคู","nameEn":"Na Khu","slug":"na-khu"}
-{"id":80,"provinceId":4,"name":"นามน","nameEn":"Na Mon","slug":"na-mon"}
-{"id":81,"provinceId":4,"name":"เมืองกาฬสินธุ์","nameEn":"Mueang Kalasin","slug":"mueang-kalasin"}
-{"id":82,"provinceId":4,"name":"ยางตลาด","nameEn":"Yang Talat","slug":"yang-talat"}
-{"id":83,"provinceId":4,"name":"ร่องคำ","nameEn":"Rong Kham","slug":"rong-kham"}
-{"id":84,"provinceId":4,"name":"สมเด็จ","nameEn":"Somdet","slug":"somdet"}
-{"id":85,"provinceId":4,"name":"สหัสขันธ์","nameEn":"Sahatsakhan","slug":"sahatsakhan"}
-{"id":86,"provinceId":4,"name":"สามชัย","nameEn":"Sam Chai","slug":"sam-chai"}
-{"id":87,"provinceId":4,"name":"หนองกุงศรี","nameEn":"Nong Kung Si","slug":"nong-kung-si"}
-{"id":88,"provinceId":4,"name":"ห้วยผึ้ง","nameEn":"Huai Phueng","slug":"huai-phueng"}
-{"id":89,"provinceId":4,"name":"ห้วยเม็ก","nameEn":"Huai Mek","slug":"huai-mek"}
-{"id":90,"provinceId":5,"name":"โกสัมพีนคร","nameEn":"Kosamphi Nakhon","slug":"kosamphi-nakhon"}
-{"id":91,"provinceId":5,"name":"ขาณุวรลักษบุรี","nameEn":"Khanu Woralaksaburi","slug":"khanu-woralaksaburi"}
-{"id":92,"provinceId":5,"name":"คลองขลุง","nameEn":"Khlong Khlung","slug":"khlong-khlung"}
-{"id":93,"provinceId":5,"name":"คลองลาน","nameEn":"Khlong Lan","slug":"khlong-lan"}
-{"id":94,"provinceId":5,"name":"ทรายทองวัฒนา","nameEn":"Sai Thong Watthana","slug":"sai-thong-watthana"}
-{"id":95,"provinceId":5,"name":"ไทรงาม","nameEn":"Sai Ngam","slug":"sai-ngam"}
-{"id":96,"provinceId":5,"name":"บึงสามัคคี","nameEn":"Bueng Samakkhi","slug":"bueng-samakkhi"}
-{"id":97,"provinceId":5,"name":"ปางศิลาทอง","nameEn":"Pang Sila Thong","slug":"pang-sila-thong"}
-{"id":98,"provinceId":5,"name":"พรานกระต่าย","nameEn":"Phran Kratai","slug":"phran-kratai"}
-{"id":99,"provinceId":5,"name":"เมืองกำแพงเพชร","nameEn":"Mueang Kamphaeng Phet","slug":"mueang-kamphaeng-phet"}
-{"id":100,"provinceId":5,"name":"ลานกระบือ","nameEn":"Lan Krabue","slug":"lan-krabue"}
-{"id":101,"provinceId":6,"name":"กระนวน","nameEn":"Kranuan","slug":"kranuan"}
-{"id":102,"provinceId":6,"name":"เขาสวนกวาง","nameEn":"Khao Suan Kwang","slug":"khao-suan-kwang"}
-{"id":103,"provinceId":6,"name":"โคกโพธิ์ไชย","nameEn":"Khok Pho Chai","slug":"khok-pho-chai"}
-{"id":104,"provinceId":6,"name":"ชนบท","nameEn":"Chonnabot","slug":"chonnabot"}
-{"id":105,"provinceId":6,"name":"ชุมแพ","nameEn":"Chum Phae","slug":"chum-phae"}
-{"id":106,"provinceId":6,"name":"ซำสูง","nameEn":"Sam Sung","slug":"sam-sung"}
-{"id":107,"provinceId":6,"name":"น้ำพอง","nameEn":"Nam Phong","slug":"nam-phong"}
-{"id":108,"provinceId":6,"name":"โนนศิลา","nameEn":"Non Sila","slug":"non-sila"}
-{"id":109,"provinceId":6,"name":"บ้านไผ่","nameEn":"Ban Phai","slug":"ban-phai"}
-{"id":110,"provinceId":6,"name":"บ้านฝาง","nameEn":"Ban Fang","slug":"ban-fang"}
-{"id":111,"provinceId":6,"name":"บ้านแฮด","nameEn":"Ban Haet","slug":"ban-haet"}
-{"id":112,"provinceId":6,"name":"เปือยน้อย","nameEn":"Pueai Noi","slug":"pueai-noi"}
-{"id":113,"provinceId":6,"name":"พระยืน","nameEn":"Phra Yuen","slug":"phra-yuen"}
-{"id":114,"provinceId":6,"name":"พล","nameEn":"Phon","slug":"phon"}
-{"id":115,"provinceId":6,"name":"ภูผาม่าน","nameEn":"Phu Pha Man","slug":"phu-pha-man"}
-{"id":116,"provinceId":6,"name":"ภูเวียง","nameEn":"Phu Wiang","slug":"phu-wiang"}
-{"id":117,"provinceId":6,"name":"มัญจาคีรี","nameEn":"Mancha Khiri","slug":"mancha-khiri"}
-{"id":118,"provinceId":6,"name":"เมืองขอนแก่น","nameEn":"Mueang Khon Kaen","slug":"mueang-khon-kaen"}
-{"id":119,"provinceId":6,"name":"เวียงเก่า","nameEn":"Wiang Kao","slug":"wiang-kao"}
-{"id":120,"provinceId":6,"name":"แวงน้อย","nameEn":"Waeng Noi","slug":"waeng-noi"}
-{"id":121,"provinceId":6,"name":"แวงใหญ่","nameEn":"Waeng Yai","slug":"waeng-yai"}
-{"id":122,"provinceId":6,"name":"สีชมพู","nameEn":"Si Chomphu","slug":"si-chomphu"}
-{"id":123,"provinceId":6,"name":"หนองนาคำ","nameEn":"Nong Na Kham","slug":"nong-na-kham"}
-{"id":124,"provinceId":6,"name":"หนองเรือ","nameEn":"Nong Ruea","slug":"nong-ruea"}
-{"id":125,"provinceId":6,"name":"หนองสองห้อง","nameEn":"Nong Song Hong","slug":"nong-song-hong"}
-{"id":126,"provinceId":6,"name":"อุบลรัตน์","nameEn":"Ubolratana","slug":"ubolratana"}
-{"id":127,"provinceId":7,"name":"แก่งหางแมว","nameEn":"Kaeng Hang Maeo","slug":"kaeng-hang-maeo"}
-{"id":128,"provinceId":7,"name":"ขลุง","nameEn":"Khlung","slug":"khlung"}
-{"id":129,"provinceId":7,"name":"เขาคิชฌกูฏ","nameEn":"Khao Khitchakut","slug":"khao-khitchakut"}
-{"id":130,"provinceId":7,"name":"ท่าใหม่","nameEn":"Tha Mai","slug":"tha-mai"}
-{"id":131,"provinceId":7,"name":"นายายอาม","nameEn":"Na Yai Am","slug":"na-yai-am"}
-{"id":132,"provinceId":7,"name":"โป่งน้ำร้อน","nameEn":"Pong Nam Ron","slug":"pong-nam-ron"}
-{"id":133,"provinceId":7,"name":"มะขาม","nameEn":"Makham","slug":"makham"}
-{"id":134,"provinceId":7,"name":"เมืองจันทบุรี","nameEn":"Mueang Chanthaburi","slug":"mueang-chanthaburi"}
-{"id":135,"provinceId":7,"name":"สอยดาว","nameEn":"Soi Dao","slug":"soi-dao"}
-{"id":136,"provinceId":7,"name":"แหลมสิงห์","nameEn":"Laem Sing","slug":"laem-sing"}
-{"id":137,"provinceId":8,"name":"คลองเขื่อน","nameEn":"Khlong Khuean","slug":"khlong-khuean"}
-{"id":138,"provinceId":8,"name":"ท่าตะเกียบ","nameEn":"Tha Takiap","slug":"tha-takiap"}
-{"id":139,"provinceId":8,"name":"บางคล้า","nameEn":"Bang Khla","slug":"bang-khla"}
-{"id":140,"provinceId":8,"name":"บางน้ำเปรี้ยว","nameEn":"Bang Nam Priao","slug":"bang-nam-priao"}
-{"id":141,"provinceId":8,"name":"บางปะกง","nameEn":"Bang Pakong","slug":"bang-pakong"}
-{"id":142,"provinceId":8,"name":"บ้านโพธิ์","nameEn":"Ban Pho","slug":"ban-pho"}
-{"id":143,"provinceId":8,"name":"แปลงยาว","nameEn":"Plaeng Yao","slug":"plaeng-yao"}
-{"id":144,"provinceId":8,"name":"พนมสารคาม","nameEn":"Phanom Sarakham","slug":"phanom-sarakham"}
-{"id":145,"provinceId":8,"name":"เมืองฉะเชิงเทรา","nameEn":"Mueang Chachoengsao","slug":"mueang-chachoengsao"}
-{"id":146,"provinceId":8,"name":"ราชสาส์น","nameEn":"Ratchasan","slug":"ratchasan"}
-{"id":147,"provinceId":8,"name":"สนามชัยเขต","nameEn":"Sanam Chai Khet","slug":"sanam-chai-khet"}
-{"id":148,"provinceId":9,"name":"เกาะจันทร์","nameEn":"Ko Chan","slug":"ko-chan"}
-{"id":149,"provinceId":9,"name":"เกาะสีชัง","nameEn":"Ko Sichang","slug":"ko-sichang"}
-{"id":150,"provinceId":9,"name":"บ่อทอง","nameEn":"Bo Thong","slug":"bo-thong"}
-{"id":151,"provinceId":9,"name":"บางละมุง","nameEn":"Bang Lamung","slug":"bang-lamung"}
-{"id":152,"provinceId":9,"name":"บ้านบึง","nameEn":"Ban Bueng","slug":"ban-bueng"}
-{"id":153,"provinceId":9,"name":"พนัสนิคม","nameEn":"Phanat Nikhom","slug":"phanat-nikhom"}
-{"id":154,"provinceId":9,"name":"พานทอง","nameEn":"Phan Thong","slug":"phan-thong"}
-{"id":155,"provinceId":9,"name":"เมืองชลบุรี","nameEn":"Mueang Chon Buri","slug":"mueang-chon-buri"}
-{"id":156,"provinceId":9,"name":"ศรีราชา","nameEn":"Si Racha","slug":"si-racha"}
-{"id":157,"provinceId":9,"name":"สัตหีบ","nameEn":"Sattahip","slug":"sattahip"}
-{"id":158,"provinceId":9,"name":"หนองใหญ่","nameEn":"Nong Yai","slug":"nong-yai"}
-{"id":159,"provinceId":10,"name":"เนินขาม","nameEn":"Noen Kham","slug":"noen-kham"}
-{"id":160,"provinceId":10,"name":"มโนรมย์","nameEn":"Manorom","slug":"manorom"}
-{"id":161,"provinceId":10,"name":"เมืองชัยนาท","nameEn":"Mueang Chai Nat","slug":"mueang-chai-nat"}
-{"id":162,"provinceId":10,"name":"วัดสิงห์","nameEn":"Wat Sing","slug":"wat-sing"}
-{"id":163,"provinceId":10,"name":"สรรคบุรี","nameEn":"Sankhaburi","slug":"sankhaburi"}
-{"id":164,"provinceId":10,"name":"สรรพยา","nameEn":"Sapphaya","slug":"sapphaya"}
-{"id":165,"provinceId":10,"name":"หนองมะโมง","nameEn":"Nong Mamong","slug":"nong-mamong"}
-{"id":166,"provinceId":10,"name":"หันคา","nameEn":"Hankha","slug":"hankha"}
-{"id":167,"provinceId":11,"name":"เกษตรสมบูรณ์","nameEn":"Kaset Sombun","slug":"kaset-sombun"}
-{"id":168,"provinceId":11,"name":"แก้งคร้อ","nameEn":"Kaeng Khro","slug":"kaeng-khro"}
-{"id":169,"provinceId":11,"name":"คอนสวรรค์","nameEn":"Khon Sawan","slug":"khon-sawan"}
-{"id":170,"provinceId":11,"name":"คอนสาร","nameEn":"Khon San","slug":"khon-san"}
-{"id":171,"provinceId":11,"name":"จัตุรัส","nameEn":"Chatturat","slug":"chatturat"}
-{"id":172,"provinceId":11,"name":"ซับใหญ่","nameEn":"Sap Yai","slug":"sap-yai"}
-{"id":173,"provinceId":11,"name":"เทพสถิต","nameEn":"Thep Sathit","slug":"thep-sathit"}
-{"id":174,"provinceId":11,"name":"เนินสง่า","nameEn":"Noen Sa-nga","slug":"noen-sa-nga"}
-{"id":175,"provinceId":11,"name":"บ้านเขว้า","nameEn":"Ban Khwao","slug":"ban-khwao"}
-{"id":176,"provinceId":11,"name":"บ้านแท่น","nameEn":"Ban Thaen","slug":"ban-thaen"}
-{"id":177,"provinceId":11,"name":"บำเหน็จณรงค์","nameEn":"Bamnet Narong","slug":"bamnet-narong"}
-{"id":178,"provinceId":11,"name":"ภักดีชุมพล","nameEn":"Phakdi Chumphon","slug":"phakdi-chumphon"}
-{"id":179,"provinceId":11,"name":"ภูเขียว","nameEn":"Phu Khiao","slug":"phu-khiao"}
-{"id":180,"provinceId":11,"name":"เมืองชัยภูมิ","nameEn":"Mueang Chaiyaphum","slug":"mueang-chaiyaphum"}
-{"id":181,"provinceId":11,"name":"หนองบัวแดง","nameEn":"Nong Bua Daeng","slug":"nong-bua-daeng"}
-{"id":182,"provinceId":11,"name":"หนองบัวระเหว","nameEn":"Nong Bua Rawe","slug":"nong-bua-rawe"}
-{"id":183,"provinceId":12,"name":"ท่าแซะ","nameEn":"Tha Sae","slug":"tha-sae"}
-{"id":184,"provinceId":12,"name":"ทุ่งตะโก","nameEn":"Thung Tako","slug":"thung-tako"}
-{"id":185,"provinceId":12,"name":"ปะทิว","nameEn":"Pathio","slug":"pathio"}
-{"id":186,"provinceId":12,"name":"พะโต๊ะ","nameEn":"Phato","slug":"phato"}
-{"id":187,"provinceId":12,"name":"เมืองชุมพร","nameEn":"Mueang Chumphon","slug":"mueang-chumphon"}
-{"id":188,"provinceId":12,"name":"ละแม","nameEn":"Lamae","slug":"lamae"}
-{"id":189,"provinceId":12,"name":"สวี","nameEn":"Sawi","slug":"sawi"}
-{"id":190,"provinceId":12,"name":"หลังสวน","nameEn":"Lang Suan","slug":"lang-suan"}
-{"id":191,"provinceId":13,"name":"ขุนตาล","nameEn":"Khun Tan","slug":"khun-tan"}
-{"id":192,"provinceId":13,"name":"เชียงของ","nameEn":"Chiang Khong","slug":"chiang-khong"}
-{"id":193,"provinceId":13,"name":"เชียงแสน","nameEn":"Chiang Saen","slug":"chiang-saen"}
-{"id":194,"provinceId":13,"name":"ดอยหลวง","nameEn":"Doi Luang","slug":"doi-luang"}
-{"id":195,"provinceId":13,"name":"เทิง","nameEn":"Thoeng","slug":"thoeng"}
-{"id":196,"provinceId":13,"name":"ป่าแดด","nameEn":"Pa Daet","slug":"pa-daet"}
-{"id":197,"provinceId":13,"name":"พญาเม็งราย","nameEn":"Phaya Mengrai","slug":"phaya-mengrai"}
-{"id":198,"provinceId":13,"name":"พาน","nameEn":"Phan","slug":"phan"}
-{"id":199,"provinceId":13,"name":"เมืองเชียงราย","nameEn":"Mueang Chiang Rai","slug":"mueang-chiang-rai"}
-{"id":200,"provinceId":13,"name":"แม่จัน","nameEn":"Mae Chan","slug":"mae-chan"}
-{"id":201,"provinceId":13,"name":"แม่ฟ้าหลวง","nameEn":"Mae Fa Luang","slug":"mae-fa-luang"}
-{"id":202,"provinceId":13,"name":"แม่ลาว","nameEn":"Mae Lao","slug":"mae-lao"}
-{"id":203,"provinceId":13,"name":"แม่สรวย","nameEn":"Mae Suai","slug":"mae-suai"}
-{"id":204,"provinceId":13,"name":"แม่สาย","nameEn":"Mae Sai","slug":"mae-sai"}
-{"id":205,"provinceId":13,"name":"เวียงแก่น","nameEn":"Wiang Kaen","slug":"wiang-kaen"}
-{"id":206,"provinceId":13,"name":"เวียงชัย","nameEn":"Wiang Chai","slug":"wiang-chai"}
-{"id":207,"provinceId":13,"name":"เวียงเชียงรุ้ง","nameEn":"Wiang Chiang Rung","slug":"wiang-chiang-rung"}
-{"id":208,"provinceId":13,"name":"เวียงป่าเป้า","nameEn":"Wiang Pa Pao","slug":"wiang-pa-pao"}
-{"id":209,"provinceId":14,"name":"กัลยาณิวัฒนา","nameEn":"Galayani Vadhana","slug":"galayani-vadhana"}
-{"id":210,"provinceId":14,"name":"จอมทอง","nameEn":"Chom Thong","slug":"chom-thong"}
-{"id":211,"provinceId":14,"name":"เชียงดาว","nameEn":"Chiang Dao","slug":"chiang-dao"}
-{"id":212,"provinceId":14,"name":"ไชยปราการ","nameEn":"Chai Prakan","slug":"chai-prakan"}
-{"id":213,"provinceId":14,"name":"ดอยเต่า","nameEn":"Doi Tao","slug":"doi-tao"}
-{"id":214,"provinceId":14,"name":"ดอยสะเก็ด","nameEn":"Doi Saket","slug":"doi-saket"}
-{"id":215,"provinceId":14,"name":"ดอยหล่อ","nameEn":"Doi Lo","slug":"doi-lo"}
-{"id":216,"provinceId":14,"name":"ฝาง","nameEn":"Fang","slug":"fang"}
-{"id":217,"provinceId":14,"name":"พร้าว","nameEn":"Phrao","slug":"phrao"}
-{"id":218,"provinceId":14,"name":"เมืองเชียงใหม่","nameEn":"Mueang Chiang Mai","slug":"mueang-chiang-mai"}
-{"id":219,"provinceId":14,"name":"แม่แจ่ม","nameEn":"Mae Chaem","slug":"mae-chaem"}
-{"id":220,"provinceId":14,"name":"แม่แตง","nameEn":"Mae Taeng","slug":"mae-taeng"}
-{"id":221,"provinceId":14,"name":"แม่ริม","nameEn":"Mae Rim","slug":"mae-rim"}
-{"id":222,"provinceId":14,"name":"แม่วาง","nameEn":"Mae Wang","slug":"mae-wang"}
-{"id":223,"provinceId":14,"name":"แม่ออน","nameEn":"Mae On","slug":"mae-on"}
-{"id":224,"provinceId":14,"name":"แม่อาย","nameEn":"Mae Ai","slug":"mae-ai"}
-{"id":225,"provinceId":14,"name":"เวียงแหง","nameEn":"Wiang Haeng","slug":"wiang-haeng"}
-{"id":226,"provinceId":14,"name":"สะเมิง","nameEn":"Samoeng","slug":"samoeng"}
-{"id":227,"provinceId":14,"name":"สันกำแพง","nameEn":"San Kamphaeng","slug":"san-kamphaeng"}
-{"id":228,"provinceId":14,"name":"สันทราย","nameEn":"San Sai","slug":"san-sai"}
-{"id":229,"provinceId":14,"name":"สันป่าตอง","nameEn":"San Pa Tong","slug":"san-pa-tong"}
-{"id":230,"provinceId":14,"name":"สารภี","nameEn":"Saraphi","slug":"saraphi"}
-{"id":231,"provinceId":14,"name":"หางดง","nameEn":"Hang Dong","slug":"hang-dong"}
-{"id":232,"provinceId":14,"name":"อมก๋อย","nameEn":"Omkoi","slug":"omkoi"}
-{"id":233,"provinceId":14,"name":"ฮอด","nameEn":"Hot","slug":"hot"}
-{"id":234,"provinceId":15,"name":"กันตัง","nameEn":"Kantang","slug":"kantang"}
-{"id":235,"provinceId":15,"name":"นาโยง","nameEn":"Na Yong","slug":"na-yong"}
-{"id":236,"provinceId":15,"name":"ปะเหลียน","nameEn":"Palian","slug":"palian"}
-{"id":237,"provinceId":15,"name":"เมืองตรัง","nameEn":"Mueang Trang","slug":"mueang-trang"}
-{"id":238,"provinceId":15,"name":"ย่านตาขาว","nameEn":"Yan Ta Khao","slug":"yan-ta-khao"}
-{"id":239,"provinceId":15,"name":"รัษฎา","nameEn":"Ratsada","slug":"ratsada"}
-{"id":240,"provinceId":15,"name":"วังวิเศษ","nameEn":"Wang Wiset","slug":"wang-wiset"}
-{"id":241,"provinceId":15,"name":"สิเกา","nameEn":"Sikao","slug":"sikao"}
-{"id":242,"provinceId":15,"name":"ห้วยยอด","nameEn":"Huai Yot","slug":"huai-yot"}
-{"id":243,"provinceId":15,"name":"หาดสำราญ","nameEn":"Hat Samran","slug":"hat-samran"}
-{"id":244,"provinceId":16,"name":"เกาะกูด","nameEn":"Ko Kut","slug":"ko-kut"}
-{"id":245,"provinceId":16,"name":"เกาะช้าง","nameEn":"Ko Chang","slug":"ko-chang"}
-{"id":246,"provinceId":16,"name":"เขาสมิง","nameEn":"Khao Saming","slug":"khao-saming"}
-{"id":247,"provinceId":16,"name":"คลองใหญ่","nameEn":"Khlong Yai","slug":"khlong-yai"}
-{"id":248,"provinceId":16,"name":"บ่อไร่","nameEn":"Bo Rai","slug":"bo-rai"}
-{"id":249,"provinceId":16,"name":"เมืองตราด","nameEn":"Mueang Trat","slug":"mueang-trat"}
-{"id":250,"provinceId":16,"name":"แหลมงอบ","nameEn":"Laem Ngop","slug":"laem-ngop"}
-{"id":251,"provinceId":17,"name":"ท่าสองยาง","nameEn":"Tha Song Yang","slug":"tha-song-yang"}
-{"id":252,"provinceId":17,"name":"บ้านตาก","nameEn":"Ban Tak","slug":"ban-tak"}
-{"id":253,"provinceId":17,"name":"พบพระ","nameEn":"Phop Phra","slug":"phop-phra"}
-{"id":254,"provinceId":17,"name":"เมืองตาก","nameEn":"Mueang Tak","slug":"mueang-tak"}
-{"id":255,"provinceId":17,"name":"แม่ระมาด","nameEn":"Mae Ramat","slug":"mae-ramat"}
-{"id":256,"provinceId":17,"name":"แม่สอด","nameEn":"Mae Sot","slug":"mae-sot"}
-{"id":257,"provinceId":17,"name":"วังเจ้า","nameEn":"Wang Chao","slug":"wang-chao"}
-{"id":258,"provinceId":17,"name":"สามเงา","nameEn":"Sam Ngao","slug":"sam-ngao"}
-{"id":259,"provinceId":17,"name":"อุ้มผาง","nameEn":"Umphang","slug":"umphang"}
-{"id":260,"provinceId":18,"name":"บ้านนา","nameEn":"Ban Na","slug":"ban-na"}
-{"id":261,"provinceId":18,"name":"ปากพลี","nameEn":"Pak Phli","slug":"pak-phli"}
-{"id":262,"provinceId":18,"name":"เมืองนครนายก","nameEn":"Mueang Nakhon Nayok","slug":"mueang-nakhon-nayok"}
-{"id":263,"provinceId":18,"name":"องครักษ์","nameEn":"Ongkharak","slug":"ongkharak"}
-{"id":264,"provinceId":19,"name":"กำแพงแสน","nameEn":"Kamphaeng Saen","slug":"kamphaeng-saen"}
-{"id":265,"provinceId":19,"name":"ดอนตูม","nameEn":"Don Tum","slug":"don-tum"}
-{"id":266,"provinceId":19,"name":"นครชัยศรี","nameEn":"Nakhon Chai Si","slug":"nakhon-chai-si"}
-{"id":267,"provinceId":19,"name":"บางเลน","nameEn":"Bang Len","slug":"bang-len"}
-{"id":268,"provinceId":19,"name":"พุทธมณฑล","nameEn":"Phutthamonthon","slug":"phutthamonthon"}
-{"id":269,"provinceId":19,"name":"เมืองนครปฐม","nameEn":"Mueang Nakhon Pathom","slug":"mueang-nakhon-pathom"}
-{"id":270,"provinceId":19,"name":"สามพราน","nameEn":"Sam Phran","slug":"sam-phran"}
-{"id":271,"provinceId":20,"name":"ท่าอุเทน","nameEn":"Tha Uthen","slug":"tha-uthen"}
-{"id":272,"provinceId":20,"name":"ธาตุพนม","nameEn":"That Phanom","slug":"that-phanom"}
-{"id":273,"provinceId":20,"name":"นาแก","nameEn":"Na Kae","slug":"na-kae"}
-{"id":274,"provinceId":20,"name":"นาทม","nameEn":"Na Thom","slug":"na-thom"}
-{"id":275,"provinceId":20,"name":"นาหว้า","nameEn":"Na Wa","slug":"na-wa"}
-{"id":276,"provinceId":20,"name":"บ้านแพง","nameEn":"Ban Phaeng","slug":"ban-phaeng"}
-{"id":277,"provinceId":20,"name":"ปลาปาก","nameEn":"Pla Pak","slug":"pla-pak"}
-{"id":278,"provinceId":20,"name":"โพนสวรรค์","nameEn":"Phon Sawan","slug":"phon-sawan"}
-{"id":279,"provinceId":20,"name":"เมืองนครพนม","nameEn":"Mueang Nakhon Phanom","slug":"mueang-nakhon-phanom"}
-{"id":280,"provinceId":20,"name":"เรณูนคร","nameEn":"Renu Nakhon","slug":"renu-nakhon"}
-{"id":281,"provinceId":20,"name":"วังยาง","nameEn":"Wang Yang","slug":"wang-yang"}
-{"id":282,"provinceId":20,"name":"ศรีสงคราม","nameEn":"Si Songkhram","slug":"si-songkhram"}
-{"id":283,"provinceId":21,"name":"แก้งสนามนาง","nameEn":"Kaeng Sanam Nang","slug":"kaeng-sanam-nang"}
-{"id":284,"provinceId":21,"name":"ขามทะเลสอ","nameEn":"Kham Thale So","slug":"kham-thale-so"}
-{"id":285,"provinceId":21,"name":"ขามสะแกแสง","nameEn":"Kham Sakaesaeng","slug":"kham-sakaesaeng"}
-{"id":286,"provinceId":21,"name":"คง","nameEn":"Khong","slug":"khong"}
-{"id":287,"provinceId":21,"name":"ครบุรี","nameEn":"Khon Buri","slug":"khon-buri"}
-{"id":288,"provinceId":21,"name":"จักราช","nameEn":"Chakkarat","slug":"chakkarat"}
-{"id":289,"provinceId":21,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
-{"id":290,"provinceId":21,"name":"ชุมพวง","nameEn":"Chum Phuang","slug":"chum-phuang"}
-{"id":291,"provinceId":21,"name":"โชคชัย","nameEn":"Chok Chai","slug":"chok-chai"}
-{"id":292,"provinceId":21,"name":"ด่านขุนทด","nameEn":"Dan Khun Thot","slug":"dan-khun-thot"}
-{"id":293,"provinceId":21,"name":"เทพารักษ์","nameEn":"Thepharak","slug":"thepharak"}
-{"id":294,"provinceId":21,"name":"โนนแดง","nameEn":"Non Daeng","slug":"non-daeng"}
-{"id":295,"provinceId":21,"name":"โนนไทย","nameEn":"Non Thai","slug":"non-thai"}
-{"id":296,"provinceId":21,"name":"โนนสูง","nameEn":"Non Sung","slug":"non-sung"}
-{"id":297,"provinceId":21,"name":"บัวลาย","nameEn":"Bua Lai","slug":"bua-lai"}
-{"id":298,"provinceId":21,"name":"บัวใหญ่","nameEn":"Bua Yai","slug":"bua-yai"}
-{"id":299,"provinceId":21,"name":"บ้านเหลื่อม","nameEn":"Ban Lueam","slug":"ban-lueam"}
-{"id":300,"provinceId":21,"name":"ประทาย","nameEn":"Prathai","slug":"prathai"}
-{"id":301,"provinceId":21,"name":"ปักธงชัย","nameEn":"Pak Thong Chai","slug":"pak-thong-chai"}
-{"id":302,"provinceId":21,"name":"ปากช่อง","nameEn":"Pak Chong","slug":"pak-chong"}
-{"id":303,"provinceId":21,"name":"พระทองคำ","nameEn":"Phra Thong Kham","slug":"phra-thong-kham"}
-{"id":304,"provinceId":21,"name":"พิมาย","nameEn":"Phimai","slug":"phimai"}
-{"id":305,"provinceId":21,"name":"เมืองนครราชสีมา","nameEn":"Mueang Nakhon Ratchasima","slug":"mueang-nakhon-ratchasima"}
-{"id":306,"provinceId":21,"name":"เมืองยาง","nameEn":"Mueang Yang","slug":"mueang-yang"}
-{"id":307,"provinceId":21,"name":"ลำทะเมนชัย","nameEn":"Lam Thamenchai","slug":"lam-thamenchai"}
-{"id":308,"provinceId":21,"name":"วังน้ำเขียว","nameEn":"Wang Nam Khiao","slug":"wang-nam-khiao"}
-{"id":309,"provinceId":21,"name":"สีคิ้ว","nameEn":"Sikhio","slug":"sikhio"}
-{"id":310,"provinceId":21,"name":"สีดา","nameEn":"Sida","slug":"sida"}
-{"id":311,"provinceId":21,"name":"สูงเนิน","nameEn":"Sung Noen","slug":"sung-noen"}
-{"id":312,"provinceId":21,"name":"เสิงสาง","nameEn":"Soeng Sang","slug":"soeng-sang"}
-{"id":313,"provinceId":21,"name":"หนองบุญมาก","nameEn":"Nong Bunmak","slug":"nong-bunmak"}
-{"id":314,"provinceId":21,"name":"ห้วยแถลง","nameEn":"Huai Thalaeng","slug":"huai-thalaeng"}
-{"id":315,"provinceId":22,"name":"ขนอม","nameEn":"Khanom","slug":"khanom"}
-{"id":316,"provinceId":22,"name":"จุฬาภรณ์","nameEn":"Chulabhorn","slug":"chulabhorn"}
-{"id":317,"provinceId":22,"name":"ฉวาง","nameEn":"Chawang","slug":"chawang"}
-{"id":318,"provinceId":22,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
-{"id":319,"provinceId":22,"name":"ชะอวด","nameEn":"Cha-uat","slug":"cha-uat"}
-{"id":320,"provinceId":22,"name":"ช้างกลาง","nameEn":"Chang Klang","slug":"chang-klang"}
-{"id":321,"provinceId":22,"name":"เชียรใหญ่","nameEn":"Chian Yai","slug":"chian-yai"}
-{"id":322,"provinceId":22,"name":"ถ้ำพรรณรา","nameEn":"Tham Phannara","slug":"tham-phannara"}
-{"id":323,"provinceId":22,"name":"ท่าศาลา","nameEn":"Tha Sala","slug":"tha-sala"}
-{"id":324,"provinceId":22,"name":"ทุ่งสง","nameEn":"Thung Song","slug":"thung-song"}
-{"id":325,"provinceId":22,"name":"ทุ่งใหญ่","nameEn":"Thung Yai","slug":"thung-yai"}
-{"id":326,"provinceId":22,"name":"นบพิตำ","nameEn":"Nopphitam","slug":"nopphitam"}
-{"id":327,"provinceId":22,"name":"นาบอน","nameEn":"Na Bon","slug":"na-bon"}
-{"id":328,"provinceId":22,"name":"บางขัน","nameEn":"Bang Khan","slug":"bang-khan"}
-{"id":329,"provinceId":22,"name":"ปากพนัง","nameEn":"Pak Phanang","slug":"pak-phanang"}
-{"id":330,"provinceId":22,"name":"พรหมคีรี","nameEn":"Phrom Khiri","slug":"phrom-khiri"}
-{"id":331,"provinceId":22,"name":"พระพรหม","nameEn":"Phra Phrom","slug":"phra-phrom"}
-{"id":332,"provinceId":22,"name":"พิปูน","nameEn":"Phipun","slug":"phipun"}
-{"id":333,"provinceId":22,"name":"เมืองนครศรีธรรมราช","nameEn":"Mueang Nakhon Si Thammarat","slug":"mueang-nakhon-si-thammarat"}
-{"id":334,"provinceId":22,"name":"ร่อนพิบูลย์","nameEn":"Ron Phibun","slug":"ron-phibun"}
-{"id":335,"provinceId":22,"name":"ลานสกา","nameEn":"Lan Saka","slug":"lan-saka"}
-{"id":336,"provinceId":22,"name":"สิชล","nameEn":"Sichon","slug":"sichon"}
-{"id":337,"provinceId":22,"name":"หัวไทร","nameEn":"Hua Sai","slug":"hua-sai"}
-{"id":338,"provinceId":23,"name":"เก้าเลี้ยว","nameEn":"Kao Liao","slug":"kao-liao"}
-{"id":339,"provinceId":23,"name":"โกรกพระ","nameEn":"Krok Phra","slug":"krok-phra"}
-{"id":340,"provinceId":23,"name":"ชุมตาบง","nameEn":"Chum Ta Bong","slug":"chum-ta-bong"}
-{"id":341,"provinceId":23,"name":"ชุมแสง","nameEn":"Chum Saeng","slug":"chum-saeng"}
-{"id":342,"provinceId":23,"name":"ตากฟ้า","nameEn":"Tak Fa","slug":"tak-fa"}
-{"id":343,"provinceId":23,"name":"ตาคลี","nameEn":"Takhli","slug":"takhli"}
-{"id":344,"provinceId":23,"name":"ท่าตะโก","nameEn":"Tha Tako","slug":"tha-tako"}
-{"id":345,"provinceId":23,"name":"บรรพตพิสัย","nameEn":"Banphot Phisai","slug":"banphot-phisai"}
-{"id":346,"provinceId":23,"name":"พยุหะคีรี","nameEn":"Phayuha Khiri","slug":"phayuha-khiri"}
-{"id":347,"provinceId":23,"name":"ไพศาลี","nameEn":"Phaisali","slug":"phaisali"}
-{"id":348,"provinceId":23,"name":"เมืองนครสวรรค์","nameEn":"Mueang Nakhon Sawan","slug":"mueang-nakhon-sawan"}
-{"id":349,"provinceId":23,"name":"แม่เปิน","nameEn":"Mae Poen","slug":"mae-poen"}
-{"id":350,"provinceId":23,"name":"แม่วงก์","nameEn":"Mae Wong","slug":"mae-wong"}
-{"id":351,"provinceId":23,"name":"ลาดยาว","nameEn":"Lat Yao","slug":"lat-yao"}
-{"id":352,"provinceId":23,"name":"หนองบัว","nameEn":"Nong Bua","slug":"nong-bua"}
-{"id":353,"provinceId":24,"name":"ไทรน้อย","nameEn":"Sai Noi","slug":"sai-noi"}
-{"id":354,"provinceId":24,"name":"บางกรวย","nameEn":"Bang Kruai","slug":"bang-kruai"}
-{"id":355,"provinceId":24,"name":"บางบัวทอง","nameEn":"Bang Bua Thong","slug":"bang-bua-thong"}
-{"id":356,"provinceId":24,"name":"บางใหญ่","nameEn":"Bang Yai","slug":"bang-yai"}
-{"id":357,"provinceId":24,"name":"ปากเกร็ด","nameEn":"Pak Kret","slug":"pak-kret"}
-{"id":358,"provinceId":24,"name":"เมืองนนทบุรี","nameEn":"Mueang Nonthaburi","slug":"mueang-nonthaburi"}
-{"id":359,"provinceId":25,"name":"จะแนะ","nameEn":"Chanae","slug":"chanae"}
-{"id":360,"provinceId":25,"name":"เจาะไอร้อง","nameEn":"Cho-airong","slug":"cho-airong"}
-{"id":361,"provinceId":25,"name":"ตากใบ","nameEn":"Tak Bai","slug":"tak-bai"}
-{"id":362,"provinceId":25,"name":"บาเจาะ","nameEn":"Bacho","slug":"bacho"}
-{"id":363,"provinceId":25,"name":"เมืองนราธิวาส","nameEn":"Mueang Narathiwat","slug":"mueang-narathiwat"}
-{"id":364,"provinceId":25,"name":"ยี่งอ","nameEn":"Yi-ngo","slug":"yi-ngo"}
-{"id":365,"provinceId":25,"name":"ระแงะ","nameEn":"Ra-ngae","slug":"ra-ngae"}
-{"id":366,"provinceId":25,"name":"รือเสาะ","nameEn":"Rueso","slug":"rueso"}
-{"id":367,"provinceId":25,"name":"แว้ง","nameEn":"Waeng","slug":"waeng"}
-{"id":368,"provinceId":25,"name":"ศรีสาคร","nameEn":"Si Sakhon","slug":"si-sakhon"}
-{"id":369,"provinceId":25,"name":"สุคิริน","nameEn":"Sukhirin","slug":"sukhirin"}
-{"id":370,"provinceId":25,"name":"สุไหงโก-ลก","nameEn":"Su-ngai Kolok","slug":"su-ngai-kolok"}
-{"id":371,"provinceId":25,"name":"สุไหงปาดี","nameEn":"Su-ngai Padi","slug":"su-ngai-padi"}
-{"id":372,"provinceId":26,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
-{"id":373,"provinceId":26,"name":"เชียงกลาง","nameEn":"Chiang Klang","slug":"chiang-klang"}
-{"id":374,"provinceId":26,"name":"ท่าวังผา","nameEn":"Tha Wang Pha","slug":"tha-wang-pha"}
-{"id":375,"provinceId":26,"name":"ทุ่งช้าง","nameEn":"Thung Chang","slug":"thung-chang"}
-{"id":376,"provinceId":26,"name":"นาน้อย","nameEn":"Na Noi","slug":"na-noi"}
-{"id":377,"provinceId":26,"name":"นาหมื่น","nameEn":"Na Muen","slug":"na-muen"}
-{"id":378,"provinceId":26,"name":"บ่อเกลือ","nameEn":"Bo Kluea","slug":"bo-kluea"}
-{"id":379,"provinceId":26,"name":"บ้านหลวง","nameEn":"Ban Luang","slug":"ban-luang"}
-{"id":380,"provinceId":26,"name":"ปัว","nameEn":"Pua","slug":"pua"}
-{"id":381,"provinceId":26,"name":"ภูเพียง","nameEn":"Phu Phiang","slug":"phu-phiang"}
-{"id":382,"provinceId":26,"name":"เมืองน่าน","nameEn":"Mueang Nan","slug":"mueang-nan"}
-{"id":383,"provinceId":26,"name":"แม่จริม","nameEn":"Mae Charim","slug":"mae-charim"}
-{"id":384,"provinceId":26,"name":"เวียงสา","nameEn":"Wiang Sa","slug":"wiang-sa"}
-{"id":385,"provinceId":26,"name":"สองแคว","nameEn":"Song Khwae","slug":"song-khwae"}
-{"id":386,"provinceId":26,"name":"สันติสุข","nameEn":"Santi Suk","slug":"santi-suk"}
-{"id":387,"provinceId":27,"name":"เซกา","nameEn":"Seka","slug":"seka"}
-{"id":388,"provinceId":27,"name":"โซ่พิสัย","nameEn":"So Phisai","slug":"so-phisai"}
-{"id":389,"provinceId":27,"name":"บึงโขงหลง","nameEn":"Bueng Khong Long","slug":"bueng-khong-long"}
-{"id":390,"provinceId":27,"name":"บุ่งคล้า","nameEn":"Bung Khla","slug":"bung-khla"}
-{"id":391,"provinceId":27,"name":"ปากคาด","nameEn":"Pak Khat","slug":"pak-khat"}
-{"id":392,"provinceId":27,"name":"พรเจริญ","nameEn":"Phon Charoen","slug":"phon-charoen"}
-{"id":393,"provinceId":27,"name":"เมืองบึงกาฬ","nameEn":"Mueang Bueng Kan","slug":"mueang-bueng-kan"}
-{"id":394,"provinceId":27,"name":"ศรีวิไล","nameEn":"Si Wilai","slug":"si-wilai"}
-{"id":395,"provinceId":28,"name":"กระสัง","nameEn":"Krasang","slug":"krasang"}
-{"id":396,"provinceId":28,"name":"คูเมือง","nameEn":"Khu Mueang","slug":"khu-mueang"}
-{"id":397,"provinceId":28,"name":"แคนดง","nameEn":"Khaen Dong","slug":"khaen-dong"}
-{"id":398,"provinceId":28,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
-{"id":399,"provinceId":28,"name":"ชำนิ","nameEn":"Chamni","slug":"chamni"}
-{"id":400,"provinceId":28,"name":"นางรอง","nameEn":"Nang Rong","slug":"nang-rong"}
-{"id":401,"provinceId":28,"name":"นาโพธิ์","nameEn":"Na Pho","slug":"na-pho"}
-{"id":402,"provinceId":28,"name":"โนนดินแดง","nameEn":"Non Din Daeng","slug":"non-din-daeng"}
-{"id":403,"provinceId":28,"name":"โนนสุวรรณ","nameEn":"Non Suwan","slug":"non-suwan"}
-{"id":404,"provinceId":28,"name":"บ้านกรวด","nameEn":"Ban Kruat","slug":"ban-kruat"}
-{"id":405,"provinceId":28,"name":"บ้านด่าน","nameEn":"Ban Dan","slug":"ban-dan"}
-{"id":406,"provinceId":28,"name":"บ้านใหม่ไชยพจน์","nameEn":"Ban Mai Chaiyaphot","slug":"ban-mai-chaiyaphot"}
-{"id":407,"provinceId":28,"name":"ประโคนชัย","nameEn":"Prakhon Chai","slug":"prakhon-chai"}
-{"id":408,"provinceId":28,"name":"ปะคำ","nameEn":"Pakham","slug":"pakham"}
-{"id":409,"provinceId":28,"name":"พลับพลาชัย","nameEn":"Phlapphla Chai","slug":"phlapphla-chai"}
-{"id":410,"provinceId":28,"name":"พุทไธสง","nameEn":"Phutthaisong","slug":"phutthaisong"}
-{"id":411,"provinceId":28,"name":"เมืองบุรีรัมย์","nameEn":"Mueang Buri Ram","slug":"mueang-buri-ram"}
-{"id":412,"provinceId":28,"name":"ละหานทราย","nameEn":"Lahan Sai","slug":"lahan-sai"}
-{"id":413,"provinceId":28,"name":"ลำปลายมาศ","nameEn":"Lam Plai Mat","slug":"lam-plai-mat"}
-{"id":414,"provinceId":28,"name":"สตึก","nameEn":"Satuek","slug":"satuek"}
-{"id":415,"provinceId":28,"name":"หนองกี่","nameEn":"Nong Ki","slug":"nong-ki"}
-{"id":416,"provinceId":28,"name":"หนองหงส์","nameEn":"Nong Hong","slug":"nong-hong"}
-{"id":417,"provinceId":28,"name":"ห้วยราช","nameEn":"Huai Rat","slug":"huai-rat"}
-{"id":418,"provinceId":29,"name":"คลองหลวง","nameEn":"Khlong Luang","slug":"khlong-luang"}
-{"id":419,"provinceId":29,"name":"ธัญบุรี","nameEn":"Thanyaburi","slug":"thanyaburi"}
-{"id":420,"provinceId":29,"name":"เมืองปทุมธานี","nameEn":"Mueang Pathum Thani","slug":"mueang-pathum-thani"}
-{"id":421,"provinceId":29,"name":"ลาดหลุมแก้ว","nameEn":"Lat Lum Kaeo","slug":"lat-lum-kaeo"}
-{"id":422,"provinceId":29,"name":"ลำลูกกา","nameEn":"Lam Luk Ka","slug":"lam-luk-ka"}
-{"id":423,"provinceId":29,"name":"สามโคก","nameEn":"Sam Khok","slug":"sam-khok"}
-{"id":424,"provinceId":29,"name":"หนองเสือ","nameEn":"Nong Suea","slug":"nong-suea"}
-{"id":425,"provinceId":30,"name":"กุยบุรี","nameEn":"Kui Buri","slug":"kui-buri"}
-{"id":426,"provinceId":30,"name":"ทับสะแก","nameEn":"Thap Sakae","slug":"thap-sakae"}
-{"id":427,"provinceId":30,"name":"บางสะพาน","nameEn":"Bang Saphan","slug":"bang-saphan"}
-{"id":428,"provinceId":30,"name":"บางสะพานน้อย","nameEn":"Bang Saphan Noi","slug":"bang-saphan-noi"}
-{"id":429,"provinceId":30,"name":"ปราณบุรี","nameEn":"Pran Buri","slug":"pran-buri"}
-{"id":430,"provinceId":30,"name":"เมืองประจวบคีรีขันธ์","nameEn":"Mueang Prachuap Khiri Khan","slug":"mueang-prachuap-khiri-khan"}
-{"id":431,"provinceId":30,"name":"สามร้อยยอด","nameEn":"Sam Roi Yot","slug":"sam-roi-yot"}
-{"id":432,"provinceId":30,"name":"หัวหิน","nameEn":"Hua Hin","slug":"hua-hin"}
-{"id":433,"provinceId":31,"name":"กบินทร์บุรี","nameEn":"Kabin Buri","slug":"kabin-buri"}
-{"id":434,"provinceId":31,"name":"นาดี","nameEn":"Na Di","slug":"na-di"}
-{"id":435,"provinceId":31,"name":"บ้านสร้าง","nameEn":"Ban Sang","slug":"ban-sang"}
-{"id":436,"provinceId":31,"name":"ประจันตคาม","nameEn":"Prachantakham","slug":"prachantakham"}
-{"id":437,"provinceId":31,"name":"เมืองปราจีนบุรี","nameEn":"Mueang Prachin Buri","slug":"mueang-prachin-buri"}
-{"id":438,"provinceId":31,"name":"ศรีมหาโพธิ","nameEn":"Si Maha Phot","slug":"si-maha-phot"}
-{"id":439,"provinceId":31,"name":"ศรีมโหสถ","nameEn":"Si Mahosot","slug":"si-mahosot"}
-{"id":440,"provinceId":32,"name":"กะพ้อ","nameEn":"Kapho","slug":"kapho"}
-{"id":441,"provinceId":32,"name":"โคกโพธิ์","nameEn":"Khok Pho","slug":"khok-pho"}
-{"id":442,"provinceId":32,"name":"ทุ่งยางแดง","nameEn":"Thung Yang Daeng","slug":"thung-yang-daeng"}
-{"id":443,"provinceId":32,"name":"ปะนาเระ","nameEn":"Panare","slug":"panare"}
-{"id":444,"provinceId":32,"name":"มายอ","nameEn":"Mayo","slug":"mayo"}
-{"id":445,"provinceId":32,"name":"เมืองปัตตานี","nameEn":"Mueang Pattani","slug":"mueang-pattani"}
-{"id":446,"provinceId":32,"name":"แม่ลาน","nameEn":"Mae Lan","slug":"mae-lan"}
-{"id":447,"provinceId":32,"name":"ไม้แก่น","nameEn":"Mai Kaen","slug":"mai-kaen"}
-{"id":448,"provinceId":32,"name":"ยะรัง","nameEn":"Yarang","slug":"yarang"}
-{"id":449,"provinceId":32,"name":"ยะหริ่ง","nameEn":"Yaring","slug":"yaring"}
-{"id":450,"provinceId":32,"name":"สายบุรี","nameEn":"Sai Buri","slug":"sai-buri"}
-{"id":451,"provinceId":32,"name":"หนองจิก","nameEn":"Nong Chik","slug":"nong-chik"}
-{"id":452,"provinceId":33,"name":"ท่าเรือ","nameEn":"Tha Ruea","slug":"tha-ruea"}
-{"id":453,"provinceId":33,"name":"นครหลวง","nameEn":"Nakhon Luang","slug":"nakhon-luang"}
-{"id":454,"provinceId":33,"name":"บางซ้าย","nameEn":"Bang Sai","slug":"bang-sai"}
-{"id":455,"provinceId":33,"name":"บางไทร","nameEn":"Bang Sai","slug":"bang-sai"}
-{"id":456,"provinceId":33,"name":"บางบาล","nameEn":"Bang Ban","slug":"bang-ban"}
-{"id":457,"provinceId":33,"name":"บางปะหัน","nameEn":"Bang Pahan","slug":"bang-pahan"}
-{"id":458,"provinceId":33,"name":"บางปะอิน","nameEn":"Bang Pa-in","slug":"bang-pa-in"}
-{"id":459,"provinceId":33,"name":"บ้านแพรก","nameEn":"Ban Phraek","slug":"ban-phraek"}
-{"id":460,"provinceId":33,"name":"ผักไห่","nameEn":"Phak Hai","slug":"phak-hai"}
-{"id":461,"provinceId":33,"name":"พระนครศรีอยุธยา","nameEn":"Phra Nakhon Si Ayutthaya","slug":"phra-nakhon-si-ayutthaya"}
-{"id":462,"provinceId":33,"name":"ภาชี","nameEn":"Phachi","slug":"phachi"}
-{"id":463,"provinceId":33,"name":"มหาราช","nameEn":"Maha Rat","slug":"maha-rat"}
-{"id":464,"provinceId":33,"name":"ลาดบัวหลวง","nameEn":"Lat Bua Luang","slug":"lat-bua-luang"}
-{"id":465,"provinceId":33,"name":"วังน้อย","nameEn":"Wang Noi","slug":"wang-noi"}
-{"id":466,"provinceId":33,"name":"เสนา","nameEn":"Sena","slug":"sena"}
-{"id":467,"provinceId":33,"name":"อุทัย","nameEn":"Uthai","slug":"uthai"}
-{"id":468,"provinceId":34,"name":"จุน","nameEn":"Chun","slug":"chun"}
-{"id":469,"provinceId":34,"name":"เชียงคำ","nameEn":"Chiang Kham","slug":"chiang-kham"}
-{"id":470,"provinceId":34,"name":"เชียงม่วน","nameEn":"Chiang Muan","slug":"chiang-muan"}
-{"id":471,"provinceId":34,"name":"ดอกคำใต้","nameEn":"Dok Khamtai","slug":"dok-khamtai"}
-{"id":472,"provinceId":34,"name":"ปง","nameEn":"Pong","slug":"pong"}
-{"id":473,"provinceId":34,"name":"ภูกามยาว","nameEn":"Phu Kamyao","slug":"phu-kamyao"}
-{"id":474,"provinceId":34,"name":"ภูซาง","nameEn":"Phu Sang","slug":"phu-sang"}
-{"id":475,"provinceId":34,"name":"เมืองพะเยา","nameEn":"Mueang Phayao","slug":"mueang-phayao"}
-{"id":476,"provinceId":34,"name":"แม่ใจ","nameEn":"Mae Chai","slug":"mae-chai"}
-{"id":477,"provinceId":35,"name":"กะปง","nameEn":"Kapong","slug":"kapong"}
-{"id":478,"provinceId":35,"name":"เกาะยาว","nameEn":"Ko Yao","slug":"ko-yao"}
-{"id":479,"provinceId":35,"name":"คุระบุรี","nameEn":"Khura Buri","slug":"khura-buri"}
-{"id":480,"provinceId":35,"name":"ตะกั่วทุ่ง","nameEn":"Takua Thung","slug":"takua-thung"}
-{"id":481,"provinceId":35,"name":"ตะกั่วป่า","nameEn":"Takua Pa","slug":"takua-pa"}
-{"id":482,"provinceId":35,"name":"ทับปุด","nameEn":"Thap Put","slug":"thap-put"}
-{"id":483,"provinceId":35,"name":"ท้ายเหมือง","nameEn":"Thai Mueang","slug":"thai-mueang"}
-{"id":484,"provinceId":35,"name":"เมืองพังงา","nameEn":"Mueang Phang-nga","slug":"mueang-phang-nga"}
-{"id":485,"provinceId":36,"name":"กงหรา","nameEn":"Kong Ra","slug":"kong-ra"}
-{"id":486,"provinceId":36,"name":"เขาชัยสน","nameEn":"Khao Chaison","slug":"khao-chaison"}
-{"id":487,"provinceId":36,"name":"ควนขนุน","nameEn":"Khuan Khanun","slug":"khuan-khanun"}
-{"id":488,"provinceId":36,"name":"ตะโหมด","nameEn":"Tamot","slug":"tamot"}
-{"id":489,"provinceId":36,"name":"บางแก้ว","nameEn":"Bang Kaeo","slug":"bang-kaeo"}
-{"id":490,"provinceId":36,"name":"ปากพะยูน","nameEn":"Pak Phayun","slug":"pak-phayun"}
-{"id":491,"provinceId":36,"name":"ป่าบอน","nameEn":"Pa Bon","slug":"pa-bon"}
-{"id":492,"provinceId":36,"name":"ป่าพะยอม","nameEn":"Pa Phayom","slug":"pa-phayom"}
-{"id":493,"provinceId":36,"name":"เมืองพัทลุง","nameEn":"Mueang Phatthalung","slug":"mueang-phatthalung"}
-{"id":494,"provinceId":36,"name":"ศรีนครินทร์","nameEn":"Srinagarindra","slug":"srinagarindra"}
-{"id":495,"provinceId":36,"name":"ศรีบรรพต","nameEn":"Si Banphot","slug":"si-banphot"}
-{"id":496,"provinceId":37,"name":"ดงเจริญ","nameEn":"Dong Charoen","slug":"dong-charoen"}
-{"id":497,"provinceId":37,"name":"ตะพานหิน","nameEn":"Taphan Hin","slug":"taphan-hin"}
-{"id":498,"provinceId":37,"name":"ทับคล้อ","nameEn":"Thap Khlo","slug":"thap-khlo"}
-{"id":499,"provinceId":37,"name":"บางมูลนาก","nameEn":"Bang Mun Nak","slug":"bang-mun-nak"}
-{"id":500,"provinceId":37,"name":"บึงนาราง","nameEn":"Bueng Na Rang","slug":"bueng-na-rang"}
-{"id":501,"provinceId":37,"name":"โพทะเล","nameEn":"Pho Thale","slug":"pho-thale"}
-{"id":502,"provinceId":37,"name":"โพธิ์ประทับช้าง","nameEn":"Pho Prathap Chang","slug":"pho-prathap-chang"}
-{"id":503,"provinceId":37,"name":"เมืองพิจิตร","nameEn":"Mueang Phichit","slug":"mueang-phichit"}
-{"id":504,"provinceId":37,"name":"วชิรบารมี","nameEn":"Wachirabarami","slug":"wachirabarami"}
-{"id":505,"provinceId":37,"name":"วังทรายพูน","nameEn":"Wang Sai Phun","slug":"wang-sai-phun"}
-{"id":506,"provinceId":37,"name":"สากเหล็ก","nameEn":"Sak Lek","slug":"sak-lek"}
-{"id":507,"provinceId":37,"name":"สามง่าม","nameEn":"Sam Ngam","slug":"sam-ngam"}
-{"id":508,"provinceId":38,"name":"ชาติตระการ","nameEn":"Chat Trakan","slug":"chat-trakan"}
-{"id":509,"provinceId":38,"name":"นครไทย","nameEn":"Nakhon Thai","slug":"nakhon-thai"}
-{"id":510,"provinceId":38,"name":"เนินมะปราง","nameEn":"Noen Maprang","slug":"noen-maprang"}
-{"id":511,"provinceId":38,"name":"บางกระทุ่ม","nameEn":"Bang Krathum","slug":"bang-krathum"}
-{"id":512,"provinceId":38,"name":"บางระกำ","nameEn":"Bang Rakam","slug":"bang-rakam"}
-{"id":513,"provinceId":38,"name":"พรหมพิราม","nameEn":"Phrom Phiram","slug":"phrom-phiram"}
-{"id":514,"provinceId":38,"name":"เมืองพิษณุโลก","nameEn":"Mueang Phitsanulok","slug":"mueang-phitsanulok"}
-{"id":515,"provinceId":38,"name":"วังทอง","nameEn":"Wang Thong","slug":"wang-thong"}
-{"id":516,"provinceId":38,"name":"วัดโบสถ์","nameEn":"Wat Bot","slug":"wat-bot"}
-{"id":517,"provinceId":39,"name":"แก่งกระจาน","nameEn":"Kaeng Krachan","slug":"kaeng-krachan"}
-{"id":518,"provinceId":39,"name":"เขาย้อย","nameEn":"Khao Yoi","slug":"khao-yoi"}
-{"id":519,"provinceId":39,"name":"ชะอำ","nameEn":"Cha-am","slug":"cha-am"}
-{"id":520,"provinceId":39,"name":"ท่ายาง","nameEn":"Tha Yang","slug":"tha-yang"}
-{"id":521,"provinceId":39,"name":"บ้านลาด","nameEn":"Ban Lat","slug":"ban-lat"}
-{"id":522,"provinceId":39,"name":"บ้านแหลม","nameEn":"Ban Laem","slug":"ban-laem"}
-{"id":523,"provinceId":39,"name":"เมืองเพชรบุรี","nameEn":"Mueang Phetchaburi","slug":"mueang-phetchaburi"}
-{"id":524,"provinceId":39,"name":"หนองหญ้าปล้อง","nameEn":"Nong Ya Plong","slug":"nong-ya-plong"}
-{"id":525,"provinceId":40,"name":"เขาค้อ","nameEn":"Khao Kho","slug":"khao-kho"}
-{"id":526,"provinceId":40,"name":"ชนแดน","nameEn":"Chon Daen","slug":"chon-daen"}
-{"id":527,"provinceId":40,"name":"น้ำหนาว","nameEn":"Nam Nao","slug":"nam-nao"}
-{"id":528,"provinceId":40,"name":"บึงสามพัน","nameEn":"Bueng Sam Phan","slug":"bueng-sam-phan"}
-{"id":529,"provinceId":40,"name":"เมืองเพชรบูรณ์","nameEn":"Mueang Phetchabun","slug":"mueang-phetchabun"}
-{"id":530,"provinceId":40,"name":"วังโป่ง","nameEn":"Wang Pong","slug":"wang-pong"}
-{"id":531,"provinceId":40,"name":"วิเชียรบุรี","nameEn":"Wichian Buri","slug":"wichian-buri"}
-{"id":532,"provinceId":40,"name":"ศรีเทพ","nameEn":"Si Thep","slug":"si-thep"}
-{"id":533,"provinceId":40,"name":"หนองไผ่","nameEn":"Nong Phai","slug":"nong-phai"}
-{"id":534,"provinceId":40,"name":"หล่มเก่า","nameEn":"Lom Kao","slug":"lom-kao"}
-{"id":535,"provinceId":40,"name":"หล่มสัก","nameEn":"Lom Sak","slug":"lom-sak"}
-{"id":536,"provinceId":41,"name":"เด่นชัย","nameEn":"Den Chai","slug":"den-chai"}
-{"id":537,"provinceId":41,"name":"เมืองแพร่","nameEn":"Mueang Phrae","slug":"mueang-phrae"}
-{"id":538,"provinceId":41,"name":"ร้องกวาง","nameEn":"Rong Kwang","slug":"rong-kwang"}
-{"id":539,"provinceId":41,"name":"ลอง","nameEn":"Long","slug":"long"}
-{"id":540,"provinceId":41,"name":"วังชิ้น","nameEn":"Wang Chin","slug":"wang-chin"}
-{"id":541,"provinceId":41,"name":"สอง","nameEn":"Song","slug":"song"}
-{"id":542,"provinceId":41,"name":"สูงเม่น","nameEn":"Sung Men","slug":"sung-men"}
-{"id":543,"provinceId":41,"name":"หนองม่วงไข่","nameEn":"Nong Muang Khai","slug":"nong-muang-khai"}
-{"id":544,"provinceId":42,"name":"กะทู้","nameEn":"Kathu","slug":"kathu"}
-{"id":545,"provinceId":42,"name":"ถลาง","nameEn":"Thalang","slug":"thalang"}
-{"id":546,"provinceId":42,"name":"เมืองภูเก็ต","nameEn":"Mueang Phuket","slug":"mueang-phuket"}
-{"id":547,"provinceId":43,"name":"กันทรวิชัย","nameEn":"Kantharawichai","slug":"kantharawichai"}
-{"id":548,"provinceId":43,"name":"กุดรัง","nameEn":"Kut Rang","slug":"kut-rang"}
-{"id":549,"provinceId":43,"name":"แกดำ","nameEn":"Kae Dam","slug":"kae-dam"}
-{"id":550,"provinceId":43,"name":"โกสุมพิสัย","nameEn":"Kosum Phisai","slug":"kosum-phisai"}
-{"id":551,"provinceId":43,"name":"ชื่นชม","nameEn":"Chuen Chom","slug":"chuen-chom"}
-{"id":552,"provinceId":43,"name":"เชียงยืน","nameEn":"Chiang Yuen","slug":"chiang-yuen"}
-{"id":553,"provinceId":43,"name":"นาเชือก","nameEn":"Na Chueak","slug":"na-chueak"}
-{"id":554,"provinceId":43,"name":"นาดูน","nameEn":"Na Dun","slug":"na-dun"}
-{"id":555,"provinceId":43,"name":"บรบือ","nameEn":"Borabue","slug":"borabue"}
-{"id":556,"provinceId":43,"name":"พยัคฆภูมิพิสัย","nameEn":"Phayakkhaphum Phisai","slug":"phayakkhaphum-phisai"}
-{"id":557,"provinceId":43,"name":"เมืองมหาสารคาม","nameEn":"Mueang Maha Sarakham","slug":"mueang-maha-sarakham"}
-{"id":558,"provinceId":43,"name":"ยางสีสุราช","nameEn":"Yang Si Surat","slug":"yang-si-surat"}
-{"id":559,"provinceId":43,"name":"วาปีปทุม","nameEn":"Wapi Pathum","slug":"wapi-pathum"}
-{"id":560,"provinceId":44,"name":"คำชะอี","nameEn":"Khamcha-i","slug":"khamcha-i"}
-{"id":561,"provinceId":44,"name":"ดงหลวง","nameEn":"Dong Luang","slug":"dong-luang"}
-{"id":562,"provinceId":44,"name":"ดอนตาล","nameEn":"Don Tan","slug":"don-tan"}
-{"id":563,"provinceId":44,"name":"นิคมคำสร้อย","nameEn":"Nikhom Kham Soi","slug":"nikhom-kham-soi"}
-{"id":564,"provinceId":44,"name":"เมืองมุกดาหาร","nameEn":"Mueang Mukdahan","slug":"mueang-mukdahan"}
-{"id":565,"provinceId":44,"name":"หนองสูง","nameEn":"Nong Sung","slug":"nong-sung"}
-{"id":566,"provinceId":44,"name":"หว้านใหญ่","nameEn":"Wan Yai","slug":"wan-yai"}
-{"id":567,"provinceId":45,"name":"ขุนยวม","nameEn":"Khun Yuam","slug":"khun-yuam"}
-{"id":568,"provinceId":45,"name":"ปางมะผ้า","nameEn":"Pang Mapha","slug":"pang-mapha"}
-{"id":569,"provinceId":45,"name":"ปาย","nameEn":"Pai","slug":"pai"}
-{"id":570,"provinceId":45,"name":"เมืองแม่ฮ่องสอน","nameEn":"Mueang Mae Hong Son","slug":"mueang-mae-hong-son"}
-{"id":571,"provinceId":45,"name":"แม่ลาน้อย","nameEn":"Mae La Noi","slug":"mae-la-noi"}
-{"id":572,"provinceId":45,"name":"แม่สะเรียง","nameEn":"Mae Sariang","slug":"mae-sariang"}
-{"id":573,"provinceId":45,"name":"สบเมย","nameEn":"Sop Moei","slug":"sop-moei"}
-{"id":574,"provinceId":46,"name":"กุดชุม","nameEn":"Kut Chum","slug":"kut-chum"}
-{"id":575,"provinceId":46,"name":"ค้อวัง","nameEn":"Kho Wang","slug":"kho-wang"}
-{"id":576,"provinceId":46,"name":"คำเขื่อนแก้ว","nameEn":"Kham Khuean Kaeo","slug":"kham-khuean-kaeo"}
-{"id":577,"provinceId":46,"name":"ทรายมูล","nameEn":"Sai Mun","slug":"sai-mun"}
-{"id":578,"provinceId":46,"name":"ไทยเจริญ","nameEn":"Thai Charoen","slug":"thai-charoen"}
-{"id":579,"provinceId":46,"name":"ป่าติ้ว","nameEn":"Pa Tio","slug":"pa-tio"}
-{"id":580,"provinceId":46,"name":"มหาชนะชัย","nameEn":"Maha Chana Chai","slug":"maha-chana-chai"}
-{"id":581,"provinceId":46,"name":"เมืองยโสธร","nameEn":"Mueang Yasothon","slug":"mueang-yasothon"}
-{"id":582,"provinceId":46,"name":"เลิงนกทา","nameEn":"Loeng Nok Tha","slug":"loeng-nok-tha"}
-{"id":583,"provinceId":47,"name":"กรงปินัง","nameEn":"Krong Pinang","slug":"krong-pinang"}
-{"id":584,"provinceId":47,"name":"กาบัง","nameEn":"Kabang","slug":"kabang"}
-{"id":585,"provinceId":47,"name":"ธารโต","nameEn":"Than To","slug":"than-to"}
-{"id":586,"provinceId":47,"name":"บันนังสตา","nameEn":"Bannang Sata","slug":"bannang-sata"}
-{"id":587,"provinceId":47,"name":"เบตง","nameEn":"Betong","slug":"betong"}
-{"id":588,"provinceId":47,"name":"เมืองยะลา","nameEn":"Mueang Yala","slug":"mueang-yala"}
-{"id":589,"provinceId":47,"name":"ยะหา","nameEn":"Yaha","slug":"yaha"}
-{"id":590,"provinceId":47,"name":"รามัน","nameEn":"Raman","slug":"raman"}
-{"id":591,"provinceId":48,"name":"เกษตรวิสัย","nameEn":"Kaset Wisai","slug":"kaset-wisai"}
-{"id":592,"provinceId":48,"name":"จตุรพักตรพิมาน","nameEn":"Chaturaphak Phiman","slug":"chaturaphak-phiman"}
-{"id":593,"provinceId":48,"name":"จังหาร","nameEn":"Changhan","slug":"changhan"}
-{"id":594,"provinceId":48,"name":"เชียงขวัญ","nameEn":"Chiang Khwan","slug":"chiang-khwan"}
-{"id":595,"provinceId":48,"name":"ทุ่งเขาหลวง","nameEn":"Thung Khao Luang","slug":"thung-khao-luang"}
-{"id":596,"provinceId":48,"name":"ธวัชบุรี","nameEn":"Thawat Buri","slug":"thawat-buri"}
-{"id":597,"provinceId":48,"name":"ปทุมรัตต์","nameEn":"Pathum Rat","slug":"pathum-rat"}
-{"id":598,"provinceId":48,"name":"พนมไพร","nameEn":"Phanom Phrai","slug":"phanom-phrai"}
-{"id":599,"provinceId":48,"name":"โพธิ์ชัย","nameEn":"Pho Chai","slug":"pho-chai"}
-{"id":600,"provinceId":48,"name":"โพนทราย","nameEn":"Phon Sai","slug":"phon-sai"}
-{"id":601,"provinceId":48,"name":"โพนทอง","nameEn":"Phon Thong","slug":"phon-thong"}
-{"id":602,"provinceId":48,"name":"เมยวดี","nameEn":"Moei Wadi","slug":"moei-wadi"}
-{"id":603,"provinceId":48,"name":"เมืองร้อยเอ็ด","nameEn":"Mueang Roi Et","slug":"mueang-roi-et"}
-{"id":604,"provinceId":48,"name":"เมืองสรวง","nameEn":"Mueang Suang","slug":"mueang-suang"}
-{"id":605,"provinceId":48,"name":"ศรีสมเด็จ","nameEn":"Si Somdet","slug":"si-somdet"}
-{"id":606,"provinceId":48,"name":"สุวรรณภูมิ","nameEn":"Suwannaphum","slug":"suwannaphum"}
-{"id":607,"provinceId":48,"name":"เสลภูมิ","nameEn":"Selaphum","slug":"selaphum"}
-{"id":608,"provinceId":48,"name":"หนองพอก","nameEn":"Nong Phok","slug":"nong-phok"}
-{"id":609,"provinceId":48,"name":"หนองฮี","nameEn":"Nong Hi","slug":"nong-hi"}
-{"id":610,"provinceId":48,"name":"อาจสามารถ","nameEn":"At Samat","slug":"at-samat"}
-{"id":611,"provinceId":49,"name":"กระบุรี","nameEn":"Kra Buri","slug":"kra-buri"}
-{"id":612,"provinceId":49,"name":"กะเปอร์","nameEn":"Kapoe","slug":"kapoe"}
-{"id":613,"provinceId":49,"name":"เมืองระนอง","nameEn":"Mueang Ranong","slug":"mueang-ranong"}
-{"id":614,"provinceId":49,"name":"ละอุ่น","nameEn":"La-un","slug":"la-un"}
-{"id":615,"provinceId":49,"name":"สุขสำราญ","nameEn":"Suk Samran","slug":"suk-samran"}
-{"id":616,"provinceId":50,"name":"แกลง","nameEn":"Klaeng","slug":"klaeng"}
-{"id":617,"provinceId":50,"name":"เขาชะเมา","nameEn":"Khao Chamao","slug":"khao-chamao"}
-{"id":618,"provinceId":50,"name":"นิคมพัฒนา","nameEn":"Nikhom Phatthana","slug":"nikhom-phatthana"}
-{"id":619,"provinceId":50,"name":"บ้านค่าย","nameEn":"Ban Khai","slug":"ban-khai"}
-{"id":620,"provinceId":50,"name":"บ้านฉาง","nameEn":"Ban Chang","slug":"ban-chang"}
-{"id":621,"provinceId":50,"name":"ปลวกแดง","nameEn":"Pluak Daeng","slug":"pluak-daeng"}
-{"id":622,"provinceId":50,"name":"เมืองระยอง","nameEn":"Mueang Rayong","slug":"mueang-rayong"}
-{"id":623,"provinceId":50,"name":"วังจันทร์","nameEn":"Wang Chan","slug":"wang-chan"}
-{"id":624,"provinceId":51,"name":"จอมบึง","nameEn":"Chom Bueng","slug":"chom-bueng"}
-{"id":625,"provinceId":51,"name":"ดำเนินสะดวก","nameEn":"Damnoen Saduak","slug":"damnoen-saduak"}
-{"id":626,"provinceId":51,"name":"บางแพ","nameEn":"Bang Phae","slug":"bang-phae"}
-{"id":627,"provinceId":51,"name":"บ้านคา","nameEn":"Ban Kha","slug":"ban-kha"}
-{"id":628,"provinceId":51,"name":"บ้านโป่ง","nameEn":"Ban Pong","slug":"ban-pong"}
-{"id":629,"provinceId":51,"name":"ปากท่อ","nameEn":"Pak Tho","slug":"pak-tho"}
-{"id":630,"provinceId":51,"name":"โพธาราม","nameEn":"Photharam","slug":"photharam"}
-{"id":631,"provinceId":51,"name":"เมืองราชบุรี","nameEn":"Mueang Ratchaburi","slug":"mueang-ratchaburi"}
-{"id":632,"provinceId":51,"name":"วัดเพลง","nameEn":"Wat Phleng","slug":"wat-phleng"}
-{"id":633,"provinceId":51,"name":"สวนผึ้ง","nameEn":"Suan Phueng","slug":"suan-phueng"}
-{"id":634,"provinceId":52,"name":"โคกเจริญ","nameEn":"Khok Charoen","slug":"khok-charoen"}
-{"id":635,"provinceId":52,"name":"โคกสำโรง","nameEn":"Khok Samrong","slug":"khok-samrong"}
-{"id":636,"provinceId":52,"name":"ชัยบาดาล","nameEn":"Chai Badan","slug":"chai-badan"}
-{"id":637,"provinceId":52,"name":"ท่าวุ้ง","nameEn":"Tha Wung","slug":"tha-wung"}
-{"id":638,"provinceId":52,"name":"ท่าหลวง","nameEn":"Tha Luang","slug":"tha-luang"}
-{"id":639,"provinceId":52,"name":"บ้านหมี่","nameEn":"Ban Mi","slug":"ban-mi"}
-{"id":640,"provinceId":52,"name":"พัฒนานิคม","nameEn":"Phatthana Nikhom","slug":"phatthana-nikhom"}
-{"id":641,"provinceId":52,"name":"เมืองลพบุรี","nameEn":"Mueang Lop Buri","slug":"mueang-lop-buri"}
-{"id":642,"provinceId":52,"name":"ลำสนธิ","nameEn":"Lam Sonthi","slug":"lam-sonthi"}
-{"id":643,"provinceId":52,"name":"สระโบสถ์","nameEn":"Sa Bot","slug":"sa-bot"}
-{"id":644,"provinceId":52,"name":"หนองม่วง","nameEn":"Nong Muang","slug":"nong-muang"}
-{"id":645,"provinceId":53,"name":"เกาะคา","nameEn":"Ko Kha","slug":"ko-kha"}
-{"id":646,"provinceId":53,"name":"งาว","nameEn":"Ngao","slug":"ngao"}
-{"id":647,"provinceId":53,"name":"แจ้ห่ม","nameEn":"Chae Hom","slug":"chae-hom"}
-{"id":648,"provinceId":53,"name":"เถิน","nameEn":"Thoen","slug":"thoen"}
-{"id":649,"provinceId":53,"name":"เมืองปาน","nameEn":"Mueang Pan","slug":"mueang-pan"}
-{"id":650,"provinceId":53,"name":"เมืองลำปาง","nameEn":"Mueang Lampang","slug":"mueang-lampang"}
-{"id":651,"provinceId":53,"name":"แม่ทะ","nameEn":"Mae Tha","slug":"mae-tha"}
-{"id":652,"provinceId":53,"name":"แม่พริก","nameEn":"Mae Phrik","slug":"mae-phrik"}
-{"id":653,"provinceId":53,"name":"แม่เมาะ","nameEn":"Mae Mo","slug":"mae-mo"}
-{"id":654,"provinceId":53,"name":"วังเหนือ","nameEn":"Wang Nuea","slug":"wang-nuea"}
-{"id":655,"provinceId":53,"name":"สบปราบ","nameEn":"Sop Prap","slug":"sop-prap"}
-{"id":656,"provinceId":53,"name":"เสริมงาม","nameEn":"Soem Ngam","slug":"soem-ngam"}
-{"id":657,"provinceId":53,"name":"ห้างฉัตร","nameEn":"Hang Chat","slug":"hang-chat"}
-{"id":658,"provinceId":54,"name":"ทุ่งหัวช้าง","nameEn":"Thung Hua Chang","slug":"thung-hua-chang"}
-{"id":659,"provinceId":54,"name":"บ้านธิ","nameEn":"Ban Thi","slug":"ban-thi"}
-{"id":660,"provinceId":54,"name":"บ้านโฮ่ง","nameEn":"Ban Hong","slug":"ban-hong"}
-{"id":661,"provinceId":54,"name":"ป่าซาง","nameEn":"Pa Sang","slug":"pa-sang"}
-{"id":662,"provinceId":54,"name":"เมืองลำพูน","nameEn":"Mueang Lamphun","slug":"mueang-lamphun"}
-{"id":663,"provinceId":54,"name":"แม่ทา","nameEn":"Mae Tha","slug":"mae-tha"}
-{"id":664,"provinceId":54,"name":"ลี้","nameEn":"Li","slug":"li"}
-{"id":665,"provinceId":54,"name":"เวียงหนองล่อง","nameEn":"Wiang Nong Long","slug":"wiang-nong-long"}
-{"id":666,"provinceId":55,"name":"เชียงคาน","nameEn":"Chiang Khan","slug":"chiang-khan"}
-{"id":667,"provinceId":55,"name":"ด่านซ้าย","nameEn":"Dan Sai","slug":"dan-sai"}
-{"id":668,"provinceId":55,"name":"ท่าลี่","nameEn":"Tha Li","slug":"tha-li"}
-{"id":669,"provinceId":55,"name":"นาด้วง","nameEn":"Na Duang","slug":"na-duang"}
-{"id":670,"provinceId":55,"name":"นาแห้ว","nameEn":"Na Haeo","slug":"na-haeo"}
-{"id":671,"provinceId":55,"name":"ปากชม","nameEn":"Pak Chom","slug":"pak-chom"}
-{"id":672,"provinceId":55,"name":"ผาขาว","nameEn":"Pha Khao","slug":"pha-khao"}
-{"id":673,"provinceId":55,"name":"ภูกระดึง","nameEn":"Phu Kradueng","slug":"phu-kradueng"}
-{"id":674,"provinceId":55,"name":"ภูเรือ","nameEn":"Phu Ruea","slug":"phu-ruea"}
-{"id":675,"provinceId":55,"name":"ภูหลวง","nameEn":"Phu Luang","slug":"phu-luang"}
-{"id":676,"provinceId":55,"name":"เมืองเลย","nameEn":"Mueang Loei","slug":"mueang-loei"}
-{"id":677,"provinceId":55,"name":"วังสะพุง","nameEn":"Wang Saphung","slug":"wang-saphung"}
-{"id":678,"provinceId":55,"name":"หนองหิน","nameEn":"Nong Hin","slug":"nong-hin"}
-{"id":679,"provinceId":55,"name":"เอราวัณ","nameEn":"Erawan","slug":"erawan"}
-{"id":680,"provinceId":56,"name":"กันทรลักษ์","nameEn":"Kantharalak","slug":"kantharalak"}
-{"id":681,"provinceId":56,"name":"กันทรารมย์","nameEn":"Kanthararom","slug":"kanthararom"}
-{"id":682,"provinceId":56,"name":"ขุขันธ์","nameEn":"Khukhan","slug":"khukhan"}
-{"id":683,"provinceId":56,"name":"ขุนหาญ","nameEn":"Khun Han","slug":"khun-han"}
-{"id":684,"provinceId":56,"name":"น้ำเกลี้ยง","nameEn":"Nam Kliang","slug":"nam-kliang"}
-{"id":685,"provinceId":56,"name":"โนนคูณ","nameEn":"Non Khun","slug":"non-khun"}
-{"id":686,"provinceId":56,"name":"บึงบูรพ์","nameEn":"Bueng Bun","slug":"bueng-bun"}
-{"id":687,"provinceId":56,"name":"เบญจลักษ์","nameEn":"Benchalak","slug":"benchalak"}
-{"id":688,"provinceId":56,"name":"ปรางค์กู่","nameEn":"Prang Ku","slug":"prang-ku"}
-{"id":689,"provinceId":56,"name":"พยุห์","nameEn":"Phayu","slug":"phayu"}
-{"id":690,"provinceId":56,"name":"โพธิ์ศรีสุวรรณ","nameEn":"Pho Si Suwan","slug":"pho-si-suwan"}
-{"id":691,"provinceId":56,"name":"ไพรบึง","nameEn":"Phrai Bueng","slug":"phrai-bueng"}
-{"id":692,"provinceId":56,"name":"ภูสิงห์","nameEn":"Phu Sing","slug":"phu-sing"}
-{"id":693,"provinceId":56,"name":"เมืองจันทร์","nameEn":"Mueang Chan","slug":"mueang-chan"}
-{"id":694,"provinceId":56,"name":"เมืองศรีสะเกษ","nameEn":"Mueang Si Sa Ket","slug":"mueang-si-sa-ket"}
-{"id":695,"provinceId":56,"name":"ยางชุมน้อย","nameEn":"Yang Chum Noi","slug":"yang-chum-noi"}
-{"id":696,"provinceId":56,"name":"ราษีไศล","nameEn":"Rasi Salai","slug":"rasi-salai"}
-{"id":697,"provinceId":56,"name":"วังหิน","nameEn":"Wang Hin","slug":"wang-hin"}
-{"id":698,"provinceId":56,"name":"ศรีรัตนะ","nameEn":"Si Rattana","slug":"si-rattana"}
-{"id":699,"provinceId":56,"name":"ศิลาลาด","nameEn":"Sila Lat","slug":"sila-lat"}
-{"id":700,"provinceId":56,"name":"ห้วยทับทัน","nameEn":"Huai Thap Than","slug":"huai-thap-than"}
-{"id":701,"provinceId":56,"name":"อุทุมพรพิสัย","nameEn":"Uthumphon Phisai","slug":"uthumphon-phisai"}
-{"id":702,"provinceId":57,"name":"กุดบาก","nameEn":"Kut Bak","slug":"kut-bak"}
-{"id":703,"provinceId":57,"name":"กุสุมาลย์","nameEn":"Kusuman","slug":"kusuman"}
-{"id":704,"provinceId":57,"name":"คำตากล้า","nameEn":"Kham Ta Kla","slug":"kham-ta-kla"}
-{"id":705,"provinceId":57,"name":"โคกศรีสุพรรณ","nameEn":"Khok Si Suphan","slug":"khok-si-suphan"}
-{"id":706,"provinceId":57,"name":"เจริญศิลป์","nameEn":"Charoen Sin","slug":"charoen-sin"}
-{"id":707,"provinceId":57,"name":"เต่างอย","nameEn":"Tao Ngoi","slug":"tao-ngoi"}
-{"id":708,"provinceId":57,"name":"นิคมน้ำอูน","nameEn":"Nikhom Nam Un","slug":"nikhom-nam-un"}
-{"id":709,"provinceId":57,"name":"บ้านม่วง","nameEn":"Ban Muang","slug":"ban-muang"}
-{"id":710,"provinceId":57,"name":"พรรณานิคม","nameEn":"Phanna Nikhom","slug":"phanna-nikhom"}
-{"id":711,"provinceId":57,"name":"พังโคน","nameEn":"Phang Khon","slug":"phang-khon"}
-{"id":712,"provinceId":57,"name":"โพนนาแก้ว","nameEn":"Phon Na Kaeo","slug":"phon-na-kaeo"}
-{"id":713,"provinceId":57,"name":"ภูพาน","nameEn":"Phu Phan","slug":"phu-phan"}
-{"id":714,"provinceId":57,"name":"เมืองสกลนคร","nameEn":"Mueang Sakon Nakhon","slug":"mueang-sakon-nakhon"}
-{"id":715,"provinceId":57,"name":"วานรนิวาส","nameEn":"Wanon Niwat","slug":"wanon-niwat"}
-{"id":716,"provinceId":57,"name":"วาริชภูมิ","nameEn":"Waritchaphum","slug":"waritchaphum"}
-{"id":717,"provinceId":57,"name":"สว่างแดนดิน","nameEn":"Sawang Daen Din","slug":"sawang-daen-din"}
-{"id":718,"provinceId":57,"name":"ส่องดาว","nameEn":"Song Dao","slug":"song-dao"}
-{"id":719,"provinceId":57,"name":"อากาศอำนวย","nameEn":"Akat Amnuai","slug":"akat-amnuai"}
-{"id":720,"provinceId":58,"name":"กระแสสินธุ์","nameEn":"Krasae Sin","slug":"krasae-sin"}
-{"id":721,"provinceId":58,"name":"คลองหอยโข่ง","nameEn":"Khlong Hoi Khong","slug":"khlong-hoi-khong"}
-{"id":722,"provinceId":58,"name":"ควนเนียง","nameEn":"Khuan Niang","slug":"khuan-niang"}
-{"id":723,"provinceId":58,"name":"จะนะ","nameEn":"Chana","slug":"chana"}
-{"id":724,"provinceId":58,"name":"เทพา","nameEn":"Thepha","slug":"thepha"}
-{"id":725,"provinceId":58,"name":"นาทวี","nameEn":"Na Thawi","slug":"na-thawi"}
-{"id":726,"provinceId":58,"name":"นาหม่อม","nameEn":"Na Mom","slug":"na-mom"}
-{"id":727,"provinceId":58,"name":"บางกล่ำ","nameEn":"Bang Klam","slug":"bang-klam"}
-{"id":728,"provinceId":58,"name":"เมืองสงขลา","nameEn":"Mueang Songkhla","slug":"mueang-songkhla"}
-{"id":729,"provinceId":58,"name":"ระโนด","nameEn":"Ranot","slug":"ranot"}
-{"id":730,"provinceId":58,"name":"รัตภูมิ","nameEn":"Rattaphum","slug":"rattaphum"}
-{"id":731,"provinceId":58,"name":"สทิงพระ","nameEn":"Sathing Phra","slug":"sathing-phra"}
-{"id":732,"provinceId":58,"name":"สะเดา","nameEn":"Sadao","slug":"sadao"}
-{"id":733,"provinceId":58,"name":"สะบ้าย้อย","nameEn":"Saba Yoi","slug":"saba-yoi"}
-{"id":734,"provinceId":58,"name":"สิงหนคร","nameEn":"Singhanakhon","slug":"singhanakhon"}
-{"id":735,"provinceId":58,"name":"หาดใหญ่","nameEn":"Hat Yai","slug":"hat-yai"}
-{"id":736,"provinceId":59,"name":"ควนกาหลง","nameEn":"Khuan Kalong","slug":"khuan-kalong"}
-{"id":737,"provinceId":59,"name":"ควนโดน","nameEn":"Khuan Don","slug":"khuan-don"}
-{"id":738,"provinceId":59,"name":"ท่าแพ","nameEn":"Tha Phae","slug":"tha-phae"}
-{"id":739,"provinceId":59,"name":"ทุ่งหว้า","nameEn":"Thung Wa","slug":"thung-wa"}
-{"id":740,"provinceId":59,"name":"มะนัง","nameEn":"Manang","slug":"manang"}
-{"id":741,"provinceId":59,"name":"เมืองสตูล","nameEn":"Mueang Satun","slug":"mueang-satun"}
-{"id":742,"provinceId":59,"name":"ละงู","nameEn":"La-ngu","slug":"la-ngu"}
-{"id":743,"provinceId":60,"name":"บางบ่อ","nameEn":"Bang Bo","slug":"bang-bo"}
-{"id":744,"provinceId":60,"name":"บางพลี","nameEn":"Bang Phli","slug":"bang-phli"}
-{"id":745,"provinceId":60,"name":"บางเสาธง","nameEn":"Bang Sao Thong","slug":"bang-sao-thong"}
-{"id":746,"provinceId":60,"name":"พระประแดง","nameEn":"Phra Pradaeng","slug":"phra-pradaeng"}
-{"id":747,"provinceId":60,"name":"พระสมุทรเจดีย์","nameEn":"Phra Samut Chedi","slug":"phra-samut-chedi"}
-{"id":748,"provinceId":60,"name":"เมืองสมุทรปราการ","nameEn":"Mueang Samut Prakan","slug":"mueang-samut-prakan"}
-{"id":749,"provinceId":61,"name":"บางคนที","nameEn":"Bang Khonthi","slug":"bang-khonthi"}
-{"id":750,"provinceId":61,"name":"เมืองสมุทรสงคราม","nameEn":"Mueang Samut Songkhram","slug":"mueang-samut-songkhram"}
-{"id":751,"provinceId":61,"name":"อัมพวา","nameEn":"Amphawa","slug":"amphawa"}
-{"id":752,"provinceId":62,"name":"กระทุ่มแบน","nameEn":"Krathum Baen","slug":"krathum-baen"}
-{"id":753,"provinceId":62,"name":"บ้านแพ้ว","nameEn":"Ban Phaeo","slug":"ban-phaeo"}
-{"id":754,"provinceId":62,"name":"เมืองสมุทรสาคร","nameEn":"Mueang Samut Sakhon","slug":"mueang-samut-sakhon"}
-{"id":755,"provinceId":63,"name":"เขาฉกรรจ์","nameEn":"Khao Chakan","slug":"khao-chakan"}
-{"id":756,"provinceId":63,"name":"คลองหาด","nameEn":"Khlong Hat","slug":"khlong-hat"}
-{"id":757,"provinceId":63,"name":"โคกสูง","nameEn":"Khok Sung","slug":"khok-sung"}
-{"id":758,"provinceId":63,"name":"ตาพระยา","nameEn":"Ta Phraya","slug":"ta-phraya"}
-{"id":759,"provinceId":63,"name":"เมืองสระแก้ว","nameEn":"Mueang Sa Kaeo","slug":"mueang-sa-kaeo"}
-{"id":760,"provinceId":63,"name":"วังน้ำเย็น","nameEn":"Wang Nam Yen","slug":"wang-nam-yen"}
-{"id":761,"provinceId":63,"name":"วังสมบูรณ์","nameEn":"Wang Sombun","slug":"wang-sombun"}
-{"id":762,"provinceId":63,"name":"วัฒนานคร","nameEn":"Watthana Nakhon","slug":"watthana-nakhon"}
-{"id":763,"provinceId":63,"name":"อรัญประเทศ","nameEn":"Aranyaprathet","slug":"aranyaprathet"}
-{"id":764,"provinceId":64,"name":"แก่งคอย","nameEn":"Kaeng Khoi","slug":"kaeng-khoi"}
-{"id":765,"provinceId":64,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
-{"id":766,"provinceId":64,"name":"ดอนพุด","nameEn":"Don Phut","slug":"don-phut"}
-{"id":767,"provinceId":64,"name":"บ้านหมอ","nameEn":"Ban Mo","slug":"ban-mo"}
-{"id":768,"provinceId":64,"name":"พระพุทธบาท","nameEn":"Phra Phutthabat","slug":"phra-phutthabat"}
-{"id":769,"provinceId":64,"name":"มวกเหล็ก","nameEn":"Muak Lek","slug":"muak-lek"}
-{"id":770,"provinceId":64,"name":"เมืองสระบุรี","nameEn":"Mueang Saraburi","slug":"mueang-saraburi"}
-{"id":771,"provinceId":64,"name":"วังม่วง","nameEn":"Wang Muang","slug":"wang-muang"}
-{"id":772,"provinceId":64,"name":"วิหารแดง","nameEn":"Wihan Daeng","slug":"wihan-daeng"}
-{"id":773,"provinceId":64,"name":"เสาไห้","nameEn":"Sao Hai","slug":"sao-hai"}
-{"id":774,"provinceId":64,"name":"หนองแค","nameEn":"Nong Khae","slug":"nong-khae"}
-{"id":775,"provinceId":64,"name":"หนองแซง","nameEn":"Nong Saeng","slug":"nong-saeng"}
-{"id":776,"provinceId":64,"name":"หนองโดน","nameEn":"Nong Don","slug":"nong-don"}
-{"id":777,"provinceId":65,"name":"ค่ายบางระจัน","nameEn":"Khai Bang Rachan","slug":"khai-bang-rachan"}
-{"id":778,"provinceId":65,"name":"ท่าช้าง","nameEn":"Tha Chang","slug":"tha-chang"}
-{"id":779,"provinceId":65,"name":"บางระจัน","nameEn":"Bang Rachan","slug":"bang-rachan"}
-{"id":780,"provinceId":65,"name":"พรหมบุรี","nameEn":"Phrom Buri","slug":"phrom-buri"}
-{"id":781,"provinceId":65,"name":"เมืองสิงห์บุรี","nameEn":"Mueang Sing Buri","slug":"mueang-sing-buri"}
-{"id":782,"provinceId":65,"name":"อินทร์บุรี","nameEn":"In Buri","slug":"in-buri"}
-{"id":783,"provinceId":66,"name":"กงไกรลาศ","nameEn":"Kong Krailat","slug":"kong-krailat"}
-{"id":784,"provinceId":66,"name":"คีรีมาศ","nameEn":"Khiri Mat","slug":"khiri-mat"}
-{"id":785,"provinceId":66,"name":"ทุ่งเสลี่ยม","nameEn":"Thung Saliam","slug":"thung-saliam"}
-{"id":786,"provinceId":66,"name":"บ้านด่านลานหอย","nameEn":"Ban Dan Lan Hoi","slug":"ban-dan-lan-hoi"}
-{"id":787,"provinceId":66,"name":"เมืองสุโขทัย","nameEn":"Mueang Sukhothai","slug":"mueang-sukhothai"}
-{"id":788,"provinceId":66,"name":"ศรีนคร","nameEn":"Si Nakhon","slug":"si-nakhon"}
-{"id":789,"provinceId":66,"name":"ศรีสัชนาลัย","nameEn":"Si Satchanalai","slug":"si-satchanalai"}
-{"id":790,"provinceId":66,"name":"ศรีสำโรง","nameEn":"Si Samrong","slug":"si-samrong"}
-{"id":791,"provinceId":66,"name":"สวรรคโลก","nameEn":"Sawankhalok","slug":"sawankhalok"}
-{"id":792,"provinceId":67,"name":"ดอนเจดีย์","nameEn":"Don Chedi","slug":"don-chedi"}
-{"id":793,"provinceId":67,"name":"ด่านช้าง","nameEn":"Dan Chang","slug":"dan-chang"}
-{"id":794,"provinceId":67,"name":"เดิมบางนางบวช","nameEn":"Doem Bang Nang Buat","slug":"doem-bang-nang-buat"}
-{"id":795,"provinceId":67,"name":"บางปลาม้า","nameEn":"Bang Pla Ma","slug":"bang-pla-ma"}
-{"id":796,"provinceId":67,"name":"เมืองสุพรรณบุรี","nameEn":"Mueang Suphan Buri","slug":"mueang-suphan-buri"}
-{"id":797,"provinceId":67,"name":"ศรีประจันต์","nameEn":"Si Prachan","slug":"si-prachan"}
-{"id":798,"provinceId":67,"name":"สองพี่น้อง","nameEn":"Song Phi Nong","slug":"song-phi-nong"}
-{"id":799,"provinceId":67,"name":"สามชุก","nameEn":"Sam Chuk","slug":"sam-chuk"}
-{"id":800,"provinceId":67,"name":"หนองหญ้าไซ","nameEn":"Nong Ya Sai","slug":"nong-ya-sai"}
-{"id":801,"provinceId":67,"name":"อู่ทอง","nameEn":"U Thong","slug":"u-thong"}
-{"id":802,"provinceId":68,"name":"กาญจนดิษฐ์","nameEn":"Kanchanadit","slug":"kanchanadit"}
-{"id":803,"provinceId":68,"name":"เกาะพะงัน","nameEn":"Ko Pha-ngan","slug":"ko-pha-ngan"}
-{"id":804,"provinceId":68,"name":"เกาะสมุย","nameEn":"Ko Samui","slug":"ko-samui"}
-{"id":805,"provinceId":68,"name":"คีรีรัฐนิคม","nameEn":"Khiri Rat Nikhom","slug":"khiri-rat-nikhom"}
-{"id":806,"provinceId":68,"name":"เคียนซา","nameEn":"Khian Sa","slug":"khian-sa"}
-{"id":807,"provinceId":68,"name":"ชัยบุรี","nameEn":"Chai Buri","slug":"chai-buri"}
-{"id":808,"provinceId":68,"name":"ไชยา","nameEn":"Chaiya","slug":"chaiya"}
-{"id":809,"provinceId":68,"name":"ดอนสัก","nameEn":"Don Sak","slug":"don-sak"}
-{"id":810,"provinceId":68,"name":"ท่าฉาง","nameEn":"Tha Chang","slug":"tha-chang"}
-{"id":811,"provinceId":68,"name":"ท่าชนะ","nameEn":"Tha Chana","slug":"tha-chana"}
-{"id":812,"provinceId":68,"name":"บ้านตาขุน","nameEn":"Ban Ta Khun","slug":"ban-ta-khun"}
-{"id":813,"provinceId":68,"name":"บ้านนาเดิม","nameEn":"Ban Na Doem","slug":"ban-na-doem"}
-{"id":814,"provinceId":68,"name":"บ้านนาสาร","nameEn":"Ban Na San","slug":"ban-na-san"}
-{"id":815,"provinceId":68,"name":"พนม","nameEn":"Phanom","slug":"phanom"}
-{"id":816,"provinceId":68,"name":"พระแสง","nameEn":"Phrasaeng","slug":"phrasaeng"}
-{"id":817,"provinceId":68,"name":"พุนพิน","nameEn":"Phunphin","slug":"phunphin"}
-{"id":818,"provinceId":68,"name":"เมืองสุราษฎร์ธานี","nameEn":"Mueang Surat Thani","slug":"mueang-surat-thani"}
-{"id":819,"provinceId":68,"name":"วิภาวดี","nameEn":"Vibhavadi","slug":"vibhavadi"}
-{"id":820,"provinceId":68,"name":"เวียงสระ","nameEn":"Wiang Sa","slug":"wiang-sa"}
-{"id":821,"provinceId":69,"name":"กาบเชิง","nameEn":"Kap Choeng","slug":"kap-choeng"}
-{"id":822,"provinceId":69,"name":"เขวาสินรินทร์","nameEn":"Khwao Sinrin","slug":"khwao-sinrin"}
-{"id":823,"provinceId":69,"name":"จอมพระ","nameEn":"Chom Phra","slug":"chom-phra"}
-{"id":824,"provinceId":69,"name":"ชุมพลบุรี","nameEn":"Chumphon Buri","slug":"chumphon-buri"}
-{"id":825,"provinceId":69,"name":"ท่าตูม","nameEn":"Tha Tum","slug":"tha-tum"}
-{"id":826,"provinceId":69,"name":"โนนนารายณ์","nameEn":"Non Narai","slug":"non-narai"}
-{"id":827,"provinceId":69,"name":"บัวเชด","nameEn":"Buachet","slug":"buachet"}
-{"id":828,"provinceId":69,"name":"ปราสาท","nameEn":"Prasat","slug":"prasat"}
-{"id":829,"provinceId":69,"name":"พนมดงรัก","nameEn":"Phanom Dong Rak","slug":"phanom-dong-rak"}
-{"id":830,"provinceId":69,"name":"เมืองสุรินทร์","nameEn":"Mueang Surin","slug":"mueang-surin"}
-{"id":831,"provinceId":69,"name":"รัตนบุรี","nameEn":"Rattanaburi","slug":"rattanaburi"}
-{"id":832,"provinceId":69,"name":"ลำดวน","nameEn":"Lamduan","slug":"lamduan"}
-{"id":833,"provinceId":69,"name":"ศรีณรงค์","nameEn":"Si Narong","slug":"si-narong"}
-{"id":834,"provinceId":69,"name":"ศีขรภูมิ","nameEn":"Sikhoraphum","slug":"sikhoraphum"}
-{"id":835,"provinceId":69,"name":"สนม","nameEn":"Sanom","slug":"sanom"}
-{"id":836,"provinceId":69,"name":"สังขะ","nameEn":"Sangkha","slug":"sangkha"}
-{"id":837,"provinceId":69,"name":"สำโรงทาบ","nameEn":"Samrong Thap","slug":"samrong-thap"}
-{"id":838,"provinceId":70,"name":"ท่าบ่อ","nameEn":"Tha Bo","slug":"tha-bo"}
-{"id":839,"provinceId":70,"name":"เฝ้าไร่","nameEn":"Fao Rai","slug":"fao-rai"}
-{"id":840,"provinceId":70,"name":"โพธิ์ตาก","nameEn":"Pho Tak","slug":"pho-tak"}
-{"id":841,"provinceId":70,"name":"โพนพิสัย","nameEn":"Phon Phisai","slug":"phon-phisai"}
-{"id":842,"provinceId":70,"name":"เมืองหนองคาย","nameEn":"Mueang Nong Khai","slug":"mueang-nong-khai"}
-{"id":843,"provinceId":70,"name":"รัตนวาปี","nameEn":"Rattanawapi","slug":"rattanawapi"}
-{"id":844,"provinceId":70,"name":"ศรีเชียงใหม่","nameEn":"Si Chiang Mai","slug":"si-chiang-mai"}
-{"id":845,"provinceId":70,"name":"สระใคร","nameEn":"Sakhrai","slug":"sakhrai"}
-{"id":846,"provinceId":70,"name":"สังคม","nameEn":"Sangkhom","slug":"sangkhom"}
-{"id":847,"provinceId":71,"name":"นากลาง","nameEn":"Na Klang","slug":"na-klang"}
-{"id":848,"provinceId":71,"name":"นาวัง","nameEn":"Na Wang","slug":"na-wang"}
-{"id":849,"provinceId":71,"name":"โนนสัง","nameEn":"Non Sang","slug":"non-sang"}
-{"id":850,"provinceId":71,"name":"เมืองหนองบัวลำภู","nameEn":"Mueang Nong Bua Lam Phu","slug":"mueang-nong-bua-lam-phu"}
-{"id":851,"provinceId":71,"name":"ศรีบุญเรือง","nameEn":"Si Bun Rueang","slug":"si-bun-rueang"}
-{"id":852,"provinceId":71,"name":"สุวรรณคูหา","nameEn":"Suwannakhuha","slug":"suwannakhuha"}
-{"id":853,"provinceId":72,"name":"ไชโย","nameEn":"Chaiyo","slug":"chaiyo"}
-{"id":854,"provinceId":72,"name":"ป่าโมก","nameEn":"Pa Mok","slug":"pa-mok"}
-{"id":855,"provinceId":72,"name":"โพธิ์ทอง","nameEn":"Pho Thong","slug":"pho-thong"}
-{"id":856,"provinceId":72,"name":"เมืองอ่างทอง","nameEn":"Mueang Ang Thong","slug":"mueang-ang-thong"}
-{"id":857,"provinceId":72,"name":"วิเศษชัยชาญ","nameEn":"Wiset Chai Chan","slug":"wiset-chai-chan"}
-{"id":858,"provinceId":72,"name":"สามโก้","nameEn":"Samko","slug":"samko"}
-{"id":859,"provinceId":72,"name":"แสวงหา","nameEn":"Sawaeng Ha","slug":"sawaeng-ha"}
-{"id":860,"provinceId":73,"name":"ชานุมาน","nameEn":"Chanuman","slug":"chanuman"}
-{"id":861,"provinceId":73,"name":"ปทุมราชวงศา","nameEn":"Pathum Ratchawongsa","slug":"pathum-ratchawongsa"}
-{"id":862,"provinceId":73,"name":"พนา","nameEn":"Phana","slug":"phana"}
-{"id":863,"provinceId":73,"name":"เมืองอำนาจเจริญ","nameEn":"Mueang Amnat Charoen","slug":"mueang-amnat-charoen"}
-{"id":864,"provinceId":73,"name":"ลืออำนาจ","nameEn":"Lue Amnat","slug":"lue-amnat"}
-{"id":865,"provinceId":73,"name":"เสนางคนิคม","nameEn":"Senangkhanikhom","slug":"senangkhanikhom"}
-{"id":866,"provinceId":73,"name":"หัวตะพาน","nameEn":"Hua Taphan","slug":"hua-taphan"}
-{"id":867,"provinceId":74,"name":"กุดจับ","nameEn":"Kut Chap","slug":"kut-chap"}
-{"id":868,"provinceId":74,"name":"กุมภวาปี","nameEn":"Kumphawapi","slug":"kumphawapi"}
-{"id":869,"provinceId":74,"name":"กู่แก้ว","nameEn":"Ku Kaeo","slug":"ku-kaeo"}
-{"id":870,"provinceId":74,"name":"ไชยวาน","nameEn":"Chai Wan","slug":"chai-wan"}
-{"id":871,"provinceId":74,"name":"ทุ่งฝน","nameEn":"Thung Fon","slug":"thung-fon"}
-{"id":872,"provinceId":74,"name":"นายูง","nameEn":"Na Yung","slug":"na-yung"}
-{"id":873,"provinceId":74,"name":"น้ำโสม","nameEn":"Nam Som","slug":"nam-som"}
-{"id":874,"provinceId":74,"name":"โนนสะอาด","nameEn":"Non Sa-at","slug":"non-sa-at"}
-{"id":875,"provinceId":74,"name":"บ้านดุง","nameEn":"Ban Dung","slug":"ban-dung"}
-{"id":876,"provinceId":74,"name":"บ้านผือ","nameEn":"Ban Phue","slug":"ban-phue"}
-{"id":877,"provinceId":74,"name":"ประจักษ์ศิลปาคม","nameEn":"Prachak Sinlapakhom","slug":"prachak-sinlapakhom"}
-{"id":878,"provinceId":74,"name":"พิบูลย์รักษ์","nameEn":"Phibun Rak","slug":"phibun-rak"}
-{"id":879,"provinceId":74,"name":"เพ็ญ","nameEn":"Phen","slug":"phen"}
-{"id":880,"provinceId":74,"name":"เมืองอุดรธานี","nameEn":"Mueang Udon Thani","slug":"mueang-udon-thani"}
-{"id":881,"provinceId":74,"name":"วังสามหมอ","nameEn":"Wang Sam Mo","slug":"wang-sam-mo"}
-{"id":882,"provinceId":74,"name":"ศรีธาตุ","nameEn":"Si That","slug":"si-that"}
-{"id":883,"provinceId":74,"name":"สร้างคอม","nameEn":"Sang Khom","slug":"sang-khom"}
-{"id":884,"provinceId":74,"name":"หนองวัวซอ","nameEn":"Nong Wua So","slug":"nong-wua-so"}
-{"id":885,"provinceId":74,"name":"หนองแสง","nameEn":"Nong Saeng","slug":"nong-saeng"}
-{"id":886,"provinceId":74,"name":"หนองหาน","nameEn":"Nong Han","slug":"nong-han"}
-{"id":887,"provinceId":75,"name":"ตรอน","nameEn":"Tron","slug":"tron"}
-{"id":888,"provinceId":75,"name":"ทองแสนขัน","nameEn":"Thong Saen Khan","slug":"thong-saen-khan"}
-{"id":889,"provinceId":75,"name":"ท่าปลา","nameEn":"Tha Pla","slug":"tha-pla"}
-{"id":890,"provinceId":75,"name":"น้ำปาด","nameEn":"Nam Pat","slug":"nam-pat"}
-{"id":891,"provinceId":75,"name":"บ้านโคก","nameEn":"Ban Khok","slug":"ban-khok"}
-{"id":892,"provinceId":75,"name":"พิชัย","nameEn":"Phichai","slug":"phichai"}
-{"id":893,"provinceId":75,"name":"ฟากท่า","nameEn":"Fak Tha","slug":"fak-tha"}
-{"id":894,"provinceId":75,"name":"เมืองอุตรดิตถ์","nameEn":"Mueang Uttaradit","slug":"mueang-uttaradit"}
-{"id":895,"provinceId":75,"name":"ลับแล","nameEn":"Laplae","slug":"laplae"}
-{"id":896,"provinceId":76,"name":"ทัพทัน","nameEn":"Thap Than","slug":"thap-than"}
-{"id":897,"provinceId":76,"name":"บ้านไร่","nameEn":"Ban Rai","slug":"ban-rai"}
-{"id":898,"provinceId":76,"name":"เมืองอุทัยธานี","nameEn":"Mueang Uthai Thani","slug":"mueang-uthai-thani"}
-{"id":899,"provinceId":76,"name":"ลานสัก","nameEn":"Lan Sak","slug":"lan-sak"}
-{"id":900,"provinceId":76,"name":"สว่างอารมณ์","nameEn":"Sawang Arom","slug":"sawang-arom"}
-{"id":901,"provinceId":76,"name":"หนองขาหย่าง","nameEn":"Nong Khayang","slug":"nong-khayang"}
-{"id":902,"provinceId":76,"name":"หนองฉาง","nameEn":"Nong Chang","slug":"nong-chang"}
-{"id":903,"provinceId":76,"name":"ห้วยคต","nameEn":"Huai Khot","slug":"huai-khot"}
-{"id":904,"provinceId":77,"name":"กุดข้าวปุ้น","nameEn":"Kut Khaopun","slug":"kut-khaopun"}
-{"id":905,"provinceId":77,"name":"เขมราฐ","nameEn":"Khemarat","slug":"khemarat"}
-{"id":906,"provinceId":77,"name":"เขื่องใน","nameEn":"Khueang Nai","slug":"khueang-nai"}
-{"id":907,"provinceId":77,"name":"โขงเจียม","nameEn":"Khong Chiam","slug":"khong-chiam"}
-{"id":908,"provinceId":77,"name":"ดอนมดแดง","nameEn":"Don Mot Daeng","slug":"don-mot-daeng"}
-{"id":909,"provinceId":77,"name":"เดชอุดม","nameEn":"Det Udom","slug":"det-udom"}
-{"id":910,"provinceId":77,"name":"ตระการพืชผล","nameEn":"Trakan Phuet Phon","slug":"trakan-phuet-phon"}
-{"id":911,"provinceId":77,"name":"ตาลสุม","nameEn":"Tan Sum","slug":"tan-sum"}
-{"id":912,"provinceId":77,"name":"ทุ่งศรีอุดม","nameEn":"Thung Si Udom","slug":"thung-si-udom"}
-{"id":913,"provinceId":77,"name":"นาจะหลวย","nameEn":"Na Chaluai","slug":"na-chaluai"}
-{"id":914,"provinceId":77,"name":"นาตาล","nameEn":"Na Tan","slug":"na-tan"}
-{"id":915,"provinceId":77,"name":"นาเยีย","nameEn":"Na Yia","slug":"na-yia"}
-{"id":916,"provinceId":77,"name":"น้ำขุ่น","nameEn":"Nam Khun","slug":"nam-khun"}
-{"id":917,"provinceId":77,"name":"น้ำยืน","nameEn":"Nam Yuen","slug":"nam-yuen"}
-{"id":918,"provinceId":77,"name":"บุณฑริก","nameEn":"Buntharik","slug":"buntharik"}
-{"id":919,"provinceId":77,"name":"พิบูลมังสาหาร","nameEn":"Phibun Mangsahan","slug":"phibun-mangsahan"}
-{"id":920,"provinceId":77,"name":"โพธิ์ไทร","nameEn":"Pho Sai","slug":"pho-sai"}
-{"id":921,"provinceId":77,"name":"ม่วงสามสิบ","nameEn":"Muang Sam Sip","slug":"muang-sam-sip"}
-{"id":922,"provinceId":77,"name":"เมืองอุบลราชธานี","nameEn":"Mueang Ubon Ratchathani","slug":"mueang-ubon-ratchathani"}
-{"id":923,"provinceId":77,"name":"วารินชำราบ","nameEn":"Warin Chamrap","slug":"warin-chamrap"}
-{"id":924,"provinceId":77,"name":"ศรีเมืองใหม่","nameEn":"Si Mueang Mai","slug":"si-mueang-mai"}
-{"id":925,"provinceId":77,"name":"สว่างวีระวงศ์","nameEn":"Sawang Wirawong","slug":"sawang-wirawong"}
-{"id":926,"provinceId":77,"name":"สำโรง","nameEn":"Samrong","slug":"samrong"}
-{"id":927,"provinceId":77,"name":"สิรินธร","nameEn":"Sirindhorn","slug":"sirindhorn"}
-{"id":928,"provinceId":77,"name":"เหล่าเสือโก้ก","nameEn":"Lao Suea Kok","slug":"lao-suea-kok"}
+{"id":8103,"provinceId":81,"name":"เกาะลันตา","nameEn":"Ko Lanta","slug":"ko-lanta"}
+{"id":8102,"provinceId":81,"name":"เขาพนม","nameEn":"Khao Phanom","slug":"khao-phanom"}
+{"id":8104,"provinceId":81,"name":"คลองท่อม","nameEn":"Khlong Thom","slug":"khlong-thom"}
+{"id":8106,"provinceId":81,"name":"ปลายพระยา","nameEn":"Plai Phraya","slug":"plai-phraya"}
+{"id":8101,"provinceId":81,"name":"เมืองกระบี่","nameEn":"Mueang Krabi","slug":"mueang-krabi"}
+{"id":8107,"provinceId":81,"name":"ลำทับ","nameEn":"Lam Thap","slug":"lam-thap"}
+{"id":8108,"provinceId":81,"name":"เหนือคลอง","nameEn":"Nuea Khlong","slug":"nuea-khlong"}
+{"id":8105,"provinceId":81,"name":"อ่าวลึก","nameEn":"Ao Luek","slug":"ao-luek"}
+{"id":1033,"provinceId":10,"name":"คลองเตย","nameEn":"Khlong Toei","slug":"khlong-toei"}
+{"id":1018,"provinceId":10,"name":"คลองสาน","nameEn":"Khlong San","slug":"khlong-san"}
+{"id":1046,"provinceId":10,"name":"คลองสามวา","nameEn":"Khlong Sam Wa","slug":"khlong-sam-wa"}
+{"id":1043,"provinceId":10,"name":"คันนายาว","nameEn":"Khan Na Yao","slug":"khan-na-yao"}
+{"id":1030,"provinceId":10,"name":"จตุจักร","nameEn":"Chatuchak","slug":"chatuchak"}
+{"id":1035,"provinceId":10,"name":"จอมทอง","nameEn":"Chom Thong","slug":"chom-thong"}
+{"id":1036,"provinceId":10,"name":"ดอนเมือง","nameEn":"Don Mueang","slug":"don-mueang"}
+{"id":1026,"provinceId":10,"name":"ดินแดง","nameEn":"Din Daeng","slug":"din-daeng"}
+{"id":1002,"provinceId":10,"name":"ดุสิต","nameEn":"Dusit","slug":"dusit"}
+{"id":1019,"provinceId":10,"name":"ตลิ่งชัน","nameEn":"Taling Chan","slug":"taling-chan"}
+{"id":1048,"provinceId":10,"name":"ทวีวัฒนา","nameEn":"Thawi Watthana","slug":"thawi-watthana"}
+{"id":1049,"provinceId":10,"name":"ทุ่งครุ","nameEn":"Thung Khru","slug":"thung-khru"}
+{"id":1015,"provinceId":10,"name":"ธนบุรี","nameEn":"Thon Buri","slug":"thon-buri"}
+{"id":1020,"provinceId":10,"name":"บางกอกน้อย","nameEn":"Bangkok Noi","slug":"bangkok-noi"}
+{"id":1016,"provinceId":10,"name":"บางกอกใหญ่","nameEn":"Bangkok Yai","slug":"bangkok-yai"}
+{"id":1006,"provinceId":10,"name":"บางกะปิ","nameEn":"Bang Kapi","slug":"bang-kapi"}
+{"id":1021,"provinceId":10,"name":"บางขุนเทียน","nameEn":"Bang Khun Thian","slug":"bang-khun-thian"}
+{"id":1005,"provinceId":10,"name":"บางเขน","nameEn":"Bang Khen","slug":"bang-khen"}
+{"id":1031,"provinceId":10,"name":"บางคอแหลม","nameEn":"Bang Kho Laem","slug":"bang-kho-laem"}
+{"id":1040,"provinceId":10,"name":"บางแค","nameEn":"Bang Khae","slug":"bang-khae"}
+{"id":1029,"provinceId":10,"name":"บางซื่อ","nameEn":"Bang Sue","slug":"bang-sue"}
+{"id":1047,"provinceId":10,"name":"บางนา","nameEn":"Bang Na","slug":"bang-na"}
+{"id":1050,"provinceId":10,"name":"บางบอน","nameEn":"Bang Bon","slug":"bang-bon"}
+{"id":1025,"provinceId":10,"name":"บางพลัด","nameEn":"Bang Phlat","slug":"bang-phlat"}
+{"id":1004,"provinceId":10,"name":"บางรัก","nameEn":"Bang Rak","slug":"bang-rak"}
+{"id":1027,"provinceId":10,"name":"บึงกุ่ม","nameEn":"Bueng Kum","slug":"bueng-kum"}
+{"id":1007,"provinceId":10,"name":"ปทุมวัน","nameEn":"Pathum Wan","slug":"pathum-wan"}
+{"id":1032,"provinceId":10,"name":"ประเวศ","nameEn":"Prawet","slug":"prawet"}
+{"id":1008,"provinceId":10,"name":"ป้อมปราบศัตรูพ่าย","nameEn":"Pom Prap Sattru Phai","slug":"pom-prap-sattru-phai"}
+{"id":1014,"provinceId":10,"name":"พญาไท","nameEn":"Phaya Thai","slug":"phaya-thai"}
+{"id":1009,"provinceId":10,"name":"พระโขนง","nameEn":"Phra Khanong","slug":"phra-khanong"}
+{"id":1001,"provinceId":10,"name":"พระนคร","nameEn":"Phra Nakhon","slug":"phra-nakhon"}
+{"id":1022,"provinceId":10,"name":"ภาษีเจริญ","nameEn":"Phasi Charoen","slug":"phasi-charoen"}
+{"id":1010,"provinceId":10,"name":"มีนบุรี","nameEn":"Min Buri","slug":"min-buri"}
+{"id":1012,"provinceId":10,"name":"ยานนาวา","nameEn":"Yan Nawa","slug":"yan-nawa"}
+{"id":1037,"provinceId":10,"name":"ราชเทวี","nameEn":"Ratchathewi","slug":"ratchathewi"}
+{"id":1024,"provinceId":10,"name":"ราษฎร์บูรณะ","nameEn":"Rat Burana","slug":"rat-burana"}
+{"id":1011,"provinceId":10,"name":"ลาดกระบัง","nameEn":"Lat Krabang","slug":"lat-krabang"}
+{"id":1038,"provinceId":10,"name":"ลาดพร้าว","nameEn":"Lat Phrao","slug":"lat-phrao"}
+{"id":1045,"provinceId":10,"name":"วังทองหลาง","nameEn":"Wang Thonglang","slug":"wang-thonglang"}
+{"id":1039,"provinceId":10,"name":"วัฒนา","nameEn":"Vadhana","slug":"vadhana"}
+{"id":1034,"provinceId":10,"name":"สวนหลวง","nameEn":"Suan Luang","slug":"suan-luang"}
+{"id":1044,"provinceId":10,"name":"สะพานสูง","nameEn":"Saphan Sung","slug":"saphan-sung"}
+{"id":1013,"provinceId":10,"name":"สัมพันธวงศ์","nameEn":"Samphanthawong","slug":"samphanthawong"}
+{"id":1028,"provinceId":10,"name":"สาทร","nameEn":"Sathon","slug":"sathon"}
+{"id":1042,"provinceId":10,"name":"สายไหม","nameEn":"Sai Mai","slug":"sai-mai"}
+{"id":1023,"provinceId":10,"name":"หนองแขม","nameEn":"Nong Khaem","slug":"nong-khaem"}
+{"id":1003,"provinceId":10,"name":"หนองจอก","nameEn":"Nong Chok","slug":"nong-chok"}
+{"id":1041,"provinceId":10,"name":"หลักสี่","nameEn":"Lak Si","slug":"lak-si"}
+{"id":1017,"provinceId":10,"name":"ห้วยขวาง","nameEn":"Huai Khwang","slug":"huai-khwang"}
+{"id":7111,"provinceId":71,"name":"ด่านมะขามเตี้ย","nameEn":"Dan Makham Tia","slug":"dan-makham-tia"}
+{"id":7107,"provinceId":71,"name":"ทองผาภูมิ","nameEn":"Thong Pha Phum","slug":"thong-pha-phum"}
+{"id":7106,"provinceId":71,"name":"ท่าม่วง","nameEn":"Tha Muang","slug":"tha-muang"}
+{"id":7105,"provinceId":71,"name":"ท่ามะกา","nameEn":"Tha Maka","slug":"tha-maka"}
+{"id":7102,"provinceId":71,"name":"ไทรโยค","nameEn":"Sai Yok","slug":"sai-yok"}
+{"id":7103,"provinceId":71,"name":"บ่อพลอย","nameEn":"Bo Phloi","slug":"bo-phloi"}
+{"id":7109,"provinceId":71,"name":"พนมทวน","nameEn":"Phanom Thuan","slug":"phanom-thuan"}
+{"id":7101,"provinceId":71,"name":"เมืองกาญจนบุรี","nameEn":"Mueang Kanchanaburi","slug":"mueang-kanchanaburi"}
+{"id":7110,"provinceId":71,"name":"เลาขวัญ","nameEn":"Lao Khwan","slug":"lao-khwan"}
+{"id":7104,"provinceId":71,"name":"ศรีสวัสดิ์","nameEn":"Si Sawat","slug":"si-sawat"}
+{"id":7108,"provinceId":71,"name":"สังขละบุรี","nameEn":"Sangkhla Buri","slug":"sangkhla-buri"}
+{"id":7112,"provinceId":71,"name":"หนองปรือ","nameEn":"Nong Prue","slug":"nong-prue"}
+{"id":7113,"provinceId":71,"name":"ห้วยกระเจา","nameEn":"Huai Krachao","slug":"huai-krachao"}
+{"id":4603,"provinceId":46,"name":"กมลาไสย","nameEn":"Kamalasai","slug":"kamalasai"}
+{"id":4605,"provinceId":46,"name":"กุฉินารายณ์","nameEn":"Kuchinarai","slug":"kuchinarai"}
+{"id":4606,"provinceId":46,"name":"เขาวง","nameEn":"Khao Wong","slug":"khao-wong"}
+{"id":4610,"provinceId":46,"name":"คำม่วง","nameEn":"Kham Muang","slug":"kham-muang"}
+{"id":4618,"provinceId":46,"name":"ฆ้องชัย","nameEn":"Khong Chai","slug":"khong-chai"}
+{"id":4617,"provinceId":46,"name":"ดอนจาน","nameEn":"Don Chan","slug":"don-chan"}
+{"id":4611,"provinceId":46,"name":"ท่าคันโท","nameEn":"Tha Khantho","slug":"tha-khantho"}
+{"id":4616,"provinceId":46,"name":"นาคู","nameEn":"Na Khu","slug":"na-khu"}
+{"id":4602,"provinceId":46,"name":"นามน","nameEn":"Na Mon","slug":"na-mon"}
+{"id":4601,"provinceId":46,"name":"เมืองกาฬสินธุ์","nameEn":"Mueang Kalasin","slug":"mueang-kalasin"}
+{"id":4607,"provinceId":46,"name":"ยางตลาด","nameEn":"Yang Talat","slug":"yang-talat"}
+{"id":4604,"provinceId":46,"name":"ร่องคำ","nameEn":"Rong Kham","slug":"rong-kham"}
+{"id":4613,"provinceId":46,"name":"สมเด็จ","nameEn":"Somdet","slug":"somdet"}
+{"id":4609,"provinceId":46,"name":"สหัสขันธ์","nameEn":"Sahatsakhan","slug":"sahatsakhan"}
+{"id":4615,"provinceId":46,"name":"สามชัย","nameEn":"Sam Chai","slug":"sam-chai"}
+{"id":4612,"provinceId":46,"name":"หนองกุงศรี","nameEn":"Nong Kung Si","slug":"nong-kung-si"}
+{"id":4614,"provinceId":46,"name":"ห้วยผึ้ง","nameEn":"Huai Phueng","slug":"huai-phueng"}
+{"id":4608,"provinceId":46,"name":"ห้วยเม็ก","nameEn":"Huai Mek","slug":"huai-mek"}
+{"id":6211,"provinceId":62,"name":"โกสัมพีนคร","nameEn":"Kosamphi Nakhon","slug":"kosamphi-nakhon"}
+{"id":6204,"provinceId":62,"name":"ขาณุวรลักษบุรี","nameEn":"Khanu Woralaksaburi","slug":"khanu-woralaksaburi"}
+{"id":6205,"provinceId":62,"name":"คลองขลุง","nameEn":"Khlong Khlung","slug":"khlong-khlung"}
+{"id":6203,"provinceId":62,"name":"คลองลาน","nameEn":"Khlong Lan","slug":"khlong-lan"}
+{"id":6208,"provinceId":62,"name":"ทรายทองวัฒนา","nameEn":"Sai Thong Watthana","slug":"sai-thong-watthana"}
+{"id":6202,"provinceId":62,"name":"ไทรงาม","nameEn":"Sai Ngam","slug":"sai-ngam"}
+{"id":6210,"provinceId":62,"name":"บึงสามัคคี","nameEn":"Bueng Samakkhi","slug":"bueng-samakkhi"}
+{"id":6209,"provinceId":62,"name":"ปางศิลาทอง","nameEn":"Pang Sila Thong","slug":"pang-sila-thong"}
+{"id":6206,"provinceId":62,"name":"พรานกระต่าย","nameEn":"Phran Kratai","slug":"phran-kratai"}
+{"id":6201,"provinceId":62,"name":"เมืองกำแพงเพชร","nameEn":"Mueang Kamphaeng Phet","slug":"mueang-kamphaeng-phet"}
+{"id":6207,"provinceId":62,"name":"ลานกระบือ","nameEn":"Lan Krabue","slug":"lan-krabue"}
+{"id":4009,"provinceId":40,"name":"กระนวน","nameEn":"Kranuan","slug":"kranuan"}
+{"id":4019,"provinceId":40,"name":"เขาสวนกวาง","nameEn":"Khao Suan Kwang","slug":"khao-suan-kwang"}
+{"id":4022,"provinceId":40,"name":"โคกโพธิ์ไชย","nameEn":"Khok Pho Chai","slug":"khok-pho-chai"}
+{"id":4018,"provinceId":40,"name":"ชนบท","nameEn":"Chonnabot","slug":"chonnabot"}
+{"id":4005,"provinceId":40,"name":"ชุมแพ","nameEn":"Chum Phae","slug":"chum-phae"}
+{"id":4021,"provinceId":40,"name":"ซำสูง","nameEn":"Sam Sung","slug":"sam-sung"}
+{"id":4007,"provinceId":40,"name":"น้ำพอง","nameEn":"Nam Phong","slug":"nam-phong"}
+{"id":4025,"provinceId":40,"name":"โนนศิลา","nameEn":"Non Sila","slug":"non-sila"}
+{"id":4010,"provinceId":40,"name":"บ้านไผ่","nameEn":"Ban Phai","slug":"ban-phai"}
+{"id":4002,"provinceId":40,"name":"บ้านฝาง","nameEn":"Ban Fang","slug":"ban-fang"}
+{"id":4024,"provinceId":40,"name":"บ้านแฮด","nameEn":"Ban Haet","slug":"ban-haet"}
+{"id":4011,"provinceId":40,"name":"เปือยน้อย","nameEn":"Pueai Noi","slug":"pueai-noi"}
+{"id":4003,"provinceId":40,"name":"พระยืน","nameEn":"Phra Yuen","slug":"phra-yuen"}
+{"id":4012,"provinceId":40,"name":"พล","nameEn":"Phon","slug":"phon"}
+{"id":4020,"provinceId":40,"name":"ภูผาม่าน","nameEn":"Phu Pha Man","slug":"phu-pha-man"}
+{"id":4016,"provinceId":40,"name":"ภูเวียง","nameEn":"Phu Wiang","slug":"phu-wiang"}
+{"id":4017,"provinceId":40,"name":"มัญจาคีรี","nameEn":"Mancha Khiri","slug":"mancha-khiri"}
+{"id":4001,"provinceId":40,"name":"เมืองขอนแก่น","nameEn":"Mueang Khon Kaen","slug":"mueang-khon-kaen"}
+{"id":4029,"provinceId":40,"name":"เวียงเก่า","nameEn":"Wiang Kao","slug":"wiang-kao"}
+{"id":4014,"provinceId":40,"name":"แวงน้อย","nameEn":"Waeng Noi","slug":"waeng-noi"}
+{"id":4013,"provinceId":40,"name":"แวงใหญ่","nameEn":"Waeng Yai","slug":"waeng-yai"}
+{"id":4006,"provinceId":40,"name":"สีชมพู","nameEn":"Si Chomphu","slug":"si-chomphu"}
+{"id":4023,"provinceId":40,"name":"หนองนาคำ","nameEn":"Nong Na Kham","slug":"nong-na-kham"}
+{"id":4004,"provinceId":40,"name":"หนองเรือ","nameEn":"Nong Ruea","slug":"nong-ruea"}
+{"id":4015,"provinceId":40,"name":"หนองสองห้อง","nameEn":"Nong Song Hong","slug":"nong-song-hong"}
+{"id":4008,"provinceId":40,"name":"อุบลรัตน์","nameEn":"Ubolratana","slug":"ubolratana"}
+{"id":2208,"provinceId":22,"name":"แก่งหางแมว","nameEn":"Kaeng Hang Maeo","slug":"kaeng-hang-maeo"}
+{"id":2202,"provinceId":22,"name":"ขลุง","nameEn":"Khlung","slug":"khlung"}
+{"id":2210,"provinceId":22,"name":"เขาคิชฌกูฏ","nameEn":"Khao Khitchakut","slug":"khao-khitchakut"}
+{"id":2203,"provinceId":22,"name":"ท่าใหม่","nameEn":"Tha Mai","slug":"tha-mai"}
+{"id":2209,"provinceId":22,"name":"นายายอาม","nameEn":"Na Yai Am","slug":"na-yai-am"}
+{"id":2204,"provinceId":22,"name":"โป่งน้ำร้อน","nameEn":"Pong Nam Ron","slug":"pong-nam-ron"}
+{"id":2205,"provinceId":22,"name":"มะขาม","nameEn":"Makham","slug":"makham"}
+{"id":2201,"provinceId":22,"name":"เมืองจันทบุรี","nameEn":"Mueang Chanthaburi","slug":"mueang-chanthaburi"}
+{"id":2207,"provinceId":22,"name":"สอยดาว","nameEn":"Soi Dao","slug":"soi-dao"}
+{"id":2206,"provinceId":22,"name":"แหลมสิงห์","nameEn":"Laem Sing","slug":"laem-sing"}
+{"id":2411,"provinceId":24,"name":"คลองเขื่อน","nameEn":"Khlong Khuean","slug":"khlong-khuean"}
+{"id":2410,"provinceId":24,"name":"ท่าตะเกียบ","nameEn":"Tha Takiap","slug":"tha-takiap"}
+{"id":2402,"provinceId":24,"name":"บางคล้า","nameEn":"Bang Khla","slug":"bang-khla"}
+{"id":2403,"provinceId":24,"name":"บางน้ำเปรี้ยว","nameEn":"Bang Nam Priao","slug":"bang-nam-priao"}
+{"id":2404,"provinceId":24,"name":"บางปะกง","nameEn":"Bang Pakong","slug":"bang-pakong"}
+{"id":2405,"provinceId":24,"name":"บ้านโพธิ์","nameEn":"Ban Pho","slug":"ban-pho"}
+{"id":2409,"provinceId":24,"name":"แปลงยาว","nameEn":"Plaeng Yao","slug":"plaeng-yao"}
+{"id":2406,"provinceId":24,"name":"พนมสารคาม","nameEn":"Phanom Sarakham","slug":"phanom-sarakham"}
+{"id":2401,"provinceId":24,"name":"เมืองฉะเชิงเทรา","nameEn":"Mueang Chachoengsao","slug":"mueang-chachoengsao"}
+{"id":2407,"provinceId":24,"name":"ราชสาส์น","nameEn":"Ratchasan","slug":"ratchasan"}
+{"id":2408,"provinceId":24,"name":"สนามชัยเขต","nameEn":"Sanam Chai Khet","slug":"sanam-chai-khet"}
+{"id":2011,"provinceId":20,"name":"เกาะจันทร์","nameEn":"Ko Chan","slug":"ko-chan"}
+{"id":2008,"provinceId":20,"name":"เกาะสีชัง","nameEn":"Ko Sichang","slug":"ko-sichang"}
+{"id":2010,"provinceId":20,"name":"บ่อทอง","nameEn":"Bo Thong","slug":"bo-thong"}
+{"id":2004,"provinceId":20,"name":"บางละมุง","nameEn":"Bang Lamung","slug":"bang-lamung"}
+{"id":2002,"provinceId":20,"name":"บ้านบึง","nameEn":"Ban Bueng","slug":"ban-bueng"}
+{"id":2006,"provinceId":20,"name":"พนัสนิคม","nameEn":"Phanat Nikhom","slug":"phanat-nikhom"}
+{"id":2005,"provinceId":20,"name":"พานทอง","nameEn":"Phan Thong","slug":"phan-thong"}
+{"id":2001,"provinceId":20,"name":"เมืองชลบุรี","nameEn":"Mueang Chon Buri","slug":"mueang-chon-buri"}
+{"id":2007,"provinceId":20,"name":"ศรีราชา","nameEn":"Si Racha","slug":"si-racha"}
+{"id":2009,"provinceId":20,"name":"สัตหีบ","nameEn":"Sattahip","slug":"sattahip"}
+{"id":2003,"provinceId":20,"name":"หนองใหญ่","nameEn":"Nong Yai","slug":"nong-yai"}
+{"id":1808,"provinceId":18,"name":"เนินขาม","nameEn":"Noen Kham","slug":"noen-kham"}
+{"id":1802,"provinceId":18,"name":"มโนรมย์","nameEn":"Manorom","slug":"manorom"}
+{"id":1801,"provinceId":18,"name":"เมืองชัยนาท","nameEn":"Mueang Chai Nat","slug":"mueang-chai-nat"}
+{"id":1803,"provinceId":18,"name":"วัดสิงห์","nameEn":"Wat Sing","slug":"wat-sing"}
+{"id":1805,"provinceId":18,"name":"สรรคบุรี","nameEn":"Sankhaburi","slug":"sankhaburi"}
+{"id":1804,"provinceId":18,"name":"สรรพยา","nameEn":"Sapphaya","slug":"sapphaya"}
+{"id":1807,"provinceId":18,"name":"หนองมะโมง","nameEn":"Nong Mamong","slug":"nong-mamong"}
+{"id":1806,"provinceId":18,"name":"หันคา","nameEn":"Hankha","slug":"hankha"}
+{"id":3604,"provinceId":36,"name":"เกษตรสมบูรณ์","nameEn":"Kaset Sombun","slug":"kaset-sombun"}
+{"id":3612,"provinceId":36,"name":"แก้งคร้อ","nameEn":"Kaeng Khro","slug":"kaeng-khro"}
+{"id":3603,"provinceId":36,"name":"คอนสวรรค์","nameEn":"Khon Sawan","slug":"khon-sawan"}
+{"id":3613,"provinceId":36,"name":"คอนสาร","nameEn":"Khon San","slug":"khon-san"}
+{"id":3606,"provinceId":36,"name":"จัตุรัส","nameEn":"Chatturat","slug":"chatturat"}
+{"id":3616,"provinceId":36,"name":"ซับใหญ่","nameEn":"Sap Yai","slug":"sap-yai"}
+{"id":3609,"provinceId":36,"name":"เทพสถิต","nameEn":"Thep Sathit","slug":"thep-sathit"}
+{"id":3615,"provinceId":36,"name":"เนินสง่า","nameEn":"Noen Sa-nga","slug":"noen-sa-nga"}
+{"id":3602,"provinceId":36,"name":"บ้านเขว้า","nameEn":"Ban Khwao","slug":"ban-khwao"}
+{"id":3611,"provinceId":36,"name":"บ้านแท่น","nameEn":"Ban Thaen","slug":"ban-thaen"}
+{"id":3607,"provinceId":36,"name":"บำเหน็จณรงค์","nameEn":"Bamnet Narong","slug":"bamnet-narong"}
+{"id":3614,"provinceId":36,"name":"ภักดีชุมพล","nameEn":"Phakdi Chumphon","slug":"phakdi-chumphon"}
+{"id":3610,"provinceId":36,"name":"ภูเขียว","nameEn":"Phu Khiao","slug":"phu-khiao"}
+{"id":3601,"provinceId":36,"name":"เมืองชัยภูมิ","nameEn":"Mueang Chaiyaphum","slug":"mueang-chaiyaphum"}
+{"id":3605,"provinceId":36,"name":"หนองบัวแดง","nameEn":"Nong Bua Daeng","slug":"nong-bua-daeng"}
+{"id":3608,"provinceId":36,"name":"หนองบัวระเหว","nameEn":"Nong Bua Rawe","slug":"nong-bua-rawe"}
+{"id":8602,"provinceId":86,"name":"ท่าแซะ","nameEn":"Tha Sae","slug":"tha-sae"}
+{"id":8608,"provinceId":86,"name":"ทุ่งตะโก","nameEn":"Thung Tako","slug":"thung-tako"}
+{"id":8603,"provinceId":86,"name":"ปะทิว","nameEn":"Pathio","slug":"pathio"}
+{"id":8606,"provinceId":86,"name":"พะโต๊ะ","nameEn":"Phato","slug":"phato"}
+{"id":8601,"provinceId":86,"name":"เมืองชุมพร","nameEn":"Mueang Chumphon","slug":"mueang-chumphon"}
+{"id":8605,"provinceId":86,"name":"ละแม","nameEn":"Lamae","slug":"lamae"}
+{"id":8607,"provinceId":86,"name":"สวี","nameEn":"Sawi","slug":"sawi"}
+{"id":8604,"provinceId":86,"name":"หลังสวน","nameEn":"Lang Suan","slug":"lang-suan"}
+{"id":5714,"provinceId":57,"name":"ขุนตาล","nameEn":"Khun Tan","slug":"khun-tan"}
+{"id":5703,"provinceId":57,"name":"เชียงของ","nameEn":"Chiang Khong","slug":"chiang-khong"}
+{"id":5708,"provinceId":57,"name":"เชียงแสน","nameEn":"Chiang Saen","slug":"chiang-saen"}
+{"id":5718,"provinceId":57,"name":"ดอยหลวง","nameEn":"Doi Luang","slug":"doi-luang"}
+{"id":5704,"provinceId":57,"name":"เทิง","nameEn":"Thoeng","slug":"thoeng"}
+{"id":5706,"provinceId":57,"name":"ป่าแดด","nameEn":"Pa Daet","slug":"pa-daet"}
+{"id":5712,"provinceId":57,"name":"พญาเม็งราย","nameEn":"Phaya Mengrai","slug":"phaya-mengrai"}
+{"id":5705,"provinceId":57,"name":"พาน","nameEn":"Phan","slug":"phan"}
+{"id":5701,"provinceId":57,"name":"เมืองเชียงราย","nameEn":"Mueang Chiang Rai","slug":"mueang-chiang-rai"}
+{"id":5707,"provinceId":57,"name":"แม่จัน","nameEn":"Mae Chan","slug":"mae-chan"}
+{"id":5715,"provinceId":57,"name":"แม่ฟ้าหลวง","nameEn":"Mae Fa Luang","slug":"mae-fa-luang"}
+{"id":5716,"provinceId":57,"name":"แม่ลาว","nameEn":"Mae Lao","slug":"mae-lao"}
+{"id":5710,"provinceId":57,"name":"แม่สรวย","nameEn":"Mae Suai","slug":"mae-suai"}
+{"id":5709,"provinceId":57,"name":"แม่สาย","nameEn":"Mae Sai","slug":"mae-sai"}
+{"id":5713,"provinceId":57,"name":"เวียงแก่น","nameEn":"Wiang Kaen","slug":"wiang-kaen"}
+{"id":5702,"provinceId":57,"name":"เวียงชัย","nameEn":"Wiang Chai","slug":"wiang-chai"}
+{"id":5717,"provinceId":57,"name":"เวียงเชียงรุ้ง","nameEn":"Wiang Chiang Rung","slug":"wiang-chiang-rung"}
+{"id":5711,"provinceId":57,"name":"เวียงป่าเป้า","nameEn":"Wiang Pa Pao","slug":"wiang-pa-pao"}
+{"id":5025,"provinceId":50,"name":"กัลยาณิวัฒนา","nameEn":"Galayani Vadhana","slug":"galayani-vadhana"}
+{"id":5002,"provinceId":50,"name":"จอมทอง","nameEn":"Chom Thong","slug":"chom-thong"}
+{"id":5004,"provinceId":50,"name":"เชียงดาว","nameEn":"Chiang Dao","slug":"chiang-dao"}
+{"id":5021,"provinceId":50,"name":"ไชยปราการ","nameEn":"Chai Prakan","slug":"chai-prakan"}
+{"id":5017,"provinceId":50,"name":"ดอยเต่า","nameEn":"Doi Tao","slug":"doi-tao"}
+{"id":5005,"provinceId":50,"name":"ดอยสะเก็ด","nameEn":"Doi Saket","slug":"doi-saket"}
+{"id":5024,"provinceId":50,"name":"ดอยหล่อ","nameEn":"Doi Lo","slug":"doi-lo"}
+{"id":5009,"provinceId":50,"name":"ฝาง","nameEn":"Fang","slug":"fang"}
+{"id":5011,"provinceId":50,"name":"พร้าว","nameEn":"Phrao","slug":"phrao"}
+{"id":5001,"provinceId":50,"name":"เมืองเชียงใหม่","nameEn":"Mueang Chiang Mai","slug":"mueang-chiang-mai"}
+{"id":5003,"provinceId":50,"name":"แม่แจ่ม","nameEn":"Mae Chaem","slug":"mae-chaem"}
+{"id":5006,"provinceId":50,"name":"แม่แตง","nameEn":"Mae Taeng","slug":"mae-taeng"}
+{"id":5007,"provinceId":50,"name":"แม่ริม","nameEn":"Mae Rim","slug":"mae-rim"}
+{"id":5022,"provinceId":50,"name":"แม่วาง","nameEn":"Mae Wang","slug":"mae-wang"}
+{"id":5023,"provinceId":50,"name":"แม่ออน","nameEn":"Mae On","slug":"mae-on"}
+{"id":5010,"provinceId":50,"name":"แม่อาย","nameEn":"Mae Ai","slug":"mae-ai"}
+{"id":5020,"provinceId":50,"name":"เวียงแหง","nameEn":"Wiang Haeng","slug":"wiang-haeng"}
+{"id":5008,"provinceId":50,"name":"สะเมิง","nameEn":"Samoeng","slug":"samoeng"}
+{"id":5013,"provinceId":50,"name":"สันกำแพง","nameEn":"San Kamphaeng","slug":"san-kamphaeng"}
+{"id":5014,"provinceId":50,"name":"สันทราย","nameEn":"San Sai","slug":"san-sai"}
+{"id":5012,"provinceId":50,"name":"สันป่าตอง","nameEn":"San Pa Tong","slug":"san-pa-tong"}
+{"id":5019,"provinceId":50,"name":"สารภี","nameEn":"Saraphi","slug":"saraphi"}
+{"id":5015,"provinceId":50,"name":"หางดง","nameEn":"Hang Dong","slug":"hang-dong"}
+{"id":5018,"provinceId":50,"name":"อมก๋อย","nameEn":"Omkoi","slug":"omkoi"}
+{"id":5016,"provinceId":50,"name":"ฮอด","nameEn":"Hot","slug":"hot"}
+{"id":9202,"provinceId":92,"name":"กันตัง","nameEn":"Kantang","slug":"kantang"}
+{"id":9208,"provinceId":92,"name":"นาโยง","nameEn":"Na Yong","slug":"na-yong"}
+{"id":9204,"provinceId":92,"name":"ปะเหลียน","nameEn":"Palian","slug":"palian"}
+{"id":9201,"provinceId":92,"name":"เมืองตรัง","nameEn":"Mueang Trang","slug":"mueang-trang"}
+{"id":9203,"provinceId":92,"name":"ย่านตาขาว","nameEn":"Yan Ta Khao","slug":"yan-ta-khao"}
+{"id":9209,"provinceId":92,"name":"รัษฎา","nameEn":"Ratsada","slug":"ratsada"}
+{"id":9207,"provinceId":92,"name":"วังวิเศษ","nameEn":"Wang Wiset","slug":"wang-wiset"}
+{"id":9205,"provinceId":92,"name":"สิเกา","nameEn":"Sikao","slug":"sikao"}
+{"id":9206,"provinceId":92,"name":"ห้วยยอด","nameEn":"Huai Yot","slug":"huai-yot"}
+{"id":9210,"provinceId":92,"name":"หาดสำราญ","nameEn":"Hat Samran","slug":"hat-samran"}
+{"id":2306,"provinceId":23,"name":"เกาะกูด","nameEn":"Ko Kut","slug":"ko-kut"}
+{"id":2307,"provinceId":23,"name":"เกาะช้าง","nameEn":"Ko Chang","slug":"ko-chang"}
+{"id":2303,"provinceId":23,"name":"เขาสมิง","nameEn":"Khao Saming","slug":"khao-saming"}
+{"id":2302,"provinceId":23,"name":"คลองใหญ่","nameEn":"Khlong Yai","slug":"khlong-yai"}
+{"id":2304,"provinceId":23,"name":"บ่อไร่","nameEn":"Bo Rai","slug":"bo-rai"}
+{"id":2301,"provinceId":23,"name":"เมืองตราด","nameEn":"Mueang Trat","slug":"mueang-trat"}
+{"id":2305,"provinceId":23,"name":"แหลมงอบ","nameEn":"Laem Ngop","slug":"laem-ngop"}
+{"id":6305,"provinceId":63,"name":"ท่าสองยาง","nameEn":"Tha Song Yang","slug":"tha-song-yang"}
+{"id":6302,"provinceId":63,"name":"บ้านตาก","nameEn":"Ban Tak","slug":"ban-tak"}
+{"id":6307,"provinceId":63,"name":"พบพระ","nameEn":"Phop Phra","slug":"phop-phra"}
+{"id":6301,"provinceId":63,"name":"เมืองตาก","nameEn":"Mueang Tak","slug":"mueang-tak"}
+{"id":6304,"provinceId":63,"name":"แม่ระมาด","nameEn":"Mae Ramat","slug":"mae-ramat"}
+{"id":6306,"provinceId":63,"name":"แม่สอด","nameEn":"Mae Sot","slug":"mae-sot"}
+{"id":6309,"provinceId":63,"name":"วังเจ้า","nameEn":"Wang Chao","slug":"wang-chao"}
+{"id":6303,"provinceId":63,"name":"สามเงา","nameEn":"Sam Ngao","slug":"sam-ngao"}
+{"id":6308,"provinceId":63,"name":"อุ้มผาง","nameEn":"Umphang","slug":"umphang"}
+{"id":2603,"provinceId":26,"name":"บ้านนา","nameEn":"Ban Na","slug":"ban-na"}
+{"id":2602,"provinceId":26,"name":"ปากพลี","nameEn":"Pak Phli","slug":"pak-phli"}
+{"id":2601,"provinceId":26,"name":"เมืองนครนายก","nameEn":"Mueang Nakhon Nayok","slug":"mueang-nakhon-nayok"}
+{"id":2604,"provinceId":26,"name":"องครักษ์","nameEn":"Ongkharak","slug":"ongkharak"}
+{"id":7302,"provinceId":73,"name":"กำแพงแสน","nameEn":"Kamphaeng Saen","slug":"kamphaeng-saen"}
+{"id":7304,"provinceId":73,"name":"ดอนตูม","nameEn":"Don Tum","slug":"don-tum"}
+{"id":7303,"provinceId":73,"name":"นครชัยศรี","nameEn":"Nakhon Chai Si","slug":"nakhon-chai-si"}
+{"id":7305,"provinceId":73,"name":"บางเลน","nameEn":"Bang Len","slug":"bang-len"}
+{"id":7307,"provinceId":73,"name":"พุทธมณฑล","nameEn":"Phutthamonthon","slug":"phutthamonthon"}
+{"id":7301,"provinceId":73,"name":"เมืองนครปฐม","nameEn":"Mueang Nakhon Pathom","slug":"mueang-nakhon-pathom"}
+{"id":7306,"provinceId":73,"name":"สามพราน","nameEn":"Sam Phran","slug":"sam-phran"}
+{"id":4803,"provinceId":48,"name":"ท่าอุเทน","nameEn":"Tha Uthen","slug":"tha-uthen"}
+{"id":4805,"provinceId":48,"name":"ธาตุพนม","nameEn":"That Phanom","slug":"that-phanom"}
+{"id":4807,"provinceId":48,"name":"นาแก","nameEn":"Na Kae","slug":"na-kae"}
+{"id":4811,"provinceId":48,"name":"นาทม","nameEn":"Na Thom","slug":"na-thom"}
+{"id":4809,"provinceId":48,"name":"นาหว้า","nameEn":"Na Wa","slug":"na-wa"}
+{"id":4804,"provinceId":48,"name":"บ้านแพง","nameEn":"Ban Phaeng","slug":"ban-phaeng"}
+{"id":4802,"provinceId":48,"name":"ปลาปาก","nameEn":"Pla Pak","slug":"pla-pak"}
+{"id":4810,"provinceId":48,"name":"โพนสวรรค์","nameEn":"Phon Sawan","slug":"phon-sawan"}
+{"id":4801,"provinceId":48,"name":"เมืองนครพนม","nameEn":"Mueang Nakhon Phanom","slug":"mueang-nakhon-phanom"}
+{"id":4806,"provinceId":48,"name":"เรณูนคร","nameEn":"Renu Nakhon","slug":"renu-nakhon"}
+{"id":4812,"provinceId":48,"name":"วังยาง","nameEn":"Wang Yang","slug":"wang-yang"}
+{"id":4808,"provinceId":48,"name":"ศรีสงคราม","nameEn":"Si Songkhram","slug":"si-songkhram"}
+{"id":3023,"provinceId":30,"name":"แก้งสนามนาง","nameEn":"Kaeng Sanam Nang","slug":"kaeng-sanam-nang"}
+{"id":3019,"provinceId":30,"name":"ขามทะเลสอ","nameEn":"Kham Thale So","slug":"kham-thale-so"}
+{"id":3011,"provinceId":30,"name":"ขามสะแกแสง","nameEn":"Kham Sakaesaeng","slug":"kham-sakaesaeng"}
+{"id":3004,"provinceId":30,"name":"คง","nameEn":"Khong","slug":"khong"}
+{"id":3002,"provinceId":30,"name":"ครบุรี","nameEn":"Khon Buri","slug":"khon-buri"}
+{"id":3006,"provinceId":30,"name":"จักราช","nameEn":"Chakkarat","slug":"chakkarat"}
+{"id":3032,"provinceId":30,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
+{"id":3017,"provinceId":30,"name":"ชุมพวง","nameEn":"Chum Phuang","slug":"chum-phuang"}
+{"id":3007,"provinceId":30,"name":"โชคชัย","nameEn":"Chok Chai","slug":"chok-chai"}
+{"id":3008,"provinceId":30,"name":"ด่านขุนทด","nameEn":"Dan Khun Thot","slug":"dan-khun-thot"}
+{"id":3026,"provinceId":30,"name":"เทพารักษ์","nameEn":"Thepharak","slug":"thepharak"}
+{"id":3024,"provinceId":30,"name":"โนนแดง","nameEn":"Non Daeng","slug":"non-daeng"}
+{"id":3009,"provinceId":30,"name":"โนนไทย","nameEn":"Non Thai","slug":"non-thai"}
+{"id":3010,"provinceId":30,"name":"โนนสูง","nameEn":"Non Sung","slug":"non-sung"}
+{"id":3030,"provinceId":30,"name":"บัวลาย","nameEn":"Bua Lai","slug":"bua-lai"}
+{"id":3012,"provinceId":30,"name":"บัวใหญ่","nameEn":"Bua Yai","slug":"bua-yai"}
+{"id":3005,"provinceId":30,"name":"บ้านเหลื่อม","nameEn":"Ban Lueam","slug":"ban-lueam"}
+{"id":3013,"provinceId":30,"name":"ประทาย","nameEn":"Prathai","slug":"prathai"}
+{"id":3014,"provinceId":30,"name":"ปักธงชัย","nameEn":"Pak Thong Chai","slug":"pak-thong-chai"}
+{"id":3021,"provinceId":30,"name":"ปากช่อง","nameEn":"Pak Chong","slug":"pak-chong"}
+{"id":3028,"provinceId":30,"name":"พระทองคำ","nameEn":"Phra Thong Kham","slug":"phra-thong-kham"}
+{"id":3015,"provinceId":30,"name":"พิมาย","nameEn":"Phimai","slug":"phimai"}
+{"id":3001,"provinceId":30,"name":"เมืองนครราชสีมา","nameEn":"Mueang Nakhon Ratchasima","slug":"mueang-nakhon-ratchasima"}
+{"id":3027,"provinceId":30,"name":"เมืองยาง","nameEn":"Mueang Yang","slug":"mueang-yang"}
+{"id":3029,"provinceId":30,"name":"ลำทะเมนชัย","nameEn":"Lam Thamenchai","slug":"lam-thamenchai"}
+{"id":3025,"provinceId":30,"name":"วังน้ำเขียว","nameEn":"Wang Nam Khiao","slug":"wang-nam-khiao"}
+{"id":3020,"provinceId":30,"name":"สีคิ้ว","nameEn":"Sikhio","slug":"sikhio"}
+{"id":3031,"provinceId":30,"name":"สีดา","nameEn":"Sida","slug":"sida"}
+{"id":3018,"provinceId":30,"name":"สูงเนิน","nameEn":"Sung Noen","slug":"sung-noen"}
+{"id":3003,"provinceId":30,"name":"เสิงสาง","nameEn":"Soeng Sang","slug":"soeng-sang"}
+{"id":3022,"provinceId":30,"name":"หนองบุญมาก","nameEn":"Nong Bunmak","slug":"nong-bunmak"}
+{"id":3016,"provinceId":30,"name":"ห้วยแถลง","nameEn":"Huai Thalaeng","slug":"huai-thalaeng"}
+{"id":8015,"provinceId":80,"name":"ขนอม","nameEn":"Khanom","slug":"khanom"}
+{"id":8019,"provinceId":80,"name":"จุฬาภรณ์","nameEn":"Chulabhorn","slug":"chulabhorn"}
+{"id":8004,"provinceId":80,"name":"ฉวาง","nameEn":"Chawang","slug":"chawang"}
+{"id":8023,"provinceId":80,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
+{"id":8007,"provinceId":80,"name":"ชะอวด","nameEn":"Cha-uat","slug":"cha-uat"}
+{"id":8022,"provinceId":80,"name":"ช้างกลาง","nameEn":"Chang Klang","slug":"chang-klang"}
+{"id":8006,"provinceId":80,"name":"เชียรใหญ่","nameEn":"Chian Yai","slug":"chian-yai"}
+{"id":8018,"provinceId":80,"name":"ถ้ำพรรณรา","nameEn":"Tham Phannara","slug":"tham-phannara"}
+{"id":8008,"provinceId":80,"name":"ท่าศาลา","nameEn":"Tha Sala","slug":"tha-sala"}
+{"id":8009,"provinceId":80,"name":"ทุ่งสง","nameEn":"Thung Song","slug":"thung-song"}
+{"id":8011,"provinceId":80,"name":"ทุ่งใหญ่","nameEn":"Thung Yai","slug":"thung-yai"}
+{"id":8021,"provinceId":80,"name":"นบพิตำ","nameEn":"Nopphitam","slug":"nopphitam"}
+{"id":8010,"provinceId":80,"name":"นาบอน","nameEn":"Na Bon","slug":"na-bon"}
+{"id":8017,"provinceId":80,"name":"บางขัน","nameEn":"Bang Khan","slug":"bang-khan"}
+{"id":8012,"provinceId":80,"name":"ปากพนัง","nameEn":"Pak Phanang","slug":"pak-phanang"}
+{"id":8002,"provinceId":80,"name":"พรหมคีรี","nameEn":"Phrom Khiri","slug":"phrom-khiri"}
+{"id":8020,"provinceId":80,"name":"พระพรหม","nameEn":"Phra Phrom","slug":"phra-phrom"}
+{"id":8005,"provinceId":80,"name":"พิปูน","nameEn":"Phipun","slug":"phipun"}
+{"id":8001,"provinceId":80,"name":"เมืองนครศรีธรรมราช","nameEn":"Mueang Nakhon Si Thammarat","slug":"mueang-nakhon-si-thammarat"}
+{"id":8013,"provinceId":80,"name":"ร่อนพิบูลย์","nameEn":"Ron Phibun","slug":"ron-phibun"}
+{"id":8003,"provinceId":80,"name":"ลานสกา","nameEn":"Lan Saka","slug":"lan-saka"}
+{"id":8014,"provinceId":80,"name":"สิชล","nameEn":"Sichon","slug":"sichon"}
+{"id":8016,"provinceId":80,"name":"หัวไทร","nameEn":"Hua Sai","slug":"hua-sai"}
+{"id":6006,"provinceId":60,"name":"เก้าเลี้ยว","nameEn":"Kao Liao","slug":"kao-liao"}
+{"id":6002,"provinceId":60,"name":"โกรกพระ","nameEn":"Krok Phra","slug":"krok-phra"}
+{"id":6015,"provinceId":60,"name":"ชุมตาบง","nameEn":"Chum Ta Bong","slug":"chum-ta-bong"}
+{"id":6003,"provinceId":60,"name":"ชุมแสง","nameEn":"Chum Saeng","slug":"chum-saeng"}
+{"id":6012,"provinceId":60,"name":"ตากฟ้า","nameEn":"Tak Fa","slug":"tak-fa"}
+{"id":6007,"provinceId":60,"name":"ตาคลี","nameEn":"Takhli","slug":"takhli"}
+{"id":6008,"provinceId":60,"name":"ท่าตะโก","nameEn":"Tha Tako","slug":"tha-tako"}
+{"id":6005,"provinceId":60,"name":"บรรพตพิสัย","nameEn":"Banphot Phisai","slug":"banphot-phisai"}
+{"id":6010,"provinceId":60,"name":"พยุหะคีรี","nameEn":"Phayuha Khiri","slug":"phayuha-khiri"}
+{"id":6009,"provinceId":60,"name":"ไพศาลี","nameEn":"Phaisali","slug":"phaisali"}
+{"id":6001,"provinceId":60,"name":"เมืองนครสวรรค์","nameEn":"Mueang Nakhon Sawan","slug":"mueang-nakhon-sawan"}
+{"id":6014,"provinceId":60,"name":"แม่เปิน","nameEn":"Mae Poen","slug":"mae-poen"}
+{"id":6013,"provinceId":60,"name":"แม่วงก์","nameEn":"Mae Wong","slug":"mae-wong"}
+{"id":6011,"provinceId":60,"name":"ลาดยาว","nameEn":"Lat Yao","slug":"lat-yao"}
+{"id":6004,"provinceId":60,"name":"หนองบัว","nameEn":"Nong Bua","slug":"nong-bua"}
+{"id":1205,"provinceId":12,"name":"ไทรน้อย","nameEn":"Sai Noi","slug":"sai-noi"}
+{"id":1202,"provinceId":12,"name":"บางกรวย","nameEn":"Bang Kruai","slug":"bang-kruai"}
+{"id":1204,"provinceId":12,"name":"บางบัวทอง","nameEn":"Bang Bua Thong","slug":"bang-bua-thong"}
+{"id":1203,"provinceId":12,"name":"บางใหญ่","nameEn":"Bang Yai","slug":"bang-yai"}
+{"id":1206,"provinceId":12,"name":"ปากเกร็ด","nameEn":"Pak Kret","slug":"pak-kret"}
+{"id":1201,"provinceId":12,"name":"เมืองนนทบุรี","nameEn":"Mueang Nonthaburi","slug":"mueang-nonthaburi"}
+{"id":9612,"provinceId":96,"name":"จะแนะ","nameEn":"Chanae","slug":"chanae"}
+{"id":9613,"provinceId":96,"name":"เจาะไอร้อง","nameEn":"Cho-airong","slug":"cho-airong"}
+{"id":9602,"provinceId":96,"name":"ตากใบ","nameEn":"Tak Bai","slug":"tak-bai"}
+{"id":9603,"provinceId":96,"name":"บาเจาะ","nameEn":"Bacho","slug":"bacho"}
+{"id":9601,"provinceId":96,"name":"เมืองนราธิวาส","nameEn":"Mueang Narathiwat","slug":"mueang-narathiwat"}
+{"id":9604,"provinceId":96,"name":"ยี่งอ","nameEn":"Yi-ngo","slug":"yi-ngo"}
+{"id":9605,"provinceId":96,"name":"ระแงะ","nameEn":"Ra-ngae","slug":"ra-ngae"}
+{"id":9606,"provinceId":96,"name":"รือเสาะ","nameEn":"Rueso","slug":"rueso"}
+{"id":9608,"provinceId":96,"name":"แว้ง","nameEn":"Waeng","slug":"waeng"}
+{"id":9607,"provinceId":96,"name":"ศรีสาคร","nameEn":"Si Sakhon","slug":"si-sakhon"}
+{"id":9609,"provinceId":96,"name":"สุคิริน","nameEn":"Sukhirin","slug":"sukhirin"}
+{"id":9610,"provinceId":96,"name":"สุไหงโก-ลก","nameEn":"Su-ngai Kolok","slug":"su-ngai-kolok"}
+{"id":9611,"provinceId":96,"name":"สุไหงปาดี","nameEn":"Su-ngai Padi","slug":"su-ngai-padi"}
+{"id":5515,"provinceId":55,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
+{"id":5509,"provinceId":55,"name":"เชียงกลาง","nameEn":"Chiang Klang","slug":"chiang-klang"}
+{"id":5506,"provinceId":55,"name":"ท่าวังผา","nameEn":"Tha Wang Pha","slug":"tha-wang-pha"}
+{"id":5508,"provinceId":55,"name":"ทุ่งช้าง","nameEn":"Thung Chang","slug":"thung-chang"}
+{"id":5504,"provinceId":55,"name":"นาน้อย","nameEn":"Na Noi","slug":"na-noi"}
+{"id":5510,"provinceId":55,"name":"นาหมื่น","nameEn":"Na Muen","slug":"na-muen"}
+{"id":5512,"provinceId":55,"name":"บ่อเกลือ","nameEn":"Bo Kluea","slug":"bo-kluea"}
+{"id":5503,"provinceId":55,"name":"บ้านหลวง","nameEn":"Ban Luang","slug":"ban-luang"}
+{"id":5505,"provinceId":55,"name":"ปัว","nameEn":"Pua","slug":"pua"}
+{"id":5514,"provinceId":55,"name":"ภูเพียง","nameEn":"Phu Phiang","slug":"phu-phiang"}
+{"id":5501,"provinceId":55,"name":"เมืองน่าน","nameEn":"Mueang Nan","slug":"mueang-nan"}
+{"id":5502,"provinceId":55,"name":"แม่จริม","nameEn":"Mae Charim","slug":"mae-charim"}
+{"id":5507,"provinceId":55,"name":"เวียงสา","nameEn":"Wiang Sa","slug":"wiang-sa"}
+{"id":5513,"provinceId":55,"name":"สองแคว","nameEn":"Song Khwae","slug":"song-khwae"}
+{"id":5511,"provinceId":55,"name":"สันติสุข","nameEn":"Santi Suk","slug":"santi-suk"}
+{"id":3804,"provinceId":38,"name":"เซกา","nameEn":"Seka","slug":"seka"}
+{"id":3803,"provinceId":38,"name":"โซ่พิสัย","nameEn":"So Phisai","slug":"so-phisai"}
+{"id":3806,"provinceId":38,"name":"บึงโขงหลง","nameEn":"Bueng Khong Long","slug":"bueng-khong-long"}
+{"id":3808,"provinceId":38,"name":"บุ่งคล้า","nameEn":"Bung Khla","slug":"bung-khla"}
+{"id":3805,"provinceId":38,"name":"ปากคาด","nameEn":"Pak Khat","slug":"pak-khat"}
+{"id":3802,"provinceId":38,"name":"พรเจริญ","nameEn":"Phon Charoen","slug":"phon-charoen"}
+{"id":3801,"provinceId":38,"name":"เมืองบึงกาฬ","nameEn":"Mueang Bueng Kan","slug":"mueang-bueng-kan"}
+{"id":3807,"provinceId":38,"name":"ศรีวิไล","nameEn":"Si Wilai","slug":"si-wilai"}
+{"id":3103,"provinceId":31,"name":"กระสัง","nameEn":"Krasang","slug":"krasang"}
+{"id":3102,"provinceId":31,"name":"คูเมือง","nameEn":"Khu Mueang","slug":"khu-mueang"}
+{"id":3122,"provinceId":31,"name":"แคนดง","nameEn":"Khaen Dong","slug":"khaen-dong"}
+{"id":3123,"provinceId":31,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
+{"id":3118,"provinceId":31,"name":"ชำนิ","nameEn":"Chamni","slug":"chamni"}
+{"id":3104,"provinceId":31,"name":"นางรอง","nameEn":"Nang Rong","slug":"nang-rong"}
+{"id":3113,"provinceId":31,"name":"นาโพธิ์","nameEn":"Na Pho","slug":"na-pho"}
+{"id":3120,"provinceId":31,"name":"โนนดินแดง","nameEn":"Non Din Daeng","slug":"non-din-daeng"}
+{"id":3117,"provinceId":31,"name":"โนนสุวรรณ","nameEn":"Non Suwan","slug":"non-suwan"}
+{"id":3108,"provinceId":31,"name":"บ้านกรวด","nameEn":"Ban Kruat","slug":"ban-kruat"}
+{"id":3121,"provinceId":31,"name":"บ้านด่าน","nameEn":"Ban Dan","slug":"ban-dan"}
+{"id":3119,"provinceId":31,"name":"บ้านใหม่ไชยพจน์","nameEn":"Ban Mai Chaiyaphot","slug":"ban-mai-chaiyaphot"}
+{"id":3107,"provinceId":31,"name":"ประโคนชัย","nameEn":"Prakhon Chai","slug":"prakhon-chai"}
+{"id":3112,"provinceId":31,"name":"ปะคำ","nameEn":"Pakham","slug":"pakham"}
+{"id":3115,"provinceId":31,"name":"พลับพลาชัย","nameEn":"Phlapphla Chai","slug":"phlapphla-chai"}
+{"id":3109,"provinceId":31,"name":"พุทไธสง","nameEn":"Phutthaisong","slug":"phutthaisong"}
+{"id":3101,"provinceId":31,"name":"เมืองบุรีรัมย์","nameEn":"Mueang Buri Ram","slug":"mueang-buri-ram"}
+{"id":3106,"provinceId":31,"name":"ละหานทราย","nameEn":"Lahan Sai","slug":"lahan-sai"}
+{"id":3110,"provinceId":31,"name":"ลำปลายมาศ","nameEn":"Lam Plai Mat","slug":"lam-plai-mat"}
+{"id":3111,"provinceId":31,"name":"สตึก","nameEn":"Satuek","slug":"satuek"}
+{"id":3105,"provinceId":31,"name":"หนองกี่","nameEn":"Nong Ki","slug":"nong-ki"}
+{"id":3114,"provinceId":31,"name":"หนองหงส์","nameEn":"Nong Hong","slug":"nong-hong"}
+{"id":3116,"provinceId":31,"name":"ห้วยราช","nameEn":"Huai Rat","slug":"huai-rat"}
+{"id":1302,"provinceId":13,"name":"คลองหลวง","nameEn":"Khlong Luang","slug":"khlong-luang"}
+{"id":1303,"provinceId":13,"name":"ธัญบุรี","nameEn":"Thanyaburi","slug":"thanyaburi"}
+{"id":1301,"provinceId":13,"name":"เมืองปทุมธานี","nameEn":"Mueang Pathum Thani","slug":"mueang-pathum-thani"}
+{"id":1305,"provinceId":13,"name":"ลาดหลุมแก้ว","nameEn":"Lat Lum Kaeo","slug":"lat-lum-kaeo"}
+{"id":1306,"provinceId":13,"name":"ลำลูกกา","nameEn":"Lam Luk Ka","slug":"lam-luk-ka"}
+{"id":1307,"provinceId":13,"name":"สามโคก","nameEn":"Sam Khok","slug":"sam-khok"}
+{"id":1304,"provinceId":13,"name":"หนองเสือ","nameEn":"Nong Suea","slug":"nong-suea"}
+{"id":7702,"provinceId":77,"name":"กุยบุรี","nameEn":"Kui Buri","slug":"kui-buri"}
+{"id":7703,"provinceId":77,"name":"ทับสะแก","nameEn":"Thap Sakae","slug":"thap-sakae"}
+{"id":7704,"provinceId":77,"name":"บางสะพาน","nameEn":"Bang Saphan","slug":"bang-saphan"}
+{"id":7705,"provinceId":77,"name":"บางสะพานน้อย","nameEn":"Bang Saphan Noi","slug":"bang-saphan-noi"}
+{"id":7706,"provinceId":77,"name":"ปราณบุรี","nameEn":"Pran Buri","slug":"pran-buri"}
+{"id":7701,"provinceId":77,"name":"เมืองประจวบคีรีขันธ์","nameEn":"Mueang Prachuap Khiri Khan","slug":"mueang-prachuap-khiri-khan"}
+{"id":7708,"provinceId":77,"name":"สามร้อยยอด","nameEn":"Sam Roi Yot","slug":"sam-roi-yot"}
+{"id":7707,"provinceId":77,"name":"หัวหิน","nameEn":"Hua Hin","slug":"hua-hin"}
+{"id":2502,"provinceId":25,"name":"กบินทร์บุรี","nameEn":"Kabin Buri","slug":"kabin-buri"}
+{"id":2503,"provinceId":25,"name":"นาดี","nameEn":"Na Di","slug":"na-di"}
+{"id":2506,"provinceId":25,"name":"บ้านสร้าง","nameEn":"Ban Sang","slug":"ban-sang"}
+{"id":2507,"provinceId":25,"name":"ประจันตคาม","nameEn":"Prachantakham","slug":"prachantakham"}
+{"id":2501,"provinceId":25,"name":"เมืองปราจีนบุรี","nameEn":"Mueang Prachin Buri","slug":"mueang-prachin-buri"}
+{"id":2508,"provinceId":25,"name":"ศรีมหาโพธิ","nameEn":"Si Maha Phot","slug":"si-maha-phot"}
+{"id":2509,"provinceId":25,"name":"ศรีมโหสถ","nameEn":"Si Mahosot","slug":"si-mahosot"}
+{"id":9411,"provinceId":94,"name":"กะพ้อ","nameEn":"Kapho","slug":"kapho"}
+{"id":9402,"provinceId":94,"name":"โคกโพธิ์","nameEn":"Khok Pho","slug":"khok-pho"}
+{"id":9406,"provinceId":94,"name":"ทุ่งยางแดง","nameEn":"Thung Yang Daeng","slug":"thung-yang-daeng"}
+{"id":9404,"provinceId":94,"name":"ปะนาเระ","nameEn":"Panare","slug":"panare"}
+{"id":9405,"provinceId":94,"name":"มายอ","nameEn":"Mayo","slug":"mayo"}
+{"id":9401,"provinceId":94,"name":"เมืองปัตตานี","nameEn":"Mueang Pattani","slug":"mueang-pattani"}
+{"id":9412,"provinceId":94,"name":"แม่ลาน","nameEn":"Mae Lan","slug":"mae-lan"}
+{"id":9408,"provinceId":94,"name":"ไม้แก่น","nameEn":"Mai Kaen","slug":"mai-kaen"}
+{"id":9410,"provinceId":94,"name":"ยะรัง","nameEn":"Yarang","slug":"yarang"}
+{"id":9409,"provinceId":94,"name":"ยะหริ่ง","nameEn":"Yaring","slug":"yaring"}
+{"id":9407,"provinceId":94,"name":"สายบุรี","nameEn":"Sai Buri","slug":"sai-buri"}
+{"id":9403,"provinceId":94,"name":"หนองจิก","nameEn":"Nong Chik","slug":"nong-chik"}
+{"id":1402,"provinceId":14,"name":"ท่าเรือ","nameEn":"Tha Ruea","slug":"tha-ruea"}
+{"id":1403,"provinceId":14,"name":"นครหลวง","nameEn":"Nakhon Luang","slug":"nakhon-luang"}
+{"id":1413,"provinceId":14,"name":"บางซ้าย","nameEn":"Bang Sai","slug":"bang-sai"}
+{"id":1404,"provinceId":14,"name":"บางไทร","nameEn":"Bang Sai","slug":"bang-sai"}
+{"id":1405,"provinceId":14,"name":"บางบาล","nameEn":"Bang Ban","slug":"bang-ban"}
+{"id":1407,"provinceId":14,"name":"บางปะหัน","nameEn":"Bang Pahan","slug":"bang-pahan"}
+{"id":1406,"provinceId":14,"name":"บางปะอิน","nameEn":"Bang Pa-in","slug":"bang-pa-in"}
+{"id":1416,"provinceId":14,"name":"บ้านแพรก","nameEn":"Ban Phraek","slug":"ban-phraek"}
+{"id":1408,"provinceId":14,"name":"ผักไห่","nameEn":"Phak Hai","slug":"phak-hai"}
+{"id":1401,"provinceId":14,"name":"พระนครศรีอยุธยา","nameEn":"Phra Nakhon Si Ayutthaya","slug":"phra-nakhon-si-ayutthaya"}
+{"id":1409,"provinceId":14,"name":"ภาชี","nameEn":"Phachi","slug":"phachi"}
+{"id":1415,"provinceId":14,"name":"มหาราช","nameEn":"Maha Rat","slug":"maha-rat"}
+{"id":1410,"provinceId":14,"name":"ลาดบัวหลวง","nameEn":"Lat Bua Luang","slug":"lat-bua-luang"}
+{"id":1411,"provinceId":14,"name":"วังน้อย","nameEn":"Wang Noi","slug":"wang-noi"}
+{"id":1412,"provinceId":14,"name":"เสนา","nameEn":"Sena","slug":"sena"}
+{"id":1414,"provinceId":14,"name":"อุทัย","nameEn":"Uthai","slug":"uthai"}
+{"id":5602,"provinceId":56,"name":"จุน","nameEn":"Chun","slug":"chun"}
+{"id":5603,"provinceId":56,"name":"เชียงคำ","nameEn":"Chiang Kham","slug":"chiang-kham"}
+{"id":5604,"provinceId":56,"name":"เชียงม่วน","nameEn":"Chiang Muan","slug":"chiang-muan"}
+{"id":5605,"provinceId":56,"name":"ดอกคำใต้","nameEn":"Dok Khamtai","slug":"dok-khamtai"}
+{"id":5606,"provinceId":56,"name":"ปง","nameEn":"Pong","slug":"pong"}
+{"id":5609,"provinceId":56,"name":"ภูกามยาว","nameEn":"Phu Kamyao","slug":"phu-kamyao"}
+{"id":5608,"provinceId":56,"name":"ภูซาง","nameEn":"Phu Sang","slug":"phu-sang"}
+{"id":5601,"provinceId":56,"name":"เมืองพะเยา","nameEn":"Mueang Phayao","slug":"mueang-phayao"}
+{"id":5607,"provinceId":56,"name":"แม่ใจ","nameEn":"Mae Chai","slug":"mae-chai"}
+{"id":8203,"provinceId":82,"name":"กะปง","nameEn":"Kapong","slug":"kapong"}
+{"id":8202,"provinceId":82,"name":"เกาะยาว","nameEn":"Ko Yao","slug":"ko-yao"}
+{"id":8206,"provinceId":82,"name":"คุระบุรี","nameEn":"Khura Buri","slug":"khura-buri"}
+{"id":8204,"provinceId":82,"name":"ตะกั่วทุ่ง","nameEn":"Takua Thung","slug":"takua-thung"}
+{"id":8205,"provinceId":82,"name":"ตะกั่วป่า","nameEn":"Takua Pa","slug":"takua-pa"}
+{"id":8207,"provinceId":82,"name":"ทับปุด","nameEn":"Thap Put","slug":"thap-put"}
+{"id":8208,"provinceId":82,"name":"ท้ายเหมือง","nameEn":"Thai Mueang","slug":"thai-mueang"}
+{"id":8201,"provinceId":82,"name":"เมืองพังงา","nameEn":"Mueang Phang-nga","slug":"mueang-phang-nga"}
+{"id":9302,"provinceId":93,"name":"กงหรา","nameEn":"Kong Ra","slug":"kong-ra"}
+{"id":9303,"provinceId":93,"name":"เขาชัยสน","nameEn":"Khao Chaison","slug":"khao-chaison"}
+{"id":9305,"provinceId":93,"name":"ควนขนุน","nameEn":"Khuan Khanun","slug":"khuan-khanun"}
+{"id":9304,"provinceId":93,"name":"ตะโหมด","nameEn":"Tamot","slug":"tamot"}
+{"id":9309,"provinceId":93,"name":"บางแก้ว","nameEn":"Bang Kaeo","slug":"bang-kaeo"}
+{"id":9306,"provinceId":93,"name":"ปากพะยูน","nameEn":"Pak Phayun","slug":"pak-phayun"}
+{"id":9308,"provinceId":93,"name":"ป่าบอน","nameEn":"Pa Bon","slug":"pa-bon"}
+{"id":9310,"provinceId":93,"name":"ป่าพะยอม","nameEn":"Pa Phayom","slug":"pa-phayom"}
+{"id":9301,"provinceId":93,"name":"เมืองพัทลุง","nameEn":"Mueang Phatthalung","slug":"mueang-phatthalung"}
+{"id":9311,"provinceId":93,"name":"ศรีนครินทร์","nameEn":"Srinagarindra","slug":"srinagarindra"}
+{"id":9307,"provinceId":93,"name":"ศรีบรรพต","nameEn":"Si Banphot","slug":"si-banphot"}
+{"id":6611,"provinceId":66,"name":"ดงเจริญ","nameEn":"Dong Charoen","slug":"dong-charoen"}
+{"id":6604,"provinceId":66,"name":"ตะพานหิน","nameEn":"Taphan Hin","slug":"taphan-hin"}
+{"id":6608,"provinceId":66,"name":"ทับคล้อ","nameEn":"Thap Khlo","slug":"thap-khlo"}
+{"id":6605,"provinceId":66,"name":"บางมูลนาก","nameEn":"Bang Mun Nak","slug":"bang-mun-nak"}
+{"id":6610,"provinceId":66,"name":"บึงนาราง","nameEn":"Bueng Na Rang","slug":"bueng-na-rang"}
+{"id":6606,"provinceId":66,"name":"โพทะเล","nameEn":"Pho Thale","slug":"pho-thale"}
+{"id":6603,"provinceId":66,"name":"โพธิ์ประทับช้าง","nameEn":"Pho Prathap Chang","slug":"pho-prathap-chang"}
+{"id":6601,"provinceId":66,"name":"เมืองพิจิตร","nameEn":"Mueang Phichit","slug":"mueang-phichit"}
+{"id":6612,"provinceId":66,"name":"วชิรบารมี","nameEn":"Wachirabarami","slug":"wachirabarami"}
+{"id":6602,"provinceId":66,"name":"วังทรายพูน","nameEn":"Wang Sai Phun","slug":"wang-sai-phun"}
+{"id":6609,"provinceId":66,"name":"สากเหล็ก","nameEn":"Sak Lek","slug":"sak-lek"}
+{"id":6607,"provinceId":66,"name":"สามง่าม","nameEn":"Sam Ngam","slug":"sam-ngam"}
+{"id":6503,"provinceId":65,"name":"ชาติตระการ","nameEn":"Chat Trakan","slug":"chat-trakan"}
+{"id":6502,"provinceId":65,"name":"นครไทย","nameEn":"Nakhon Thai","slug":"nakhon-thai"}
+{"id":6509,"provinceId":65,"name":"เนินมะปราง","nameEn":"Noen Maprang","slug":"noen-maprang"}
+{"id":6505,"provinceId":65,"name":"บางกระทุ่ม","nameEn":"Bang Krathum","slug":"bang-krathum"}
+{"id":6504,"provinceId":65,"name":"บางระกำ","nameEn":"Bang Rakam","slug":"bang-rakam"}
+{"id":6506,"provinceId":65,"name":"พรหมพิราม","nameEn":"Phrom Phiram","slug":"phrom-phiram"}
+{"id":6501,"provinceId":65,"name":"เมืองพิษณุโลก","nameEn":"Mueang Phitsanulok","slug":"mueang-phitsanulok"}
+{"id":6508,"provinceId":65,"name":"วังทอง","nameEn":"Wang Thong","slug":"wang-thong"}
+{"id":6507,"provinceId":65,"name":"วัดโบสถ์","nameEn":"Wat Bot","slug":"wat-bot"}
+{"id":7608,"provinceId":76,"name":"แก่งกระจาน","nameEn":"Kaeng Krachan","slug":"kaeng-krachan"}
+{"id":7602,"provinceId":76,"name":"เขาย้อย","nameEn":"Khao Yoi","slug":"khao-yoi"}
+{"id":7604,"provinceId":76,"name":"ชะอำ","nameEn":"Cha-am","slug":"cha-am"}
+{"id":7605,"provinceId":76,"name":"ท่ายาง","nameEn":"Tha Yang","slug":"tha-yang"}
+{"id":7606,"provinceId":76,"name":"บ้านลาด","nameEn":"Ban Lat","slug":"ban-lat"}
+{"id":7607,"provinceId":76,"name":"บ้านแหลม","nameEn":"Ban Laem","slug":"ban-laem"}
+{"id":7601,"provinceId":76,"name":"เมืองเพชรบุรี","nameEn":"Mueang Phetchaburi","slug":"mueang-phetchaburi"}
+{"id":7603,"provinceId":76,"name":"หนองหญ้าปล้อง","nameEn":"Nong Ya Plong","slug":"nong-ya-plong"}
+{"id":6711,"provinceId":67,"name":"เขาค้อ","nameEn":"Khao Kho","slug":"khao-kho"}
+{"id":6702,"provinceId":67,"name":"ชนแดน","nameEn":"Chon Daen","slug":"chon-daen"}
+{"id":6709,"provinceId":67,"name":"น้ำหนาว","nameEn":"Nam Nao","slug":"nam-nao"}
+{"id":6708,"provinceId":67,"name":"บึงสามพัน","nameEn":"Bueng Sam Phan","slug":"bueng-sam-phan"}
+{"id":6701,"provinceId":67,"name":"เมืองเพชรบูรณ์","nameEn":"Mueang Phetchabun","slug":"mueang-phetchabun"}
+{"id":6710,"provinceId":67,"name":"วังโป่ง","nameEn":"Wang Pong","slug":"wang-pong"}
+{"id":6705,"provinceId":67,"name":"วิเชียรบุรี","nameEn":"Wichian Buri","slug":"wichian-buri"}
+{"id":6706,"provinceId":67,"name":"ศรีเทพ","nameEn":"Si Thep","slug":"si-thep"}
+{"id":6707,"provinceId":67,"name":"หนองไผ่","nameEn":"Nong Phai","slug":"nong-phai"}
+{"id":6704,"provinceId":67,"name":"หล่มเก่า","nameEn":"Lom Kao","slug":"lom-kao"}
+{"id":6703,"provinceId":67,"name":"หล่มสัก","nameEn":"Lom Sak","slug":"lom-sak"}
+{"id":5405,"provinceId":54,"name":"เด่นชัย","nameEn":"Den Chai","slug":"den-chai"}
+{"id":5401,"provinceId":54,"name":"เมืองแพร่","nameEn":"Mueang Phrae","slug":"mueang-phrae"}
+{"id":5402,"provinceId":54,"name":"ร้องกวาง","nameEn":"Rong Kwang","slug":"rong-kwang"}
+{"id":5403,"provinceId":54,"name":"ลอง","nameEn":"Long","slug":"long"}
+{"id":5407,"provinceId":54,"name":"วังชิ้น","nameEn":"Wang Chin","slug":"wang-chin"}
+{"id":5406,"provinceId":54,"name":"สอง","nameEn":"Song","slug":"song"}
+{"id":5404,"provinceId":54,"name":"สูงเม่น","nameEn":"Sung Men","slug":"sung-men"}
+{"id":5408,"provinceId":54,"name":"หนองม่วงไข่","nameEn":"Nong Muang Khai","slug":"nong-muang-khai"}
+{"id":8302,"provinceId":83,"name":"กะทู้","nameEn":"Kathu","slug":"kathu"}
+{"id":8303,"provinceId":83,"name":"ถลาง","nameEn":"Thalang","slug":"thalang"}
+{"id":8301,"provinceId":83,"name":"เมืองภูเก็ต","nameEn":"Mueang Phuket","slug":"mueang-phuket"}
+{"id":4404,"provinceId":44,"name":"กันทรวิชัย","nameEn":"Kantharawichai","slug":"kantharawichai"}
+{"id":4412,"provinceId":44,"name":"กุดรัง","nameEn":"Kut Rang","slug":"kut-rang"}
+{"id":4402,"provinceId":44,"name":"แกดำ","nameEn":"Kae Dam","slug":"kae-dam"}
+{"id":4403,"provinceId":44,"name":"โกสุมพิสัย","nameEn":"Kosum Phisai","slug":"kosum-phisai"}
+{"id":4413,"provinceId":44,"name":"ชื่นชม","nameEn":"Chuen Chom","slug":"chuen-chom"}
+{"id":4405,"provinceId":44,"name":"เชียงยืน","nameEn":"Chiang Yuen","slug":"chiang-yuen"}
+{"id":4407,"provinceId":44,"name":"นาเชือก","nameEn":"Na Chueak","slug":"na-chueak"}
+{"id":4410,"provinceId":44,"name":"นาดูน","nameEn":"Na Dun","slug":"na-dun"}
+{"id":4406,"provinceId":44,"name":"บรบือ","nameEn":"Borabue","slug":"borabue"}
+{"id":4408,"provinceId":44,"name":"พยัคฆภูมิพิสัย","nameEn":"Phayakkhaphum Phisai","slug":"phayakkhaphum-phisai"}
+{"id":4401,"provinceId":44,"name":"เมืองมหาสารคาม","nameEn":"Mueang Maha Sarakham","slug":"mueang-maha-sarakham"}
+{"id":4411,"provinceId":44,"name":"ยางสีสุราช","nameEn":"Yang Si Surat","slug":"yang-si-surat"}
+{"id":4409,"provinceId":44,"name":"วาปีปทุม","nameEn":"Wapi Pathum","slug":"wapi-pathum"}
+{"id":4905,"provinceId":49,"name":"คำชะอี","nameEn":"Khamcha-i","slug":"khamcha-i"}
+{"id":4904,"provinceId":49,"name":"ดงหลวง","nameEn":"Dong Luang","slug":"dong-luang"}
+{"id":4903,"provinceId":49,"name":"ดอนตาล","nameEn":"Don Tan","slug":"don-tan"}
+{"id":4902,"provinceId":49,"name":"นิคมคำสร้อย","nameEn":"Nikhom Kham Soi","slug":"nikhom-kham-soi"}
+{"id":4901,"provinceId":49,"name":"เมืองมุกดาหาร","nameEn":"Mueang Mukdahan","slug":"mueang-mukdahan"}
+{"id":4907,"provinceId":49,"name":"หนองสูง","nameEn":"Nong Sung","slug":"nong-sung"}
+{"id":4906,"provinceId":49,"name":"หว้านใหญ่","nameEn":"Wan Yai","slug":"wan-yai"}
+{"id":5802,"provinceId":58,"name":"ขุนยวม","nameEn":"Khun Yuam","slug":"khun-yuam"}
+{"id":5807,"provinceId":58,"name":"ปางมะผ้า","nameEn":"Pang Mapha","slug":"pang-mapha"}
+{"id":5803,"provinceId":58,"name":"ปาย","nameEn":"Pai","slug":"pai"}
+{"id":5801,"provinceId":58,"name":"เมืองแม่ฮ่องสอน","nameEn":"Mueang Mae Hong Son","slug":"mueang-mae-hong-son"}
+{"id":5805,"provinceId":58,"name":"แม่ลาน้อย","nameEn":"Mae La Noi","slug":"mae-la-noi"}
+{"id":5804,"provinceId":58,"name":"แม่สะเรียง","nameEn":"Mae Sariang","slug":"mae-sariang"}
+{"id":5806,"provinceId":58,"name":"สบเมย","nameEn":"Sop Moei","slug":"sop-moei"}
+{"id":3503,"provinceId":35,"name":"กุดชุม","nameEn":"Kut Chum","slug":"kut-chum"}
+{"id":3507,"provinceId":35,"name":"ค้อวัง","nameEn":"Kho Wang","slug":"kho-wang"}
+{"id":3504,"provinceId":35,"name":"คำเขื่อนแก้ว","nameEn":"Kham Khuean Kaeo","slug":"kham-khuean-kaeo"}
+{"id":3502,"provinceId":35,"name":"ทรายมูล","nameEn":"Sai Mun","slug":"sai-mun"}
+{"id":3509,"provinceId":35,"name":"ไทยเจริญ","nameEn":"Thai Charoen","slug":"thai-charoen"}
+{"id":3505,"provinceId":35,"name":"ป่าติ้ว","nameEn":"Pa Tio","slug":"pa-tio"}
+{"id":3506,"provinceId":35,"name":"มหาชนะชัย","nameEn":"Maha Chana Chai","slug":"maha-chana-chai"}
+{"id":3501,"provinceId":35,"name":"เมืองยโสธร","nameEn":"Mueang Yasothon","slug":"mueang-yasothon"}
+{"id":3508,"provinceId":35,"name":"เลิงนกทา","nameEn":"Loeng Nok Tha","slug":"loeng-nok-tha"}
+{"id":9508,"provinceId":95,"name":"กรงปินัง","nameEn":"Krong Pinang","slug":"krong-pinang"}
+{"id":9507,"provinceId":95,"name":"กาบัง","nameEn":"Kabang","slug":"kabang"}
+{"id":9504,"provinceId":95,"name":"ธารโต","nameEn":"Than To","slug":"than-to"}
+{"id":9503,"provinceId":95,"name":"บันนังสตา","nameEn":"Bannang Sata","slug":"bannang-sata"}
+{"id":9502,"provinceId":95,"name":"เบตง","nameEn":"Betong","slug":"betong"}
+{"id":9501,"provinceId":95,"name":"เมืองยะลา","nameEn":"Mueang Yala","slug":"mueang-yala"}
+{"id":9505,"provinceId":95,"name":"ยะหา","nameEn":"Yaha","slug":"yaha"}
+{"id":9506,"provinceId":95,"name":"รามัน","nameEn":"Raman","slug":"raman"}
+{"id":4502,"provinceId":45,"name":"เกษตรวิสัย","nameEn":"Kaset Wisai","slug":"kaset-wisai"}
+{"id":4504,"provinceId":45,"name":"จตุรพักตรพิมาน","nameEn":"Chaturaphak Phiman","slug":"chaturaphak-phiman"}
+{"id":4517,"provinceId":45,"name":"จังหาร","nameEn":"Changhan","slug":"changhan"}
+{"id":4518,"provinceId":45,"name":"เชียงขวัญ","nameEn":"Chiang Khwan","slug":"chiang-khwan"}
+{"id":4520,"provinceId":45,"name":"ทุ่งเขาหลวง","nameEn":"Thung Khao Luang","slug":"thung-khao-luang"}
+{"id":4505,"provinceId":45,"name":"ธวัชบุรี","nameEn":"Thawat Buri","slug":"thawat-buri"}
+{"id":4503,"provinceId":45,"name":"ปทุมรัตต์","nameEn":"Pathum Rat","slug":"pathum-rat"}
+{"id":4506,"provinceId":45,"name":"พนมไพร","nameEn":"Phanom Phrai","slug":"phanom-phrai"}
+{"id":4508,"provinceId":45,"name":"โพธิ์ชัย","nameEn":"Pho Chai","slug":"pho-chai"}
+{"id":4513,"provinceId":45,"name":"โพนทราย","nameEn":"Phon Sai","slug":"phon-sai"}
+{"id":4507,"provinceId":45,"name":"โพนทอง","nameEn":"Phon Thong","slug":"phon-thong"}
+{"id":4515,"provinceId":45,"name":"เมยวดี","nameEn":"Moei Wadi","slug":"moei-wadi"}
+{"id":4501,"provinceId":45,"name":"เมืองร้อยเอ็ด","nameEn":"Mueang Roi Et","slug":"mueang-roi-et"}
+{"id":4512,"provinceId":45,"name":"เมืองสรวง","nameEn":"Mueang Suang","slug":"mueang-suang"}
+{"id":4516,"provinceId":45,"name":"ศรีสมเด็จ","nameEn":"Si Somdet","slug":"si-somdet"}
+{"id":4511,"provinceId":45,"name":"สุวรรณภูมิ","nameEn":"Suwannaphum","slug":"suwannaphum"}
+{"id":4510,"provinceId":45,"name":"เสลภูมิ","nameEn":"Selaphum","slug":"selaphum"}
+{"id":4509,"provinceId":45,"name":"หนองพอก","nameEn":"Nong Phok","slug":"nong-phok"}
+{"id":4519,"provinceId":45,"name":"หนองฮี","nameEn":"Nong Hi","slug":"nong-hi"}
+{"id":4514,"provinceId":45,"name":"อาจสามารถ","nameEn":"At Samat","slug":"at-samat"}
+{"id":8504,"provinceId":85,"name":"กระบุรี","nameEn":"Kra Buri","slug":"kra-buri"}
+{"id":8503,"provinceId":85,"name":"กะเปอร์","nameEn":"Kapoe","slug":"kapoe"}
+{"id":8501,"provinceId":85,"name":"เมืองระนอง","nameEn":"Mueang Ranong","slug":"mueang-ranong"}
+{"id":8502,"provinceId":85,"name":"ละอุ่น","nameEn":"La-un","slug":"la-un"}
+{"id":8505,"provinceId":85,"name":"สุขสำราญ","nameEn":"Suk Samran","slug":"suk-samran"}
+{"id":2103,"provinceId":21,"name":"แกลง","nameEn":"Klaeng","slug":"klaeng"}
+{"id":2107,"provinceId":21,"name":"เขาชะเมา","nameEn":"Khao Chamao","slug":"khao-chamao"}
+{"id":2108,"provinceId":21,"name":"นิคมพัฒนา","nameEn":"Nikhom Phatthana","slug":"nikhom-phatthana"}
+{"id":2105,"provinceId":21,"name":"บ้านค่าย","nameEn":"Ban Khai","slug":"ban-khai"}
+{"id":2102,"provinceId":21,"name":"บ้านฉาง","nameEn":"Ban Chang","slug":"ban-chang"}
+{"id":2106,"provinceId":21,"name":"ปลวกแดง","nameEn":"Pluak Daeng","slug":"pluak-daeng"}
+{"id":2101,"provinceId":21,"name":"เมืองระยอง","nameEn":"Mueang Rayong","slug":"mueang-rayong"}
+{"id":2104,"provinceId":21,"name":"วังจันทร์","nameEn":"Wang Chan","slug":"wang-chan"}
+{"id":7002,"provinceId":70,"name":"จอมบึง","nameEn":"Chom Bueng","slug":"chom-bueng"}
+{"id":7004,"provinceId":70,"name":"ดำเนินสะดวก","nameEn":"Damnoen Saduak","slug":"damnoen-saduak"}
+{"id":7006,"provinceId":70,"name":"บางแพ","nameEn":"Bang Phae","slug":"bang-phae"}
+{"id":7010,"provinceId":70,"name":"บ้านคา","nameEn":"Ban Kha","slug":"ban-kha"}
+{"id":7005,"provinceId":70,"name":"บ้านโป่ง","nameEn":"Ban Pong","slug":"ban-pong"}
+{"id":7008,"provinceId":70,"name":"ปากท่อ","nameEn":"Pak Tho","slug":"pak-tho"}
+{"id":7007,"provinceId":70,"name":"โพธาราม","nameEn":"Photharam","slug":"photharam"}
+{"id":7001,"provinceId":70,"name":"เมืองราชบุรี","nameEn":"Mueang Ratchaburi","slug":"mueang-ratchaburi"}
+{"id":7009,"provinceId":70,"name":"วัดเพลง","nameEn":"Wat Phleng","slug":"wat-phleng"}
+{"id":7003,"provinceId":70,"name":"สวนผึ้ง","nameEn":"Suan Phueng","slug":"suan-phueng"}
+{"id":1609,"provinceId":16,"name":"โคกเจริญ","nameEn":"Khok Charoen","slug":"khok-charoen"}
+{"id":1603,"provinceId":16,"name":"โคกสำโรง","nameEn":"Khok Samrong","slug":"khok-samrong"}
+{"id":1604,"provinceId":16,"name":"ชัยบาดาล","nameEn":"Chai Badan","slug":"chai-badan"}
+{"id":1605,"provinceId":16,"name":"ท่าวุ้ง","nameEn":"Tha Wung","slug":"tha-wung"}
+{"id":1607,"provinceId":16,"name":"ท่าหลวง","nameEn":"Tha Luang","slug":"tha-luang"}
+{"id":1606,"provinceId":16,"name":"บ้านหมี่","nameEn":"Ban Mi","slug":"ban-mi"}
+{"id":1602,"provinceId":16,"name":"พัฒนานิคม","nameEn":"Phatthana Nikhom","slug":"phatthana-nikhom"}
+{"id":1601,"provinceId":16,"name":"เมืองลพบุรี","nameEn":"Mueang Lop Buri","slug":"mueang-lop-buri"}
+{"id":1610,"provinceId":16,"name":"ลำสนธิ","nameEn":"Lam Sonthi","slug":"lam-sonthi"}
+{"id":1608,"provinceId":16,"name":"สระโบสถ์","nameEn":"Sa Bot","slug":"sa-bot"}
+{"id":1611,"provinceId":16,"name":"หนองม่วง","nameEn":"Nong Muang","slug":"nong-muang"}
+{"id":5203,"provinceId":52,"name":"เกาะคา","nameEn":"Ko Kha","slug":"ko-kha"}
+{"id":5205,"provinceId":52,"name":"งาว","nameEn":"Ngao","slug":"ngao"}
+{"id":5206,"provinceId":52,"name":"แจ้ห่ม","nameEn":"Chae Hom","slug":"chae-hom"}
+{"id":5208,"provinceId":52,"name":"เถิน","nameEn":"Thoen","slug":"thoen"}
+{"id":5213,"provinceId":52,"name":"เมืองปาน","nameEn":"Mueang Pan","slug":"mueang-pan"}
+{"id":5201,"provinceId":52,"name":"เมืองลำปาง","nameEn":"Mueang Lampang","slug":"mueang-lampang"}
+{"id":5210,"provinceId":52,"name":"แม่ทะ","nameEn":"Mae Tha","slug":"mae-tha"}
+{"id":5209,"provinceId":52,"name":"แม่พริก","nameEn":"Mae Phrik","slug":"mae-phrik"}
+{"id":5202,"provinceId":52,"name":"แม่เมาะ","nameEn":"Mae Mo","slug":"mae-mo"}
+{"id":5207,"provinceId":52,"name":"วังเหนือ","nameEn":"Wang Nuea","slug":"wang-nuea"}
+{"id":5211,"provinceId":52,"name":"สบปราบ","nameEn":"Sop Prap","slug":"sop-prap"}
+{"id":5204,"provinceId":52,"name":"เสริมงาม","nameEn":"Soem Ngam","slug":"soem-ngam"}
+{"id":5212,"provinceId":52,"name":"ห้างฉัตร","nameEn":"Hang Chat","slug":"hang-chat"}
+{"id":5105,"provinceId":51,"name":"ทุ่งหัวช้าง","nameEn":"Thung Hua Chang","slug":"thung-hua-chang"}
+{"id":5107,"provinceId":51,"name":"บ้านธิ","nameEn":"Ban Thi","slug":"ban-thi"}
+{"id":5103,"provinceId":51,"name":"บ้านโฮ่ง","nameEn":"Ban Hong","slug":"ban-hong"}
+{"id":5106,"provinceId":51,"name":"ป่าซาง","nameEn":"Pa Sang","slug":"pa-sang"}
+{"id":5101,"provinceId":51,"name":"เมืองลำพูน","nameEn":"Mueang Lamphun","slug":"mueang-lamphun"}
+{"id":5102,"provinceId":51,"name":"แม่ทา","nameEn":"Mae Tha","slug":"mae-tha"}
+{"id":5104,"provinceId":51,"name":"ลี้","nameEn":"Li","slug":"li"}
+{"id":5108,"provinceId":51,"name":"เวียงหนองล่อง","nameEn":"Wiang Nong Long","slug":"wiang-nong-long"}
+{"id":4203,"provinceId":42,"name":"เชียงคาน","nameEn":"Chiang Khan","slug":"chiang-khan"}
+{"id":4205,"provinceId":42,"name":"ด่านซ้าย","nameEn":"Dan Sai","slug":"dan-sai"}
+{"id":4208,"provinceId":42,"name":"ท่าลี่","nameEn":"Tha Li","slug":"tha-li"}
+{"id":4202,"provinceId":42,"name":"นาด้วง","nameEn":"Na Duang","slug":"na-duang"}
+{"id":4206,"provinceId":42,"name":"นาแห้ว","nameEn":"Na Haeo","slug":"na-haeo"}
+{"id":4204,"provinceId":42,"name":"ปากชม","nameEn":"Pak Chom","slug":"pak-chom"}
+{"id":4212,"provinceId":42,"name":"ผาขาว","nameEn":"Pha Khao","slug":"pha-khao"}
+{"id":4210,"provinceId":42,"name":"ภูกระดึง","nameEn":"Phu Kradueng","slug":"phu-kradueng"}
+{"id":4207,"provinceId":42,"name":"ภูเรือ","nameEn":"Phu Ruea","slug":"phu-ruea"}
+{"id":4211,"provinceId":42,"name":"ภูหลวง","nameEn":"Phu Luang","slug":"phu-luang"}
+{"id":4201,"provinceId":42,"name":"เมืองเลย","nameEn":"Mueang Loei","slug":"mueang-loei"}
+{"id":4209,"provinceId":42,"name":"วังสะพุง","nameEn":"Wang Saphung","slug":"wang-saphung"}
+{"id":4214,"provinceId":42,"name":"หนองหิน","nameEn":"Nong Hin","slug":"nong-hin"}
+{"id":4213,"provinceId":42,"name":"เอราวัณ","nameEn":"Erawan","slug":"erawan"}
+{"id":3304,"provinceId":33,"name":"กันทรลักษ์","nameEn":"Kantharalak","slug":"kantharalak"}
+{"id":3303,"provinceId":33,"name":"กันทรารมย์","nameEn":"Kanthararom","slug":"kanthararom"}
+{"id":3305,"provinceId":33,"name":"ขุขันธ์","nameEn":"Khukhan","slug":"khukhan"}
+{"id":3308,"provinceId":33,"name":"ขุนหาญ","nameEn":"Khun Han","slug":"khun-han"}
+{"id":3315,"provinceId":33,"name":"น้ำเกลี้ยง","nameEn":"Nam Kliang","slug":"nam-kliang"}
+{"id":3313,"provinceId":33,"name":"โนนคูณ","nameEn":"Non Khun","slug":"non-khun"}
+{"id":3311,"provinceId":33,"name":"บึงบูรพ์","nameEn":"Bueng Bun","slug":"bueng-bun"}
+{"id":3319,"provinceId":33,"name":"เบญจลักษ์","nameEn":"Benchalak","slug":"benchalak"}
+{"id":3307,"provinceId":33,"name":"ปรางค์กู่","nameEn":"Prang Ku","slug":"prang-ku"}
+{"id":3320,"provinceId":33,"name":"พยุห์","nameEn":"Phayu","slug":"phayu"}
+{"id":3321,"provinceId":33,"name":"โพธิ์ศรีสุวรรณ","nameEn":"Pho Si Suwan","slug":"pho-si-suwan"}
+{"id":3306,"provinceId":33,"name":"ไพรบึง","nameEn":"Phrai Bueng","slug":"phrai-bueng"}
+{"id":3317,"provinceId":33,"name":"ภูสิงห์","nameEn":"Phu Sing","slug":"phu-sing"}
+{"id":3318,"provinceId":33,"name":"เมืองจันทร์","nameEn":"Mueang Chan","slug":"mueang-chan"}
+{"id":3301,"provinceId":33,"name":"เมืองศรีสะเกษ","nameEn":"Mueang Si Sa Ket","slug":"mueang-si-sa-ket"}
+{"id":3302,"provinceId":33,"name":"ยางชุมน้อย","nameEn":"Yang Chum Noi","slug":"yang-chum-noi"}
+{"id":3309,"provinceId":33,"name":"ราษีไศล","nameEn":"Rasi Salai","slug":"rasi-salai"}
+{"id":3316,"provinceId":33,"name":"วังหิน","nameEn":"Wang Hin","slug":"wang-hin"}
+{"id":3314,"provinceId":33,"name":"ศรีรัตนะ","nameEn":"Si Rattana","slug":"si-rattana"}
+{"id":3322,"provinceId":33,"name":"ศิลาลาด","nameEn":"Sila Lat","slug":"sila-lat"}
+{"id":3312,"provinceId":33,"name":"ห้วยทับทัน","nameEn":"Huai Thap Than","slug":"huai-thap-than"}
+{"id":3310,"provinceId":33,"name":"อุทุมพรพิสัย","nameEn":"Uthumphon Phisai","slug":"uthumphon-phisai"}
+{"id":4703,"provinceId":47,"name":"กุดบาก","nameEn":"Kut Bak","slug":"kut-bak"}
+{"id":4702,"provinceId":47,"name":"กุสุมาลย์","nameEn":"Kusuman","slug":"kusuman"}
+{"id":4709,"provinceId":47,"name":"คำตากล้า","nameEn":"Kham Ta Kla","slug":"kham-ta-kla"}
+{"id":4715,"provinceId":47,"name":"โคกศรีสุพรรณ","nameEn":"Khok Si Suphan","slug":"khok-si-suphan"}
+{"id":4716,"provinceId":47,"name":"เจริญศิลป์","nameEn":"Charoen Sin","slug":"charoen-sin"}
+{"id":4714,"provinceId":47,"name":"เต่างอย","nameEn":"Tao Ngoi","slug":"tao-ngoi"}
+{"id":4707,"provinceId":47,"name":"นิคมน้ำอูน","nameEn":"Nikhom Nam Un","slug":"nikhom-nam-un"}
+{"id":4710,"provinceId":47,"name":"บ้านม่วง","nameEn":"Ban Muang","slug":"ban-muang"}
+{"id":4704,"provinceId":47,"name":"พรรณานิคม","nameEn":"Phanna Nikhom","slug":"phanna-nikhom"}
+{"id":4705,"provinceId":47,"name":"พังโคน","nameEn":"Phang Khon","slug":"phang-khon"}
+{"id":4717,"provinceId":47,"name":"โพนนาแก้ว","nameEn":"Phon Na Kaeo","slug":"phon-na-kaeo"}
+{"id":4718,"provinceId":47,"name":"ภูพาน","nameEn":"Phu Phan","slug":"phu-phan"}
+{"id":4701,"provinceId":47,"name":"เมืองสกลนคร","nameEn":"Mueang Sakon Nakhon","slug":"mueang-sakon-nakhon"}
+{"id":4708,"provinceId":47,"name":"วานรนิวาส","nameEn":"Wanon Niwat","slug":"wanon-niwat"}
+{"id":4706,"provinceId":47,"name":"วาริชภูมิ","nameEn":"Waritchaphum","slug":"waritchaphum"}
+{"id":4712,"provinceId":47,"name":"สว่างแดนดิน","nameEn":"Sawang Daen Din","slug":"sawang-daen-din"}
+{"id":4713,"provinceId":47,"name":"ส่องดาว","nameEn":"Song Dao","slug":"song-dao"}
+{"id":4711,"provinceId":47,"name":"อากาศอำนวย","nameEn":"Akat Amnuai","slug":"akat-amnuai"}
+{"id":9008,"provinceId":90,"name":"กระแสสินธุ์","nameEn":"Krasae Sin","slug":"krasae-sin"}
+{"id":9016,"provinceId":90,"name":"คลองหอยโข่ง","nameEn":"Khlong Hoi Khong","slug":"khlong-hoi-khong"}
+{"id":9013,"provinceId":90,"name":"ควนเนียง","nameEn":"Khuan Niang","slug":"khuan-niang"}
+{"id":9003,"provinceId":90,"name":"จะนะ","nameEn":"Chana","slug":"chana"}
+{"id":9005,"provinceId":90,"name":"เทพา","nameEn":"Thepha","slug":"thepha"}
+{"id":9004,"provinceId":90,"name":"นาทวี","nameEn":"Na Thawi","slug":"na-thawi"}
+{"id":9012,"provinceId":90,"name":"นาหม่อม","nameEn":"Na Mom","slug":"na-mom"}
+{"id":9014,"provinceId":90,"name":"บางกล่ำ","nameEn":"Bang Klam","slug":"bang-klam"}
+{"id":9001,"provinceId":90,"name":"เมืองสงขลา","nameEn":"Mueang Songkhla","slug":"mueang-songkhla"}
+{"id":9007,"provinceId":90,"name":"ระโนด","nameEn":"Ranot","slug":"ranot"}
+{"id":9009,"provinceId":90,"name":"รัตภูมิ","nameEn":"Rattaphum","slug":"rattaphum"}
+{"id":9002,"provinceId":90,"name":"สทิงพระ","nameEn":"Sathing Phra","slug":"sathing-phra"}
+{"id":9010,"provinceId":90,"name":"สะเดา","nameEn":"Sadao","slug":"sadao"}
+{"id":9006,"provinceId":90,"name":"สะบ้าย้อย","nameEn":"Saba Yoi","slug":"saba-yoi"}
+{"id":9015,"provinceId":90,"name":"สิงหนคร","nameEn":"Singhanakhon","slug":"singhanakhon"}
+{"id":9011,"provinceId":90,"name":"หาดใหญ่","nameEn":"Hat Yai","slug":"hat-yai"}
+{"id":9103,"provinceId":91,"name":"ควนกาหลง","nameEn":"Khuan Kalong","slug":"khuan-kalong"}
+{"id":9102,"provinceId":91,"name":"ควนโดน","nameEn":"Khuan Don","slug":"khuan-don"}
+{"id":9104,"provinceId":91,"name":"ท่าแพ","nameEn":"Tha Phae","slug":"tha-phae"}
+{"id":9106,"provinceId":91,"name":"ทุ่งหว้า","nameEn":"Thung Wa","slug":"thung-wa"}
+{"id":9107,"provinceId":91,"name":"มะนัง","nameEn":"Manang","slug":"manang"}
+{"id":9101,"provinceId":91,"name":"เมืองสตูล","nameEn":"Mueang Satun","slug":"mueang-satun"}
+{"id":9105,"provinceId":91,"name":"ละงู","nameEn":"La-ngu","slug":"la-ngu"}
+{"id":1102,"provinceId":11,"name":"บางบ่อ","nameEn":"Bang Bo","slug":"bang-bo"}
+{"id":1103,"provinceId":11,"name":"บางพลี","nameEn":"Bang Phli","slug":"bang-phli"}
+{"id":1106,"provinceId":11,"name":"บางเสาธง","nameEn":"Bang Sao Thong","slug":"bang-sao-thong"}
+{"id":1104,"provinceId":11,"name":"พระประแดง","nameEn":"Phra Pradaeng","slug":"phra-pradaeng"}
+{"id":1105,"provinceId":11,"name":"พระสมุทรเจดีย์","nameEn":"Phra Samut Chedi","slug":"phra-samut-chedi"}
+{"id":1101,"provinceId":11,"name":"เมืองสมุทรปราการ","nameEn":"Mueang Samut Prakan","slug":"mueang-samut-prakan"}
+{"id":7502,"provinceId":75,"name":"บางคนที","nameEn":"Bang Khonthi","slug":"bang-khonthi"}
+{"id":7501,"provinceId":75,"name":"เมืองสมุทรสงคราม","nameEn":"Mueang Samut Songkhram","slug":"mueang-samut-songkhram"}
+{"id":7503,"provinceId":75,"name":"อัมพวา","nameEn":"Amphawa","slug":"amphawa"}
+{"id":7402,"provinceId":74,"name":"กระทุ่มแบน","nameEn":"Krathum Baen","slug":"krathum-baen"}
+{"id":7403,"provinceId":74,"name":"บ้านแพ้ว","nameEn":"Ban Phaeo","slug":"ban-phaeo"}
+{"id":7401,"provinceId":74,"name":"เมืองสมุทรสาคร","nameEn":"Mueang Samut Sakhon","slug":"mueang-samut-sakhon"}
+{"id":2707,"provinceId":27,"name":"เขาฉกรรจ์","nameEn":"Khao Chakan","slug":"khao-chakan"}
+{"id":2702,"provinceId":27,"name":"คลองหาด","nameEn":"Khlong Hat","slug":"khlong-hat"}
+{"id":2708,"provinceId":27,"name":"โคกสูง","nameEn":"Khok Sung","slug":"khok-sung"}
+{"id":2703,"provinceId":27,"name":"ตาพระยา","nameEn":"Ta Phraya","slug":"ta-phraya"}
+{"id":2701,"provinceId":27,"name":"เมืองสระแก้ว","nameEn":"Mueang Sa Kaeo","slug":"mueang-sa-kaeo"}
+{"id":2704,"provinceId":27,"name":"วังน้ำเย็น","nameEn":"Wang Nam Yen","slug":"wang-nam-yen"}
+{"id":2709,"provinceId":27,"name":"วังสมบูรณ์","nameEn":"Wang Sombun","slug":"wang-sombun"}
+{"id":2705,"provinceId":27,"name":"วัฒนานคร","nameEn":"Watthana Nakhon","slug":"watthana-nakhon"}
+{"id":2706,"provinceId":27,"name":"อรัญประเทศ","nameEn":"Aranyaprathet","slug":"aranyaprathet"}
+{"id":1902,"provinceId":19,"name":"แก่งคอย","nameEn":"Kaeng Khoi","slug":"kaeng-khoi"}
+{"id":1913,"provinceId":19,"name":"เฉลิมพระเกียรติ","nameEn":"Chaloem Phra Kiat","slug":"chaloem-phra-kiat"}
+{"id":1907,"provinceId":19,"name":"ดอนพุด","nameEn":"Don Phut","slug":"don-phut"}
+{"id":1906,"provinceId":19,"name":"บ้านหมอ","nameEn":"Ban Mo","slug":"ban-mo"}
+{"id":1909,"provinceId":19,"name":"พระพุทธบาท","nameEn":"Phra Phutthabat","slug":"phra-phutthabat"}
+{"id":1911,"provinceId":19,"name":"มวกเหล็ก","nameEn":"Muak Lek","slug":"muak-lek"}
+{"id":1901,"provinceId":19,"name":"เมืองสระบุรี","nameEn":"Mueang Saraburi","slug":"mueang-saraburi"}
+{"id":1912,"provinceId":19,"name":"วังม่วง","nameEn":"Wang Muang","slug":"wang-muang"}
+{"id":1904,"provinceId":19,"name":"วิหารแดง","nameEn":"Wihan Daeng","slug":"wihan-daeng"}
+{"id":1910,"provinceId":19,"name":"เสาไห้","nameEn":"Sao Hai","slug":"sao-hai"}
+{"id":1903,"provinceId":19,"name":"หนองแค","nameEn":"Nong Khae","slug":"nong-khae"}
+{"id":1905,"provinceId":19,"name":"หนองแซง","nameEn":"Nong Saeng","slug":"nong-saeng"}
+{"id":1908,"provinceId":19,"name":"หนองโดน","nameEn":"Nong Don","slug":"nong-don"}
+{"id":1703,"provinceId":17,"name":"ค่ายบางระจัน","nameEn":"Khai Bang Rachan","slug":"khai-bang-rachan"}
+{"id":1705,"provinceId":17,"name":"ท่าช้าง","nameEn":"Tha Chang","slug":"tha-chang"}
+{"id":1702,"provinceId":17,"name":"บางระจัน","nameEn":"Bang Rachan","slug":"bang-rachan"}
+{"id":1704,"provinceId":17,"name":"พรหมบุรี","nameEn":"Phrom Buri","slug":"phrom-buri"}
+{"id":1701,"provinceId":17,"name":"เมืองสิงห์บุรี","nameEn":"Mueang Sing Buri","slug":"mueang-sing-buri"}
+{"id":1706,"provinceId":17,"name":"อินทร์บุรี","nameEn":"In Buri","slug":"in-buri"}
+{"id":6404,"provinceId":64,"name":"กงไกรลาศ","nameEn":"Kong Krailat","slug":"kong-krailat"}
+{"id":6403,"provinceId":64,"name":"คีรีมาศ","nameEn":"Khiri Mat","slug":"khiri-mat"}
+{"id":6409,"provinceId":64,"name":"ทุ่งเสลี่ยม","nameEn":"Thung Saliam","slug":"thung-saliam"}
+{"id":6402,"provinceId":64,"name":"บ้านด่านลานหอย","nameEn":"Ban Dan Lan Hoi","slug":"ban-dan-lan-hoi"}
+{"id":6401,"provinceId":64,"name":"เมืองสุโขทัย","nameEn":"Mueang Sukhothai","slug":"mueang-sukhothai"}
+{"id":6408,"provinceId":64,"name":"ศรีนคร","nameEn":"Si Nakhon","slug":"si-nakhon"}
+{"id":6405,"provinceId":64,"name":"ศรีสัชนาลัย","nameEn":"Si Satchanalai","slug":"si-satchanalai"}
+{"id":6406,"provinceId":64,"name":"ศรีสำโรง","nameEn":"Si Samrong","slug":"si-samrong"}
+{"id":6407,"provinceId":64,"name":"สวรรคโลก","nameEn":"Sawankhalok","slug":"sawankhalok"}
+{"id":7206,"provinceId":72,"name":"ดอนเจดีย์","nameEn":"Don Chedi","slug":"don-chedi"}
+{"id":7203,"provinceId":72,"name":"ด่านช้าง","nameEn":"Dan Chang","slug":"dan-chang"}
+{"id":7202,"provinceId":72,"name":"เดิมบางนางบวช","nameEn":"Doem Bang Nang Buat","slug":"doem-bang-nang-buat"}
+{"id":7204,"provinceId":72,"name":"บางปลาม้า","nameEn":"Bang Pla Ma","slug":"bang-pla-ma"}
+{"id":7201,"provinceId":72,"name":"เมืองสุพรรณบุรี","nameEn":"Mueang Suphan Buri","slug":"mueang-suphan-buri"}
+{"id":7205,"provinceId":72,"name":"ศรีประจันต์","nameEn":"Si Prachan","slug":"si-prachan"}
+{"id":7207,"provinceId":72,"name":"สองพี่น้อง","nameEn":"Song Phi Nong","slug":"song-phi-nong"}
+{"id":7208,"provinceId":72,"name":"สามชุก","nameEn":"Sam Chuk","slug":"sam-chuk"}
+{"id":7210,"provinceId":72,"name":"หนองหญ้าไซ","nameEn":"Nong Ya Sai","slug":"nong-ya-sai"}
+{"id":7209,"provinceId":72,"name":"อู่ทอง","nameEn":"U Thong","slug":"u-thong"}
+{"id":8402,"provinceId":84,"name":"กาญจนดิษฐ์","nameEn":"Kanchanadit","slug":"kanchanadit"}
+{"id":8405,"provinceId":84,"name":"เกาะพะงัน","nameEn":"Ko Pha-ngan","slug":"ko-pha-ngan"}
+{"id":8404,"provinceId":84,"name":"เกาะสมุย","nameEn":"Ko Samui","slug":"ko-samui"}
+{"id":8408,"provinceId":84,"name":"คีรีรัฐนิคม","nameEn":"Khiri Rat Nikhom","slug":"khiri-rat-nikhom"}
+{"id":8414,"provinceId":84,"name":"เคียนซา","nameEn":"Khian Sa","slug":"khian-sa"}
+{"id":8418,"provinceId":84,"name":"ชัยบุรี","nameEn":"Chai Buri","slug":"chai-buri"}
+{"id":8406,"provinceId":84,"name":"ไชยา","nameEn":"Chaiya","slug":"chaiya"}
+{"id":8403,"provinceId":84,"name":"ดอนสัก","nameEn":"Don Sak","slug":"don-sak"}
+{"id":8411,"provinceId":84,"name":"ท่าฉาง","nameEn":"Tha Chang","slug":"tha-chang"}
+{"id":8407,"provinceId":84,"name":"ท่าชนะ","nameEn":"Tha Chana","slug":"tha-chana"}
+{"id":8409,"provinceId":84,"name":"บ้านตาขุน","nameEn":"Ban Ta Khun","slug":"ban-ta-khun"}
+{"id":8413,"provinceId":84,"name":"บ้านนาเดิม","nameEn":"Ban Na Doem","slug":"ban-na-doem"}
+{"id":8412,"provinceId":84,"name":"บ้านนาสาร","nameEn":"Ban Na San","slug":"ban-na-san"}
+{"id":8410,"provinceId":84,"name":"พนม","nameEn":"Phanom","slug":"phanom"}
+{"id":8416,"provinceId":84,"name":"พระแสง","nameEn":"Phrasaeng","slug":"phrasaeng"}
+{"id":8417,"provinceId":84,"name":"พุนพิน","nameEn":"Phunphin","slug":"phunphin"}
+{"id":8401,"provinceId":84,"name":"เมืองสุราษฎร์ธานี","nameEn":"Mueang Surat Thani","slug":"mueang-surat-thani"}
+{"id":8419,"provinceId":84,"name":"วิภาวดี","nameEn":"Vibhavadi","slug":"vibhavadi"}
+{"id":8415,"provinceId":84,"name":"เวียงสระ","nameEn":"Wiang Sa","slug":"wiang-sa"}
+{"id":3206,"provinceId":32,"name":"กาบเชิง","nameEn":"Kap Choeng","slug":"kap-choeng"}
+{"id":3216,"provinceId":32,"name":"เขวาสินรินทร์","nameEn":"Khwao Sinrin","slug":"khwao-sinrin"}
+{"id":3204,"provinceId":32,"name":"จอมพระ","nameEn":"Chom Phra","slug":"chom-phra"}
+{"id":3202,"provinceId":32,"name":"ชุมพลบุรี","nameEn":"Chumphon Buri","slug":"chumphon-buri"}
+{"id":3203,"provinceId":32,"name":"ท่าตูม","nameEn":"Tha Tum","slug":"tha-tum"}
+{"id":3217,"provinceId":32,"name":"โนนนารายณ์","nameEn":"Non Narai","slug":"non-narai"}
+{"id":3213,"provinceId":32,"name":"บัวเชด","nameEn":"Buachet","slug":"buachet"}
+{"id":3205,"provinceId":32,"name":"ปราสาท","nameEn":"Prasat","slug":"prasat"}
+{"id":3214,"provinceId":32,"name":"พนมดงรัก","nameEn":"Phanom Dong Rak","slug":"phanom-dong-rak"}
+{"id":3201,"provinceId":32,"name":"เมืองสุรินทร์","nameEn":"Mueang Surin","slug":"mueang-surin"}
+{"id":3207,"provinceId":32,"name":"รัตนบุรี","nameEn":"Rattanaburi","slug":"rattanaburi"}
+{"id":3211,"provinceId":32,"name":"ลำดวน","nameEn":"Lamduan","slug":"lamduan"}
+{"id":3215,"provinceId":32,"name":"ศรีณรงค์","nameEn":"Si Narong","slug":"si-narong"}
+{"id":3209,"provinceId":32,"name":"ศีขรภูมิ","nameEn":"Sikhoraphum","slug":"sikhoraphum"}
+{"id":3208,"provinceId":32,"name":"สนม","nameEn":"Sanom","slug":"sanom"}
+{"id":3210,"provinceId":32,"name":"สังขะ","nameEn":"Sangkha","slug":"sangkha"}
+{"id":3212,"provinceId":32,"name":"สำโรงทาบ","nameEn":"Samrong Thap","slug":"samrong-thap"}
+{"id":4302,"provinceId":43,"name":"ท่าบ่อ","nameEn":"Tha Bo","slug":"tha-bo"}
+{"id":4315,"provinceId":43,"name":"เฝ้าไร่","nameEn":"Fao Rai","slug":"fao-rai"}
+{"id":4317,"provinceId":43,"name":"โพธิ์ตาก","nameEn":"Pho Tak","slug":"pho-tak"}
+{"id":4305,"provinceId":43,"name":"โพนพิสัย","nameEn":"Phon Phisai","slug":"phon-phisai"}
+{"id":4301,"provinceId":43,"name":"เมืองหนองคาย","nameEn":"Mueang Nong Khai","slug":"mueang-nong-khai"}
+{"id":4316,"provinceId":43,"name":"รัตนวาปี","nameEn":"Rattanawapi","slug":"rattanawapi"}
+{"id":4307,"provinceId":43,"name":"ศรีเชียงใหม่","nameEn":"Si Chiang Mai","slug":"si-chiang-mai"}
+{"id":4314,"provinceId":43,"name":"สระใคร","nameEn":"Sakhrai","slug":"sakhrai"}
+{"id":4308,"provinceId":43,"name":"สังคม","nameEn":"Sangkhom","slug":"sangkhom"}
+{"id":3902,"provinceId":39,"name":"นากลาง","nameEn":"Na Klang","slug":"na-klang"}
+{"id":3906,"provinceId":39,"name":"นาวัง","nameEn":"Na Wang","slug":"na-wang"}
+{"id":3903,"provinceId":39,"name":"โนนสัง","nameEn":"Non Sang","slug":"non-sang"}
+{"id":3901,"provinceId":39,"name":"เมืองหนองบัวลำภู","nameEn":"Mueang Nong Bua Lam Phu","slug":"mueang-nong-bua-lam-phu"}
+{"id":3904,"provinceId":39,"name":"ศรีบุญเรือง","nameEn":"Si Bun Rueang","slug":"si-bun-rueang"}
+{"id":3905,"provinceId":39,"name":"สุวรรณคูหา","nameEn":"Suwannakhuha","slug":"suwannakhuha"}
+{"id":1502,"provinceId":15,"name":"ไชโย","nameEn":"Chaiyo","slug":"chaiyo"}
+{"id":1503,"provinceId":15,"name":"ป่าโมก","nameEn":"Pa Mok","slug":"pa-mok"}
+{"id":1504,"provinceId":15,"name":"โพธิ์ทอง","nameEn":"Pho Thong","slug":"pho-thong"}
+{"id":1501,"provinceId":15,"name":"เมืองอ่างทอง","nameEn":"Mueang Ang Thong","slug":"mueang-ang-thong"}
+{"id":1506,"provinceId":15,"name":"วิเศษชัยชาญ","nameEn":"Wiset Chai Chan","slug":"wiset-chai-chan"}
+{"id":1507,"provinceId":15,"name":"สามโก้","nameEn":"Samko","slug":"samko"}
+{"id":1505,"provinceId":15,"name":"แสวงหา","nameEn":"Sawaeng Ha","slug":"sawaeng-ha"}
+{"id":3702,"provinceId":37,"name":"ชานุมาน","nameEn":"Chanuman","slug":"chanuman"}
+{"id":3703,"provinceId":37,"name":"ปทุมราชวงศา","nameEn":"Pathum Ratchawongsa","slug":"pathum-ratchawongsa"}
+{"id":3704,"provinceId":37,"name":"พนา","nameEn":"Phana","slug":"phana"}
+{"id":3701,"provinceId":37,"name":"เมืองอำนาจเจริญ","nameEn":"Mueang Amnat Charoen","slug":"mueang-amnat-charoen"}
+{"id":3707,"provinceId":37,"name":"ลืออำนาจ","nameEn":"Lue Amnat","slug":"lue-amnat"}
+{"id":3705,"provinceId":37,"name":"เสนางคนิคม","nameEn":"Senangkhanikhom","slug":"senangkhanikhom"}
+{"id":3706,"provinceId":37,"name":"หัวตะพาน","nameEn":"Hua Taphan","slug":"hua-taphan"}
+{"id":4102,"provinceId":41,"name":"กุดจับ","nameEn":"Kut Chap","slug":"kut-chap"}
+{"id":4104,"provinceId":41,"name":"กุมภวาปี","nameEn":"Kumphawapi","slug":"kumphawapi"}
+{"id":4124,"provinceId":41,"name":"กู่แก้ว","nameEn":"Ku Kaeo","slug":"ku-kaeo"}
+{"id":4108,"provinceId":41,"name":"ไชยวาน","nameEn":"Chai Wan","slug":"chai-wan"}
+{"id":4107,"provinceId":41,"name":"ทุ่งฝน","nameEn":"Thung Fon","slug":"thung-fon"}
+{"id":4122,"provinceId":41,"name":"นายูง","nameEn":"Na Yung","slug":"na-yung"}
+{"id":4118,"provinceId":41,"name":"น้ำโสม","nameEn":"Nam Som","slug":"nam-som"}
+{"id":4105,"provinceId":41,"name":"โนนสะอาด","nameEn":"Non Sa-at","slug":"non-sa-at"}
+{"id":4111,"provinceId":41,"name":"บ้านดุง","nameEn":"Ban Dung","slug":"ban-dung"}
+{"id":4117,"provinceId":41,"name":"บ้านผือ","nameEn":"Ban Phue","slug":"ban-phue"}
+{"id":4125,"provinceId":41,"name":"ประจักษ์ศิลปาคม","nameEn":"Prachak Sinlapakhom","slug":"prachak-sinlapakhom"}
+{"id":4123,"provinceId":41,"name":"พิบูลย์รักษ์","nameEn":"Phibun Rak","slug":"phibun-rak"}
+{"id":4119,"provinceId":41,"name":"เพ็ญ","nameEn":"Phen","slug":"phen"}
+{"id":4101,"provinceId":41,"name":"เมืองอุดรธานี","nameEn":"Mueang Udon Thani","slug":"mueang-udon-thani"}
+{"id":4110,"provinceId":41,"name":"วังสามหมอ","nameEn":"Wang Sam Mo","slug":"wang-sam-mo"}
+{"id":4109,"provinceId":41,"name":"ศรีธาตุ","nameEn":"Si That","slug":"si-that"}
+{"id":4120,"provinceId":41,"name":"สร้างคอม","nameEn":"Sang Khom","slug":"sang-khom"}
+{"id":4103,"provinceId":41,"name":"หนองวัวซอ","nameEn":"Nong Wua So","slug":"nong-wua-so"}
+{"id":4121,"provinceId":41,"name":"หนองแสง","nameEn":"Nong Saeng","slug":"nong-saeng"}
+{"id":4106,"provinceId":41,"name":"หนองหาน","nameEn":"Nong Han","slug":"nong-han"}
+{"id":5302,"provinceId":53,"name":"ตรอน","nameEn":"Tron","slug":"tron"}
+{"id":5309,"provinceId":53,"name":"ทองแสนขัน","nameEn":"Thong Saen Khan","slug":"thong-saen-khan"}
+{"id":5303,"provinceId":53,"name":"ท่าปลา","nameEn":"Tha Pla","slug":"tha-pla"}
+{"id":5304,"provinceId":53,"name":"น้ำปาด","nameEn":"Nam Pat","slug":"nam-pat"}
+{"id":5306,"provinceId":53,"name":"บ้านโคก","nameEn":"Ban Khok","slug":"ban-khok"}
+{"id":5307,"provinceId":53,"name":"พิชัย","nameEn":"Phichai","slug":"phichai"}
+{"id":5305,"provinceId":53,"name":"ฟากท่า","nameEn":"Fak Tha","slug":"fak-tha"}
+{"id":5301,"provinceId":53,"name":"เมืองอุตรดิตถ์","nameEn":"Mueang Uttaradit","slug":"mueang-uttaradit"}
+{"id":5308,"provinceId":53,"name":"ลับแล","nameEn":"Laplae","slug":"laplae"}
+{"id":6102,"provinceId":61,"name":"ทัพทัน","nameEn":"Thap Than","slug":"thap-than"}
+{"id":6106,"provinceId":61,"name":"บ้านไร่","nameEn":"Ban Rai","slug":"ban-rai"}
+{"id":6101,"provinceId":61,"name":"เมืองอุทัยธานี","nameEn":"Mueang Uthai Thani","slug":"mueang-uthai-thani"}
+{"id":6107,"provinceId":61,"name":"ลานสัก","nameEn":"Lan Sak","slug":"lan-sak"}
+{"id":6103,"provinceId":61,"name":"สว่างอารมณ์","nameEn":"Sawang Arom","slug":"sawang-arom"}
+{"id":6105,"provinceId":61,"name":"หนองขาหย่าง","nameEn":"Nong Khayang","slug":"nong-khayang"}
+{"id":6104,"provinceId":61,"name":"หนองฉาง","nameEn":"Nong Chang","slug":"nong-chang"}
+{"id":6108,"provinceId":61,"name":"ห้วยคต","nameEn":"Huai Khot","slug":"huai-khot"}
+{"id":3412,"provinceId":34,"name":"กุดข้าวปุ้น","nameEn":"Kut Khaopun","slug":"kut-khaopun"}
+{"id":3405,"provinceId":34,"name":"เขมราฐ","nameEn":"Khemarat","slug":"khemarat"}
+{"id":3404,"provinceId":34,"name":"เขื่องใน","nameEn":"Khueang Nai","slug":"khueang-nai"}
+{"id":3403,"provinceId":34,"name":"โขงเจียม","nameEn":"Khong Chiam","slug":"khong-chiam"}
+{"id":3424,"provinceId":34,"name":"ดอนมดแดง","nameEn":"Don Mot Daeng","slug":"don-mot-daeng"}
+{"id":3407,"provinceId":34,"name":"เดชอุดม","nameEn":"Det Udom","slug":"det-udom"}
+{"id":3411,"provinceId":34,"name":"ตระการพืชผล","nameEn":"Trakan Phuet Phon","slug":"trakan-phuet-phon"}
+{"id":3420,"provinceId":34,"name":"ตาลสุม","nameEn":"Tan Sum","slug":"tan-sum"}
+{"id":3426,"provinceId":34,"name":"ทุ่งศรีอุดม","nameEn":"Thung Si Udom","slug":"thung-si-udom"}
+{"id":3408,"provinceId":34,"name":"นาจะหลวย","nameEn":"Na Chaluai","slug":"na-chaluai"}
+{"id":3430,"provinceId":34,"name":"นาตาล","nameEn":"Na Tan","slug":"na-tan"}
+{"id":3429,"provinceId":34,"name":"นาเยีย","nameEn":"Na Yia","slug":"na-yia"}
+{"id":3433,"provinceId":34,"name":"น้ำขุ่น","nameEn":"Nam Khun","slug":"nam-khun"}
+{"id":3409,"provinceId":34,"name":"น้ำยืน","nameEn":"Nam Yuen","slug":"nam-yuen"}
+{"id":3410,"provinceId":34,"name":"บุณฑริก","nameEn":"Buntharik","slug":"buntharik"}
+{"id":3419,"provinceId":34,"name":"พิบูลมังสาหาร","nameEn":"Phibun Mangsahan","slug":"phibun-mangsahan"}
+{"id":3421,"provinceId":34,"name":"โพธิ์ไทร","nameEn":"Pho Sai","slug":"pho-sai"}
+{"id":3414,"provinceId":34,"name":"ม่วงสามสิบ","nameEn":"Muang Sam Sip","slug":"muang-sam-sip"}
+{"id":3401,"provinceId":34,"name":"เมืองอุบลราชธานี","nameEn":"Mueang Ubon Ratchathani","slug":"mueang-ubon-ratchathani"}
+{"id":3415,"provinceId":34,"name":"วารินชำราบ","nameEn":"Warin Chamrap","slug":"warin-chamrap"}
+{"id":3402,"provinceId":34,"name":"ศรีเมืองใหม่","nameEn":"Si Mueang Mai","slug":"si-mueang-mai"}
+{"id":3432,"provinceId":34,"name":"สว่างวีระวงศ์","nameEn":"Sawang Wirawong","slug":"sawang-wirawong"}
+{"id":3422,"provinceId":34,"name":"สำโรง","nameEn":"Samrong","slug":"samrong"}
+{"id":3425,"provinceId":34,"name":"สิรินธร","nameEn":"Sirindhorn","slug":"sirindhorn"}
+{"id":3431,"provinceId":34,"name":"เหล่าเสือโก้ก","nameEn":"Lao Suea Kok","slug":"lao-suea-kok"}

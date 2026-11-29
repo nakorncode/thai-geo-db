@@ -1,17 +1,21 @@
 #!/usr/bin/env node
 import { existsSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { Command } from 'commander';
 import { checkbox, confirm, input } from '@inquirer/prompts';
 import { ALL_FORMATS, DEFAULT_OUTPUT_DIR, DEFAULT_SLUG_STYLE, DEFAULT_SOURCE, DEFAULT_SQL_OPTIONS, DEFAULT_TABLE_NAME, SLUG_STYLES } from './defaults.js';
 import { extractPostalCodesFromXlsx } from './extract.js';
 import { generateOutputs, readCanonicalRecords, writeCanonicalRecords } from './generate.js';
 
+const require = createRequire(import.meta.url);
+const { version } = require('../package.json');
+
 const program = new Command();
 
 program
   .name('thai-geo-db')
   .description('Extract Thai postal-code geography data from XLSX and generate reusable database/data files.')
-  .version('0.1.0');
+  .version(version);
 
 program
   .command('extract')

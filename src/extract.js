@@ -3,13 +3,19 @@ import { normalizeRecords, normalizeText } from './normalize.js';
 
 const HEADER_ALIASES = {
   tambonId: ['tambonid', 'subdistrictid'],
+  provinceId: ['provinceid'],
   province: ['province', 'provincethai', 'จังหวัด'],
   provinceEn: ['provinceeng', 'provinceen'],
+  districtId: ['districtid'],
   district: ['districtthaishort', 'district', 'districtthai', 'อำเภอ', 'อําเภอ', 'เขต'],
   districtEn: ['districtengshort', 'districteng', 'districten'],
   subdistrict: ['tambonthaishort', 'subdistrict', 'tambonthai', 'ตำบล', 'ตําบล', 'แขวง'],
   subdistrictEn: ['tambonengshort', 'subdistricteng', 'tamboneng', 'subdistricten'],
-  postalCode: ['postalcode', 'post_code', 'postcode', 'zip', 'zipcode', 'รหัสไปรษณีย์']
+  postalCode: ['postalcode', 'post_code', 'postcode', 'zip', 'zipcode', 'รหัสไปรษณีย์'],
+  region: ['ภูมิภาคอย่างเป็นทางการ', 'region'],
+  regionGroup: ['ภูมิภาคแบบสี่ภูมิภาค', 'ภูมิภาคแบบสี่ภาคีภาค', 'regiongroup'],
+  tourismRegion: ['ภูมิภาคการท่องเที่ยวแห่งประเทศไทย', 'ภูมิภาคท่องเที่ยวแห่งประเทศไทย', 'tourismregion'],
+  bangkokMetropolitan: ['กรุงเทพปริมณฑลต่างจังหวัด', 'bangkokmetropolitan']
 };
 
 export async function extractPostalCodesFromXlsx(sourcePath, options = {}) {
@@ -34,16 +40,28 @@ export async function extractPostalCodesFromXlsx(sourcePath, options = {}) {
   }
 
   const tambonDatabase = readTambonDatabase(workbook);
-  const rawRows = rows.slice(1).map((row) => ({
-    tambonId: headerMap.tambonId === undefined ? undefined : row[headerMap.tambonId],
-    province: row[headerMap.province],
-    provinceEn: valueWithTambonFallback(row, headerMap.provinceEn, tambonDatabase, headerMap.tambonId, 'provinceEn'),
-    district: row[headerMap.district],
-    districtEn: valueWithTambonFallback(row, headerMap.districtEn, tambonDatabase, headerMap.tambonId, 'districtEn'),
-    subdistrict: row[headerMap.subdistrict],
-    subdistrictEn: valueWithTambonFallback(row, headerMap.subdistrictEn, tambonDatabase, headerMap.tambonId, 'subdistrictEn'),
-    postalCode: row[headerMap.postalCode]
-  }));
+  const rawRows = rows.slice(1).map((row) => {
+    // DOPA codes come from the tambon master row for this TambonID, never from the
+    // postal row itself; an unmatched row keeps them null instead of a guess.
+    const tambon = lookupTambon(tambonDatabase, row, headerMap.tambonId);
+
+    return {
+      provinceId: tambon?.provinceId,
+      province: row[headerMap.province],
+      provinceEn: valueWithTambonFallback(row, headerMap.provinceEn, tambon, 'provinceEn'),
+      districtId: tambon?.districtId,
+      district: row[headerMap.district],
+      districtEn: valueWithTambonFallback(row, headerMap.districtEn, tambon, 'districtEn'),
+      subdistrictId: tambon?.subdistrictId,
+      subdistrict: row[headerMap.subdistrict],
+      subdistrictEn: valueWithTambonFallback(row, headerMap.subdistrictEn, tambon, 'subdistrictEn'),
+      postalCode: row[headerMap.postalCode],
+      region: valueWithTambonFallback(row, headerMap.region, tambon, 'region'),
+      regionGroup: valueWithTambonFallback(row, headerMap.regionGroup, tambon, 'regionGroup'),
+      tourismRegion: valueWithTambonFallback(row, headerMap.tourismRegion, tambon, 'tourismRegion'),
+      bangkokMetropolitan: valueWithTambonFallback(row, headerMap.bangkokMetropolitan, tambon, 'bangkokMetropolitan')
+    };
+  });
 
   return normalizeRecords(rawRows, { slugStyle: options.slugStyle });
 }
@@ -72,24 +90,38 @@ function readTambonDatabase(workbook) {
     }
 
     tambons.set(tambonId, {
-      provinceEn: headerMap.provinceEn === undefined ? '' : row[headerMap.provinceEn],
-      districtEn: headerMap.districtEn === undefined ? '' : row[headerMap.districtEn],
-      subdistrictEn: headerMap.subdistrictEn === undefined ? '' : row[headerMap.subdistrictEn]
+      provinceId: columnValue(row, headerMap.provinceId),
+      districtId: columnValue(row, headerMap.districtId),
+      subdistrictId: columnValue(row, headerMap.tambonId),
+      region: columnValue(row, headerMap.region),
+      regionGroup: columnValue(row, headerMap.regionGroup),
+      tourismRegion: columnValue(row, headerMap.tourismRegion),
+      bangkokMetropolitan: columnValue(row, headerMap.bangkokMetropolitan),
+      provinceEn: columnValue(row, headerMap.provinceEn) ?? '',
+      districtEn: columnValue(row, headerMap.districtEn) ?? '',
+      subdistrictEn: columnValue(row, headerMap.subdistrictEn) ?? ''
     });
   }
 
   return tambons;
 }
 
-function valueWithTambonFallback(row, columnIndex, tambonDatabase, tambonIdColumnIndex, field) {
-  if (columnIndex !== undefined) {
-    return row[columnIndex];
-  }
+function columnValue(row, columnIndex) {
+  return columnIndex === undefined ? undefined : row[columnIndex];
+}
+
+function lookupTambon(tambonDatabase, row, tambonIdColumnIndex) {
   if (tambonIdColumnIndex === undefined) {
     return undefined;
   }
-  const tambonId = normalizeText(row[tambonIdColumnIndex]);
-  return tambonDatabase.get(tambonId)?.[field];
+  return tambonDatabase.get(normalizeText(row[tambonIdColumnIndex]));
+}
+
+function valueWithTambonFallback(row, columnIndex, tambon, field) {
+  if (columnIndex !== undefined) {
+    return row[columnIndex];
+  }
+  return tambon?.[field];
 }
 
 function findWorkbookTable(workbook, tableName) {

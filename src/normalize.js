@@ -8,6 +8,22 @@ export function normalizePostalCode(value) {
   return digits.length > 0 ? digits.padStart(5, '0') : text;
 }
 
+// DOPA codes (ProvinceID, DistrictID, TambonID) are whole numbers in the source
+// workbook, so anything that is not a whole number is a gap and stays null.
+export function normalizeCode(value) {
+  const text = normalizeText(value).replace(/\.0+$/, '');
+  if (!/^\d+$/.test(text)) {
+    return null;
+  }
+  return Number(text);
+}
+
+// Region columns keep the source Thai text as-is; an empty cell is a gap, not a value.
+function normalizeRegion(value) {
+  const text = normalizeText(value);
+  return text === '' ? null : text;
+}
+
 export function toSlug(value, style = 'slug-case') {
   const words = slugWords(value);
   if (words.length === 0) {
@@ -61,13 +77,20 @@ export function normalizeRecords(rows, options = {}) {
     seen.add(key);
 
     records.push({
+      provinceId: normalizeCode(row.provinceId),
       province,
       provinceEn,
+      districtId: normalizeCode(row.districtId),
       district,
       districtEn,
+      subdistrictId: normalizeCode(row.subdistrictId),
       subdistrict,
       subdistrictEn,
-      postalCode
+      postalCode,
+      region: normalizeRegion(row.region),
+      regionGroup: normalizeRegion(row.regionGroup),
+      tourismRegion: normalizeRegion(row.tourismRegion),
+      bangkokMetropolitan: normalizeRegion(row.bangkokMetropolitan)
     });
   }
 
@@ -80,7 +103,20 @@ export function normalizeRecords(rows, options = {}) {
 
   return records.map((record, index) => ({
     id: index + 1,
-    ...record,
+    provinceId: record.provinceId,
+    province: record.province,
+    provinceEn: record.provinceEn,
+    districtId: record.districtId,
+    district: record.district,
+    districtEn: record.districtEn,
+    subdistrictId: record.subdistrictId,
+    subdistrict: record.subdistrict,
+    subdistrictEn: record.subdistrictEn,
+    postalCode: record.postalCode,
+    region: record.region,
+    regionGroup: record.regionGroup,
+    tourismRegion: record.tourismRegion,
+    bangkokMetropolitan: record.bangkokMetropolitan,
     provinceSlug: toSlug(record.provinceEn || record.province, slugStyle),
     districtSlug: toSlug(record.districtEn || record.district, slugStyle),
     subdistrictSlug: toSlug(record.subdistrictEn || record.subdistrict, slugStyle)

@@ -22,6 +22,13 @@ export const DEFAULT_SQL_OPTIONS = {
     districtEn: 'district_en',
     subdistrict: 'subdistrict',
     subdistrictEn: 'subdistrict_en',
+    provinceId: 'province_id',
+    districtId: 'district_id',
+    subdistrictId: 'subdistrict_id',
+    region: 'region',
+    regionGroup: 'region_group',
+    tourismRegion: 'tourism_region',
+    bangkokMetropolitan: 'bangkok_metropolitan',
     postalCode: 'postal_code'
   },
   dropTable: false,
