@@ -1,308 +1,539 @@
-- id: 1
+- id: 81
   name: กระบี่
   nameEn: Krabi
   slug: krabi
-- id: 2
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 10
   name: กรุงเทพมหานคร
   nameEn: Bangkok
   slug: bangkok
-- id: 3
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 71
   name: กาญจนบุรี
   nameEn: Kanchanaburi
   slug: kanchanaburi
-- id: 4
+  region: ภาคตะวันตก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 46
   name: กาฬสินธุ์
   nameEn: Kalasin
   slug: kalasin
-- id: 5
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 62
   name: กำแพงเพชร
   nameEn: Kamphaeng Phet
   slug: kamphaeng-phet
-- id: 6
+  region: ภาคกลาง
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 40
   name: ขอนแก่น
   nameEn: Khon Kaen
   slug: khon-kaen
-- id: 7
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 22
   name: จันทบุรี
   nameEn: Chanthaburi
   slug: chanthaburi
-- id: 8
+  region: ภาคตะวันออก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคตะวันออก
+- id: 24
   name: ฉะเชิงเทรา
   nameEn: Chachoengsao
   slug: chachoengsao
-- id: 9
+  region: ภาคตะวันออก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคตะวันออก
+- id: 20
   name: ชลบุรี
   nameEn: Chon Buri
   slug: chon-buri
-- id: 10
+  region: ภาคตะวันออก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคตะวันออก
+- id: 18
   name: ชัยนาท
   nameEn: Chai Nat
   slug: chai-nat
-- id: 11
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 36
   name: ชัยภูมิ
   nameEn: Chaiyaphum
   slug: chaiyaphum
-- id: 12
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 86
   name: ชุมพร
   nameEn: Chumphon
   slug: chumphon
-- id: 13
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 57
   name: เชียงราย
   nameEn: Chiang Rai
   slug: chiang-rai
-- id: 14
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 50
   name: เชียงใหม่
   nameEn: Chiang Mai
   slug: chiang-mai
-- id: 15
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 92
   name: ตรัง
   nameEn: Trang
   slug: trang
-- id: 16
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 23
   name: ตราด
   nameEn: Trat
   slug: trat
-- id: 17
+  region: ภาคตะวันออก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคตะวันออก
+- id: 63
   name: ตาก
   nameEn: Tak
   slug: tak
-- id: 18
+  region: ภาคตะวันตก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 26
   name: นครนายก
   nameEn: Nakhon Nayok
   slug: nakhon-nayok
-- id: 19
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 73
   name: นครปฐม
   nameEn: Nakhon Pathom
   slug: nakhon-pathom
-- id: 20
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 48
   name: นครพนม
   nameEn: Nakhon Phanom
   slug: nakhon-phanom
-- id: 21
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 30
   name: นครราชสีมา
   nameEn: Nakhon Ratchasima
   slug: nakhon-ratchasima
-- id: 22
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 80
   name: นครศรีธรรมราช
   nameEn: Nakhon Si Thammarat
   slug: nakhon-si-thammarat
-- id: 23
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 60
   name: นครสวรรค์
   nameEn: Nakhon Sawan
   slug: nakhon-sawan
-- id: 24
+  region: ภาคกลาง
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 12
   name: นนทบุรี
   nameEn: Nonthaburi
   slug: nonthaburi
-- id: 25
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 96
   name: นราธิวาส
   nameEn: Narathiwat
   slug: narathiwat
-- id: 26
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 55
   name: น่าน
   nameEn: Nan
   slug: nan
-- id: 27
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 38
   name: บึงกาฬ
   nameEn: Bueng Kan
   slug: bueng-kan
-- id: 28
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 31
   name: บุรีรัมย์
   nameEn: Buri Ram
   slug: buri-ram
-- id: 29
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 13
   name: ปทุมธานี
   nameEn: Pathum Thani
   slug: pathum-thani
-- id: 30
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 77
   name: ประจวบคีรีขันธ์
   nameEn: Prachuap Khiri Khan
   slug: prachuap-khiri-khan
-- id: 31
+  region: ภาคตะวันตก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 25
   name: ปราจีนบุรี
   nameEn: Prachin Buri
   slug: prachin-buri
-- id: 32
+  region: ภาคตะวันออก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคตะวันออก
+- id: 94
   name: ปัตตานี
   nameEn: Pattani
   slug: pattani
-- id: 33
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 14
   name: พระนครศรีอยุธยา
   nameEn: Phra Nakhon Si Ayutthaya
   slug: phra-nakhon-si-ayutthaya
-- id: 34
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 56
   name: พะเยา
   nameEn: Phayao
   slug: phayao
-- id: 35
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 82
   name: พังงา
   nameEn: Phangnga
   slug: phangnga
-- id: 36
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 93
   name: พัทลุง
   nameEn: Phatthalung
   slug: phatthalung
-- id: 37
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 66
   name: พิจิตร
   nameEn: Phichit
   slug: phichit
-- id: 38
+  region: ภาคกลาง
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 65
   name: พิษณุโลก
   nameEn: Phitsanulok
   slug: phitsanulok
-- id: 39
+  region: ภาคกลาง
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 76
   name: เพชรบุรี
   nameEn: Phetchaburi
   slug: phetchaburi
-- id: 40
+  region: ภาคตะวันตก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 67
   name: เพชรบูรณ์
   nameEn: Phetchabun
   slug: phetchabun
-- id: 41
+  region: ภาคกลาง
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 54
   name: แพร่
   nameEn: Phrae
   slug: phrae
-- id: 42
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 83
   name: ภูเก็ต
   nameEn: Phuket
   slug: phuket
-- id: 43
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 44
   name: มหาสารคาม
   nameEn: Maha Sarakham
   slug: maha-sarakham
-- id: 44
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 49
   name: มุกดาหาร
   nameEn: Mukdahan
   slug: mukdahan
-- id: 45
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 58
   name: แม่ฮ่องสอน
   nameEn: Mae Hong Son
   slug: mae-hong-son
-- id: 46
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 35
   name: ยโสธร
   nameEn: Yasothon
   slug: yasothon
-- id: 47
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 95
   name: ยะลา
   nameEn: Yala
   slug: yala
-- id: 48
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 45
   name: ร้อยเอ็ด
   nameEn: Roi Et
   slug: roi-et
-- id: 49
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 85
   name: ระนอง
   nameEn: Ranong
   slug: ranong
-- id: 50
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 21
   name: ระยอง
   nameEn: Rayong
   slug: rayong
-- id: 51
+  region: ภาคตะวันออก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคตะวันออก
+- id: 70
   name: ราชบุรี
   nameEn: Ratchaburi
   slug: ratchaburi
-- id: 52
+  region: ภาคตะวันตก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 16
   name: ลพบุรี
   nameEn: Lop Buri
   slug: lop-buri
-- id: 53
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 52
   name: ลำปาง
   nameEn: Lampang
   slug: lampang
-- id: 54
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 51
   name: ลำพูน
   nameEn: Lamphun
   slug: lamphun
-- id: 55
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 42
   name: เลย
   nameEn: Loei
   slug: loei
-- id: 56
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 33
   name: ศรีสะเกษ
   nameEn: Si Sa Ket
   slug: si-sa-ket
-- id: 57
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 47
   name: สกลนคร
   nameEn: Sakon Nakhon
   slug: sakon-nakhon
-- id: 58
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 90
   name: สงขลา
   nameEn: Songkhla
   slug: songkhla
-- id: 59
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 91
   name: สตูล
   nameEn: Satun
   slug: satun
-- id: 60
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 11
   name: สมุทรปราการ
   nameEn: Samut Prakan
   slug: samut-prakan
-- id: 61
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 75
   name: สมุทรสงคราม
   nameEn: Samut Songkhram
   slug: samut-songkhram
-- id: 62
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 74
   name: สมุทรสาคร
   nameEn: Samut Sakhon
   slug: samut-sakhon
-- id: 63
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 27
   name: สระแก้ว
   nameEn: Sa Kaeo
   slug: sa-kaeo
-- id: 64
+  region: ภาคตะวันออก
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคตะวันออก
+- id: 19
   name: สระบุรี
   nameEn: Saraburi
   slug: saraburi
-- id: 65
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 17
   name: สิงห์บุรี
   nameEn: Sing Buri
   slug: sing-buri
-- id: 66
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 64
   name: สุโขทัย
   nameEn: Sukhothai
   slug: sukhothai
-- id: 67
+  region: ภาคกลาง
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 72
   name: สุพรรณบุรี
   nameEn: Suphan Buri
   slug: suphan-buri
-- id: 68
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 84
   name: สุราษฎร์ธานี
   nameEn: Surat Thani
   slug: surat-thani
-- id: 69
+  region: ภาคใต้
+  regionGroup: ภาคใต้
+  tourismRegion: ภาคใต้
+- id: 32
   name: สุรินทร์
   nameEn: Surin
   slug: surin
-- id: 70
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 43
   name: หนองคาย
   nameEn: Nong Khai
   slug: nong-khai
-- id: 71
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 39
   name: หนองบัวลำภู
   nameEn: Nong Bua Lam Phu
   slug: nong-bua-lam-phu
-- id: 72
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 15
   name: อ่างทอง
   nameEn: Ang Thong
   slug: ang-thong
-- id: 73
+  region: ภาคกลาง
+  regionGroup: ภาคกลาง
+  tourismRegion: ภาคกลาง
+- id: 37
   name: อำนาจเจริญ
   nameEn: Amnat Charoen
   slug: amnat-charoen
-- id: 74
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 41
   name: อุดรธานี
   nameEn: Udon Thani
   slug: udon-thani
-- id: 75
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ
+- id: 53
   name: อุตรดิตถ์
   nameEn: Uttaradit
   slug: uttaradit
-- id: 76
+  region: ภาคเหนือ
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 61
   name: อุทัยธานี
   nameEn: Uthai Thani
   slug: uthai-thani
-- id: 77
+  region: ภาคกลาง
+  regionGroup: ภาคเหนือ
+  tourismRegion: ภาคเหนือ
+- id: 34
   name: อุบลราชธานี
   nameEn: Ubon Ratchathani
   slug: ubon-ratchathani
+  region: ภาคตะวันออกเฉียงเหนือ
+  regionGroup: ภาคตะวันออกเฉียงเหนือ
+  tourismRegion: ภาคตะวันออกเฉียงเหนือ

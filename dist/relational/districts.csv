@@ -1,929 +1,929 @@
 id,provinceId,name,nameEn,slug
-1,1,เกาะลันตา,Ko Lanta,ko-lanta
-2,1,เขาพนม,Khao Phanom,khao-phanom
-3,1,คลองท่อม,Khlong Thom,khlong-thom
-4,1,ปลายพระยา,Plai Phraya,plai-phraya
-5,1,เมืองกระบี่,Mueang Krabi,mueang-krabi
-6,1,ลำทับ,Lam Thap,lam-thap
-7,1,เหนือคลอง,Nuea Khlong,nuea-khlong
-8,1,อ่าวลึก,Ao Luek,ao-luek
-9,2,คลองเตย,Khlong Toei,khlong-toei
-10,2,คลองสาน,Khlong San,khlong-san
-11,2,คลองสามวา,Khlong Sam Wa,khlong-sam-wa
-12,2,คันนายาว,Khan Na Yao,khan-na-yao
-13,2,จตุจักร,Chatuchak,chatuchak
-14,2,จอมทอง,Chom Thong,chom-thong
-15,2,ดอนเมือง,Don Mueang,don-mueang
-16,2,ดินแดง,Din Daeng,din-daeng
-17,2,ดุสิต,Dusit,dusit
-18,2,ตลิ่งชัน,Taling Chan,taling-chan
-19,2,ทวีวัฒนา,Thawi Watthana,thawi-watthana
-20,2,ทุ่งครุ,Thung Khru,thung-khru
-21,2,ธนบุรี,Thon Buri,thon-buri
-22,2,บางกอกน้อย,Bangkok Noi,bangkok-noi
-23,2,บางกอกใหญ่,Bangkok Yai,bangkok-yai
-24,2,บางกะปิ,Bang Kapi,bang-kapi
-25,2,บางขุนเทียน,Bang Khun Thian,bang-khun-thian
-26,2,บางเขน,Bang Khen,bang-khen
-27,2,บางคอแหลม,Bang Kho Laem,bang-kho-laem
-28,2,บางแค,Bang Khae,bang-khae
-29,2,บางซื่อ,Bang Sue,bang-sue
-30,2,บางนา,Bang Na,bang-na
-31,2,บางบอน,Bang Bon,bang-bon
-32,2,บางพลัด,Bang Phlat,bang-phlat
-33,2,บางรัก,Bang Rak,bang-rak
-34,2,บึงกุ่ม,Bueng Kum,bueng-kum
-35,2,ปทุมวัน,Pathum Wan,pathum-wan
-36,2,ประเวศ,Prawet,prawet
-37,2,ป้อมปราบศัตรูพ่าย,Pom Prap Sattru Phai,pom-prap-sattru-phai
-38,2,พญาไท,Phaya Thai,phaya-thai
-39,2,พระโขนง,Phra Khanong,phra-khanong
-40,2,พระนคร,Phra Nakhon,phra-nakhon
-41,2,ภาษีเจริญ,Phasi Charoen,phasi-charoen
-42,2,มีนบุรี,Min Buri,min-buri
-43,2,ยานนาวา,Yan Nawa,yan-nawa
-44,2,ราชเทวี,Ratchathewi,ratchathewi
-45,2,ราษฎร์บูรณะ,Rat Burana,rat-burana
-46,2,ลาดกระบัง,Lat Krabang,lat-krabang
-47,2,ลาดพร้าว,Lat Phrao,lat-phrao
-48,2,วังทองหลาง,Wang Thonglang,wang-thonglang
-49,2,วัฒนา,Vadhana,vadhana
-50,2,สวนหลวง,Suan Luang,suan-luang
-51,2,สะพานสูง,Saphan Sung,saphan-sung
-52,2,สัมพันธวงศ์,Samphanthawong,samphanthawong
-53,2,สาทร,Sathon,sathon
-54,2,สายไหม,Sai Mai,sai-mai
-55,2,หนองแขม,Nong Khaem,nong-khaem
-56,2,หนองจอก,Nong Chok,nong-chok
-57,2,หลักสี่,Lak Si,lak-si
-58,2,ห้วยขวาง,Huai Khwang,huai-khwang
-59,3,ด่านมะขามเตี้ย,Dan Makham Tia,dan-makham-tia
-60,3,ทองผาภูมิ,Thong Pha Phum,thong-pha-phum
-61,3,ท่าม่วง,Tha Muang,tha-muang
-62,3,ท่ามะกา,Tha Maka,tha-maka
-63,3,ไทรโยค,Sai Yok,sai-yok
-64,3,บ่อพลอย,Bo Phloi,bo-phloi
-65,3,พนมทวน,Phanom Thuan,phanom-thuan
-66,3,เมืองกาญจนบุรี,Mueang Kanchanaburi,mueang-kanchanaburi
-67,3,เลาขวัญ,Lao Khwan,lao-khwan
-68,3,ศรีสวัสดิ์,Si Sawat,si-sawat
-69,3,สังขละบุรี,Sangkhla Buri,sangkhla-buri
-70,3,หนองปรือ,Nong Prue,nong-prue
-71,3,ห้วยกระเจา,Huai Krachao,huai-krachao
-72,4,กมลาไสย,Kamalasai,kamalasai
-73,4,กุฉินารายณ์,Kuchinarai,kuchinarai
-74,4,เขาวง,Khao Wong,khao-wong
-75,4,คำม่วง,Kham Muang,kham-muang
-76,4,ฆ้องชัย,Khong Chai,khong-chai
-77,4,ดอนจาน,Don Chan,don-chan
-78,4,ท่าคันโท,Tha Khantho,tha-khantho
-79,4,นาคู,Na Khu,na-khu
-80,4,นามน,Na Mon,na-mon
-81,4,เมืองกาฬสินธุ์,Mueang Kalasin,mueang-kalasin
-82,4,ยางตลาด,Yang Talat,yang-talat
-83,4,ร่องคำ,Rong Kham,rong-kham
-84,4,สมเด็จ,Somdet,somdet
-85,4,สหัสขันธ์,Sahatsakhan,sahatsakhan
-86,4,สามชัย,Sam Chai,sam-chai
-87,4,หนองกุงศรี,Nong Kung Si,nong-kung-si
-88,4,ห้วยผึ้ง,Huai Phueng,huai-phueng
-89,4,ห้วยเม็ก,Huai Mek,huai-mek
-90,5,โกสัมพีนคร,Kosamphi Nakhon,kosamphi-nakhon
-91,5,ขาณุวรลักษบุรี,Khanu Woralaksaburi,khanu-woralaksaburi
-92,5,คลองขลุง,Khlong Khlung,khlong-khlung
-93,5,คลองลาน,Khlong Lan,khlong-lan
-94,5,ทรายทองวัฒนา,Sai Thong Watthana,sai-thong-watthana
-95,5,ไทรงาม,Sai Ngam,sai-ngam
-96,5,บึงสามัคคี,Bueng Samakkhi,bueng-samakkhi
-97,5,ปางศิลาทอง,Pang Sila Thong,pang-sila-thong
-98,5,พรานกระต่าย,Phran Kratai,phran-kratai
-99,5,เมืองกำแพงเพชร,Mueang Kamphaeng Phet,mueang-kamphaeng-phet
-100,5,ลานกระบือ,Lan Krabue,lan-krabue
-101,6,กระนวน,Kranuan,kranuan
-102,6,เขาสวนกวาง,Khao Suan Kwang,khao-suan-kwang
-103,6,โคกโพธิ์ไชย,Khok Pho Chai,khok-pho-chai
-104,6,ชนบท,Chonnabot,chonnabot
-105,6,ชุมแพ,Chum Phae,chum-phae
-106,6,ซำสูง,Sam Sung,sam-sung
-107,6,น้ำพอง,Nam Phong,nam-phong
-108,6,โนนศิลา,Non Sila,non-sila
-109,6,บ้านไผ่,Ban Phai,ban-phai
-110,6,บ้านฝาง,Ban Fang,ban-fang
-111,6,บ้านแฮด,Ban Haet,ban-haet
-112,6,เปือยน้อย,Pueai Noi,pueai-noi
-113,6,พระยืน,Phra Yuen,phra-yuen
-114,6,พล,Phon,phon
-115,6,ภูผาม่าน,Phu Pha Man,phu-pha-man
-116,6,ภูเวียง,Phu Wiang,phu-wiang
-117,6,มัญจาคีรี,Mancha Khiri,mancha-khiri
-118,6,เมืองขอนแก่น,Mueang Khon Kaen,mueang-khon-kaen
-119,6,เวียงเก่า,Wiang Kao,wiang-kao
-120,6,แวงน้อย,Waeng Noi,waeng-noi
-121,6,แวงใหญ่,Waeng Yai,waeng-yai
-122,6,สีชมพู,Si Chomphu,si-chomphu
-123,6,หนองนาคำ,Nong Na Kham,nong-na-kham
-124,6,หนองเรือ,Nong Ruea,nong-ruea
-125,6,หนองสองห้อง,Nong Song Hong,nong-song-hong
-126,6,อุบลรัตน์,Ubolratana,ubolratana
-127,7,แก่งหางแมว,Kaeng Hang Maeo,kaeng-hang-maeo
-128,7,ขลุง,Khlung,khlung
-129,7,เขาคิชฌกูฏ,Khao Khitchakut,khao-khitchakut
-130,7,ท่าใหม่,Tha Mai,tha-mai
-131,7,นายายอาม,Na Yai Am,na-yai-am
-132,7,โป่งน้ำร้อน,Pong Nam Ron,pong-nam-ron
-133,7,มะขาม,Makham,makham
-134,7,เมืองจันทบุรี,Mueang Chanthaburi,mueang-chanthaburi
-135,7,สอยดาว,Soi Dao,soi-dao
-136,7,แหลมสิงห์,Laem Sing,laem-sing
-137,8,คลองเขื่อน,Khlong Khuean,khlong-khuean
-138,8,ท่าตะเกียบ,Tha Takiap,tha-takiap
-139,8,บางคล้า,Bang Khla,bang-khla
-140,8,บางน้ำเปรี้ยว,Bang Nam Priao,bang-nam-priao
-141,8,บางปะกง,Bang Pakong,bang-pakong
-142,8,บ้านโพธิ์,Ban Pho,ban-pho
-143,8,แปลงยาว,Plaeng Yao,plaeng-yao
-144,8,พนมสารคาม,Phanom Sarakham,phanom-sarakham
-145,8,เมืองฉะเชิงเทรา,Mueang Chachoengsao,mueang-chachoengsao
-146,8,ราชสาส์น,Ratchasan,ratchasan
-147,8,สนามชัยเขต,Sanam Chai Khet,sanam-chai-khet
-148,9,เกาะจันทร์,Ko Chan,ko-chan
-149,9,เกาะสีชัง,Ko Sichang,ko-sichang
-150,9,บ่อทอง,Bo Thong,bo-thong
-151,9,บางละมุง,Bang Lamung,bang-lamung
-152,9,บ้านบึง,Ban Bueng,ban-bueng
-153,9,พนัสนิคม,Phanat Nikhom,phanat-nikhom
-154,9,พานทอง,Phan Thong,phan-thong
-155,9,เมืองชลบุรี,Mueang Chon Buri,mueang-chon-buri
-156,9,ศรีราชา,Si Racha,si-racha
-157,9,สัตหีบ,Sattahip,sattahip
-158,9,หนองใหญ่,Nong Yai,nong-yai
-159,10,เนินขาม,Noen Kham,noen-kham
-160,10,มโนรมย์,Manorom,manorom
-161,10,เมืองชัยนาท,Mueang Chai Nat,mueang-chai-nat
-162,10,วัดสิงห์,Wat Sing,wat-sing
-163,10,สรรคบุรี,Sankhaburi,sankhaburi
-164,10,สรรพยา,Sapphaya,sapphaya
-165,10,หนองมะโมง,Nong Mamong,nong-mamong
-166,10,หันคา,Hankha,hankha
-167,11,เกษตรสมบูรณ์,Kaset Sombun,kaset-sombun
-168,11,แก้งคร้อ,Kaeng Khro,kaeng-khro
-169,11,คอนสวรรค์,Khon Sawan,khon-sawan
-170,11,คอนสาร,Khon San,khon-san
-171,11,จัตุรัส,Chatturat,chatturat
-172,11,ซับใหญ่,Sap Yai,sap-yai
-173,11,เทพสถิต,Thep Sathit,thep-sathit
-174,11,เนินสง่า,Noen Sa-nga,noen-sa-nga
-175,11,บ้านเขว้า,Ban Khwao,ban-khwao
-176,11,บ้านแท่น,Ban Thaen,ban-thaen
-177,11,บำเหน็จณรงค์,Bamnet Narong,bamnet-narong
-178,11,ภักดีชุมพล,Phakdi Chumphon,phakdi-chumphon
-179,11,ภูเขียว,Phu Khiao,phu-khiao
-180,11,เมืองชัยภูมิ,Mueang Chaiyaphum,mueang-chaiyaphum
-181,11,หนองบัวแดง,Nong Bua Daeng,nong-bua-daeng
-182,11,หนองบัวระเหว,Nong Bua Rawe,nong-bua-rawe
-183,12,ท่าแซะ,Tha Sae,tha-sae
-184,12,ทุ่งตะโก,Thung Tako,thung-tako
-185,12,ปะทิว,Pathio,pathio
-186,12,พะโต๊ะ,Phato,phato
-187,12,เมืองชุมพร,Mueang Chumphon,mueang-chumphon
-188,12,ละแม,Lamae,lamae
-189,12,สวี,Sawi,sawi
-190,12,หลังสวน,Lang Suan,lang-suan
-191,13,ขุนตาล,Khun Tan,khun-tan
-192,13,เชียงของ,Chiang Khong,chiang-khong
-193,13,เชียงแสน,Chiang Saen,chiang-saen
-194,13,ดอยหลวง,Doi Luang,doi-luang
-195,13,เทิง,Thoeng,thoeng
-196,13,ป่าแดด,Pa Daet,pa-daet
-197,13,พญาเม็งราย,Phaya Mengrai,phaya-mengrai
-198,13,พาน,Phan,phan
-199,13,เมืองเชียงราย,Mueang Chiang Rai,mueang-chiang-rai
-200,13,แม่จัน,Mae Chan,mae-chan
-201,13,แม่ฟ้าหลวง,Mae Fa Luang,mae-fa-luang
-202,13,แม่ลาว,Mae Lao,mae-lao
-203,13,แม่สรวย,Mae Suai,mae-suai
-204,13,แม่สาย,Mae Sai,mae-sai
-205,13,เวียงแก่น,Wiang Kaen,wiang-kaen
-206,13,เวียงชัย,Wiang Chai,wiang-chai
-207,13,เวียงเชียงรุ้ง,Wiang Chiang Rung,wiang-chiang-rung
-208,13,เวียงป่าเป้า,Wiang Pa Pao,wiang-pa-pao
-209,14,กัลยาณิวัฒนา,Galayani Vadhana,galayani-vadhana
-210,14,จอมทอง,Chom Thong,chom-thong
-211,14,เชียงดาว,Chiang Dao,chiang-dao
-212,14,ไชยปราการ,Chai Prakan,chai-prakan
-213,14,ดอยเต่า,Doi Tao,doi-tao
-214,14,ดอยสะเก็ด,Doi Saket,doi-saket
-215,14,ดอยหล่อ,Doi Lo,doi-lo
-216,14,ฝาง,Fang,fang
-217,14,พร้าว,Phrao,phrao
-218,14,เมืองเชียงใหม่,Mueang Chiang Mai,mueang-chiang-mai
-219,14,แม่แจ่ม,Mae Chaem,mae-chaem
-220,14,แม่แตง,Mae Taeng,mae-taeng
-221,14,แม่ริม,Mae Rim,mae-rim
-222,14,แม่วาง,Mae Wang,mae-wang
-223,14,แม่ออน,Mae On,mae-on
-224,14,แม่อาย,Mae Ai,mae-ai
-225,14,เวียงแหง,Wiang Haeng,wiang-haeng
-226,14,สะเมิง,Samoeng,samoeng
-227,14,สันกำแพง,San Kamphaeng,san-kamphaeng
-228,14,สันทราย,San Sai,san-sai
-229,14,สันป่าตอง,San Pa Tong,san-pa-tong
-230,14,สารภี,Saraphi,saraphi
-231,14,หางดง,Hang Dong,hang-dong
-232,14,อมก๋อย,Omkoi,omkoi
-233,14,ฮอด,Hot,hot
-234,15,กันตัง,Kantang,kantang
-235,15,นาโยง,Na Yong,na-yong
-236,15,ปะเหลียน,Palian,palian
-237,15,เมืองตรัง,Mueang Trang,mueang-trang
-238,15,ย่านตาขาว,Yan Ta Khao,yan-ta-khao
-239,15,รัษฎา,Ratsada,ratsada
-240,15,วังวิเศษ,Wang Wiset,wang-wiset
-241,15,สิเกา,Sikao,sikao
-242,15,ห้วยยอด,Huai Yot,huai-yot
-243,15,หาดสำราญ,Hat Samran,hat-samran
-244,16,เกาะกูด,Ko Kut,ko-kut
-245,16,เกาะช้าง,Ko Chang,ko-chang
-246,16,เขาสมิง,Khao Saming,khao-saming
-247,16,คลองใหญ่,Khlong Yai,khlong-yai
-248,16,บ่อไร่,Bo Rai,bo-rai
-249,16,เมืองตราด,Mueang Trat,mueang-trat
-250,16,แหลมงอบ,Laem Ngop,laem-ngop
-251,17,ท่าสองยาง,Tha Song Yang,tha-song-yang
-252,17,บ้านตาก,Ban Tak,ban-tak
-253,17,พบพระ,Phop Phra,phop-phra
-254,17,เมืองตาก,Mueang Tak,mueang-tak
-255,17,แม่ระมาด,Mae Ramat,mae-ramat
-256,17,แม่สอด,Mae Sot,mae-sot
-257,17,วังเจ้า,Wang Chao,wang-chao
-258,17,สามเงา,Sam Ngao,sam-ngao
-259,17,อุ้มผาง,Umphang,umphang
-260,18,บ้านนา,Ban Na,ban-na
-261,18,ปากพลี,Pak Phli,pak-phli
-262,18,เมืองนครนายก,Mueang Nakhon Nayok,mueang-nakhon-nayok
-263,18,องครักษ์,Ongkharak,ongkharak
-264,19,กำแพงแสน,Kamphaeng Saen,kamphaeng-saen
-265,19,ดอนตูม,Don Tum,don-tum
-266,19,นครชัยศรี,Nakhon Chai Si,nakhon-chai-si
-267,19,บางเลน,Bang Len,bang-len
-268,19,พุทธมณฑล,Phutthamonthon,phutthamonthon
-269,19,เมืองนครปฐม,Mueang Nakhon Pathom,mueang-nakhon-pathom
-270,19,สามพราน,Sam Phran,sam-phran
-271,20,ท่าอุเทน,Tha Uthen,tha-uthen
-272,20,ธาตุพนม,That Phanom,that-phanom
-273,20,นาแก,Na Kae,na-kae
-274,20,นาทม,Na Thom,na-thom
-275,20,นาหว้า,Na Wa,na-wa
-276,20,บ้านแพง,Ban Phaeng,ban-phaeng
-277,20,ปลาปาก,Pla Pak,pla-pak
-278,20,โพนสวรรค์,Phon Sawan,phon-sawan
-279,20,เมืองนครพนม,Mueang Nakhon Phanom,mueang-nakhon-phanom
-280,20,เรณูนคร,Renu Nakhon,renu-nakhon
-281,20,วังยาง,Wang Yang,wang-yang
-282,20,ศรีสงคราม,Si Songkhram,si-songkhram
-283,21,แก้งสนามนาง,Kaeng Sanam Nang,kaeng-sanam-nang
-284,21,ขามทะเลสอ,Kham Thale So,kham-thale-so
-285,21,ขามสะแกแสง,Kham Sakaesaeng,kham-sakaesaeng
-286,21,คง,Khong,khong
-287,21,ครบุรี,Khon Buri,khon-buri
-288,21,จักราช,Chakkarat,chakkarat
-289,21,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
-290,21,ชุมพวง,Chum Phuang,chum-phuang
-291,21,โชคชัย,Chok Chai,chok-chai
-292,21,ด่านขุนทด,Dan Khun Thot,dan-khun-thot
-293,21,เทพารักษ์,Thepharak,thepharak
-294,21,โนนแดง,Non Daeng,non-daeng
-295,21,โนนไทย,Non Thai,non-thai
-296,21,โนนสูง,Non Sung,non-sung
-297,21,บัวลาย,Bua Lai,bua-lai
-298,21,บัวใหญ่,Bua Yai,bua-yai
-299,21,บ้านเหลื่อม,Ban Lueam,ban-lueam
-300,21,ประทาย,Prathai,prathai
-301,21,ปักธงชัย,Pak Thong Chai,pak-thong-chai
-302,21,ปากช่อง,Pak Chong,pak-chong
-303,21,พระทองคำ,Phra Thong Kham,phra-thong-kham
-304,21,พิมาย,Phimai,phimai
-305,21,เมืองนครราชสีมา,Mueang Nakhon Ratchasima,mueang-nakhon-ratchasima
-306,21,เมืองยาง,Mueang Yang,mueang-yang
-307,21,ลำทะเมนชัย,Lam Thamenchai,lam-thamenchai
-308,21,วังน้ำเขียว,Wang Nam Khiao,wang-nam-khiao
-309,21,สีคิ้ว,Sikhio,sikhio
-310,21,สีดา,Sida,sida
-311,21,สูงเนิน,Sung Noen,sung-noen
-312,21,เสิงสาง,Soeng Sang,soeng-sang
-313,21,หนองบุญมาก,Nong Bunmak,nong-bunmak
-314,21,ห้วยแถลง,Huai Thalaeng,huai-thalaeng
-315,22,ขนอม,Khanom,khanom
-316,22,จุฬาภรณ์,Chulabhorn,chulabhorn
-317,22,ฉวาง,Chawang,chawang
-318,22,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
-319,22,ชะอวด,Cha-uat,cha-uat
-320,22,ช้างกลาง,Chang Klang,chang-klang
-321,22,เชียรใหญ่,Chian Yai,chian-yai
-322,22,ถ้ำพรรณรา,Tham Phannara,tham-phannara
-323,22,ท่าศาลา,Tha Sala,tha-sala
-324,22,ทุ่งสง,Thung Song,thung-song
-325,22,ทุ่งใหญ่,Thung Yai,thung-yai
-326,22,นบพิตำ,Nopphitam,nopphitam
-327,22,นาบอน,Na Bon,na-bon
-328,22,บางขัน,Bang Khan,bang-khan
-329,22,ปากพนัง,Pak Phanang,pak-phanang
-330,22,พรหมคีรี,Phrom Khiri,phrom-khiri
-331,22,พระพรหม,Phra Phrom,phra-phrom
-332,22,พิปูน,Phipun,phipun
-333,22,เมืองนครศรีธรรมราช,Mueang Nakhon Si Thammarat,mueang-nakhon-si-thammarat
-334,22,ร่อนพิบูลย์,Ron Phibun,ron-phibun
-335,22,ลานสกา,Lan Saka,lan-saka
-336,22,สิชล,Sichon,sichon
-337,22,หัวไทร,Hua Sai,hua-sai
-338,23,เก้าเลี้ยว,Kao Liao,kao-liao
-339,23,โกรกพระ,Krok Phra,krok-phra
-340,23,ชุมตาบง,Chum Ta Bong,chum-ta-bong
-341,23,ชุมแสง,Chum Saeng,chum-saeng
-342,23,ตากฟ้า,Tak Fa,tak-fa
-343,23,ตาคลี,Takhli,takhli
-344,23,ท่าตะโก,Tha Tako,tha-tako
-345,23,บรรพตพิสัย,Banphot Phisai,banphot-phisai
-346,23,พยุหะคีรี,Phayuha Khiri,phayuha-khiri
-347,23,ไพศาลี,Phaisali,phaisali
-348,23,เมืองนครสวรรค์,Mueang Nakhon Sawan,mueang-nakhon-sawan
-349,23,แม่เปิน,Mae Poen,mae-poen
-350,23,แม่วงก์,Mae Wong,mae-wong
-351,23,ลาดยาว,Lat Yao,lat-yao
-352,23,หนองบัว,Nong Bua,nong-bua
-353,24,ไทรน้อย,Sai Noi,sai-noi
-354,24,บางกรวย,Bang Kruai,bang-kruai
-355,24,บางบัวทอง,Bang Bua Thong,bang-bua-thong
-356,24,บางใหญ่,Bang Yai,bang-yai
-357,24,ปากเกร็ด,Pak Kret,pak-kret
-358,24,เมืองนนทบุรี,Mueang Nonthaburi,mueang-nonthaburi
-359,25,จะแนะ,Chanae,chanae
-360,25,เจาะไอร้อง,Cho-airong,cho-airong
-361,25,ตากใบ,Tak Bai,tak-bai
-362,25,บาเจาะ,Bacho,bacho
-363,25,เมืองนราธิวาส,Mueang Narathiwat,mueang-narathiwat
-364,25,ยี่งอ,Yi-ngo,yi-ngo
-365,25,ระแงะ,Ra-ngae,ra-ngae
-366,25,รือเสาะ,Rueso,rueso
-367,25,แว้ง,Waeng,waeng
-368,25,ศรีสาคร,Si Sakhon,si-sakhon
-369,25,สุคิริน,Sukhirin,sukhirin
-370,25,สุไหงโก-ลก,Su-ngai Kolok,su-ngai-kolok
-371,25,สุไหงปาดี,Su-ngai Padi,su-ngai-padi
-372,26,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
-373,26,เชียงกลาง,Chiang Klang,chiang-klang
-374,26,ท่าวังผา,Tha Wang Pha,tha-wang-pha
-375,26,ทุ่งช้าง,Thung Chang,thung-chang
-376,26,นาน้อย,Na Noi,na-noi
-377,26,นาหมื่น,Na Muen,na-muen
-378,26,บ่อเกลือ,Bo Kluea,bo-kluea
-379,26,บ้านหลวง,Ban Luang,ban-luang
-380,26,ปัว,Pua,pua
-381,26,ภูเพียง,Phu Phiang,phu-phiang
-382,26,เมืองน่าน,Mueang Nan,mueang-nan
-383,26,แม่จริม,Mae Charim,mae-charim
-384,26,เวียงสา,Wiang Sa,wiang-sa
-385,26,สองแคว,Song Khwae,song-khwae
-386,26,สันติสุข,Santi Suk,santi-suk
-387,27,เซกา,Seka,seka
-388,27,โซ่พิสัย,So Phisai,so-phisai
-389,27,บึงโขงหลง,Bueng Khong Long,bueng-khong-long
-390,27,บุ่งคล้า,Bung Khla,bung-khla
-391,27,ปากคาด,Pak Khat,pak-khat
-392,27,พรเจริญ,Phon Charoen,phon-charoen
-393,27,เมืองบึงกาฬ,Mueang Bueng Kan,mueang-bueng-kan
-394,27,ศรีวิไล,Si Wilai,si-wilai
-395,28,กระสัง,Krasang,krasang
-396,28,คูเมือง,Khu Mueang,khu-mueang
-397,28,แคนดง,Khaen Dong,khaen-dong
-398,28,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
-399,28,ชำนิ,Chamni,chamni
-400,28,นางรอง,Nang Rong,nang-rong
-401,28,นาโพธิ์,Na Pho,na-pho
-402,28,โนนดินแดง,Non Din Daeng,non-din-daeng
-403,28,โนนสุวรรณ,Non Suwan,non-suwan
-404,28,บ้านกรวด,Ban Kruat,ban-kruat
-405,28,บ้านด่าน,Ban Dan,ban-dan
-406,28,บ้านใหม่ไชยพจน์,Ban Mai Chaiyaphot,ban-mai-chaiyaphot
-407,28,ประโคนชัย,Prakhon Chai,prakhon-chai
-408,28,ปะคำ,Pakham,pakham
-409,28,พลับพลาชัย,Phlapphla Chai,phlapphla-chai
-410,28,พุทไธสง,Phutthaisong,phutthaisong
-411,28,เมืองบุรีรัมย์,Mueang Buri Ram,mueang-buri-ram
-412,28,ละหานทราย,Lahan Sai,lahan-sai
-413,28,ลำปลายมาศ,Lam Plai Mat,lam-plai-mat
-414,28,สตึก,Satuek,satuek
-415,28,หนองกี่,Nong Ki,nong-ki
-416,28,หนองหงส์,Nong Hong,nong-hong
-417,28,ห้วยราช,Huai Rat,huai-rat
-418,29,คลองหลวง,Khlong Luang,khlong-luang
-419,29,ธัญบุรี,Thanyaburi,thanyaburi
-420,29,เมืองปทุมธานี,Mueang Pathum Thani,mueang-pathum-thani
-421,29,ลาดหลุมแก้ว,Lat Lum Kaeo,lat-lum-kaeo
-422,29,ลำลูกกา,Lam Luk Ka,lam-luk-ka
-423,29,สามโคก,Sam Khok,sam-khok
-424,29,หนองเสือ,Nong Suea,nong-suea
-425,30,กุยบุรี,Kui Buri,kui-buri
-426,30,ทับสะแก,Thap Sakae,thap-sakae
-427,30,บางสะพาน,Bang Saphan,bang-saphan
-428,30,บางสะพานน้อย,Bang Saphan Noi,bang-saphan-noi
-429,30,ปราณบุรี,Pran Buri,pran-buri
-430,30,เมืองประจวบคีรีขันธ์,Mueang Prachuap Khiri Khan,mueang-prachuap-khiri-khan
-431,30,สามร้อยยอด,Sam Roi Yot,sam-roi-yot
-432,30,หัวหิน,Hua Hin,hua-hin
-433,31,กบินทร์บุรี,Kabin Buri,kabin-buri
-434,31,นาดี,Na Di,na-di
-435,31,บ้านสร้าง,Ban Sang,ban-sang
-436,31,ประจันตคาม,Prachantakham,prachantakham
-437,31,เมืองปราจีนบุรี,Mueang Prachin Buri,mueang-prachin-buri
-438,31,ศรีมหาโพธิ,Si Maha Phot,si-maha-phot
-439,31,ศรีมโหสถ,Si Mahosot,si-mahosot
-440,32,กะพ้อ,Kapho,kapho
-441,32,โคกโพธิ์,Khok Pho,khok-pho
-442,32,ทุ่งยางแดง,Thung Yang Daeng,thung-yang-daeng
-443,32,ปะนาเระ,Panare,panare
-444,32,มายอ,Mayo,mayo
-445,32,เมืองปัตตานี,Mueang Pattani,mueang-pattani
-446,32,แม่ลาน,Mae Lan,mae-lan
-447,32,ไม้แก่น,Mai Kaen,mai-kaen
-448,32,ยะรัง,Yarang,yarang
-449,32,ยะหริ่ง,Yaring,yaring
-450,32,สายบุรี,Sai Buri,sai-buri
-451,32,หนองจิก,Nong Chik,nong-chik
-452,33,ท่าเรือ,Tha Ruea,tha-ruea
-453,33,นครหลวง,Nakhon Luang,nakhon-luang
-454,33,บางซ้าย,Bang Sai,bang-sai
-455,33,บางไทร,Bang Sai,bang-sai
-456,33,บางบาล,Bang Ban,bang-ban
-457,33,บางปะหัน,Bang Pahan,bang-pahan
-458,33,บางปะอิน,Bang Pa-in,bang-pa-in
-459,33,บ้านแพรก,Ban Phraek,ban-phraek
-460,33,ผักไห่,Phak Hai,phak-hai
-461,33,พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,phra-nakhon-si-ayutthaya
-462,33,ภาชี,Phachi,phachi
-463,33,มหาราช,Maha Rat,maha-rat
-464,33,ลาดบัวหลวง,Lat Bua Luang,lat-bua-luang
-465,33,วังน้อย,Wang Noi,wang-noi
-466,33,เสนา,Sena,sena
-467,33,อุทัย,Uthai,uthai
-468,34,จุน,Chun,chun
-469,34,เชียงคำ,Chiang Kham,chiang-kham
-470,34,เชียงม่วน,Chiang Muan,chiang-muan
-471,34,ดอกคำใต้,Dok Khamtai,dok-khamtai
-472,34,ปง,Pong,pong
-473,34,ภูกามยาว,Phu Kamyao,phu-kamyao
-474,34,ภูซาง,Phu Sang,phu-sang
-475,34,เมืองพะเยา,Mueang Phayao,mueang-phayao
-476,34,แม่ใจ,Mae Chai,mae-chai
-477,35,กะปง,Kapong,kapong
-478,35,เกาะยาว,Ko Yao,ko-yao
-479,35,คุระบุรี,Khura Buri,khura-buri
-480,35,ตะกั่วทุ่ง,Takua Thung,takua-thung
-481,35,ตะกั่วป่า,Takua Pa,takua-pa
-482,35,ทับปุด,Thap Put,thap-put
-483,35,ท้ายเหมือง,Thai Mueang,thai-mueang
-484,35,เมืองพังงา,Mueang Phang-nga,mueang-phang-nga
-485,36,กงหรา,Kong Ra,kong-ra
-486,36,เขาชัยสน,Khao Chaison,khao-chaison
-487,36,ควนขนุน,Khuan Khanun,khuan-khanun
-488,36,ตะโหมด,Tamot,tamot
-489,36,บางแก้ว,Bang Kaeo,bang-kaeo
-490,36,ปากพะยูน,Pak Phayun,pak-phayun
-491,36,ป่าบอน,Pa Bon,pa-bon
-492,36,ป่าพะยอม,Pa Phayom,pa-phayom
-493,36,เมืองพัทลุง,Mueang Phatthalung,mueang-phatthalung
-494,36,ศรีนครินทร์,Srinagarindra,srinagarindra
-495,36,ศรีบรรพต,Si Banphot,si-banphot
-496,37,ดงเจริญ,Dong Charoen,dong-charoen
-497,37,ตะพานหิน,Taphan Hin,taphan-hin
-498,37,ทับคล้อ,Thap Khlo,thap-khlo
-499,37,บางมูลนาก,Bang Mun Nak,bang-mun-nak
-500,37,บึงนาราง,Bueng Na Rang,bueng-na-rang
-501,37,โพทะเล,Pho Thale,pho-thale
-502,37,โพธิ์ประทับช้าง,Pho Prathap Chang,pho-prathap-chang
-503,37,เมืองพิจิตร,Mueang Phichit,mueang-phichit
-504,37,วชิรบารมี,Wachirabarami,wachirabarami
-505,37,วังทรายพูน,Wang Sai Phun,wang-sai-phun
-506,37,สากเหล็ก,Sak Lek,sak-lek
-507,37,สามง่าม,Sam Ngam,sam-ngam
-508,38,ชาติตระการ,Chat Trakan,chat-trakan
-509,38,นครไทย,Nakhon Thai,nakhon-thai
-510,38,เนินมะปราง,Noen Maprang,noen-maprang
-511,38,บางกระทุ่ม,Bang Krathum,bang-krathum
-512,38,บางระกำ,Bang Rakam,bang-rakam
-513,38,พรหมพิราม,Phrom Phiram,phrom-phiram
-514,38,เมืองพิษณุโลก,Mueang Phitsanulok,mueang-phitsanulok
-515,38,วังทอง,Wang Thong,wang-thong
-516,38,วัดโบสถ์,Wat Bot,wat-bot
-517,39,แก่งกระจาน,Kaeng Krachan,kaeng-krachan
-518,39,เขาย้อย,Khao Yoi,khao-yoi
-519,39,ชะอำ,Cha-am,cha-am
-520,39,ท่ายาง,Tha Yang,tha-yang
-521,39,บ้านลาด,Ban Lat,ban-lat
-522,39,บ้านแหลม,Ban Laem,ban-laem
-523,39,เมืองเพชรบุรี,Mueang Phetchaburi,mueang-phetchaburi
-524,39,หนองหญ้าปล้อง,Nong Ya Plong,nong-ya-plong
-525,40,เขาค้อ,Khao Kho,khao-kho
-526,40,ชนแดน,Chon Daen,chon-daen
-527,40,น้ำหนาว,Nam Nao,nam-nao
-528,40,บึงสามพัน,Bueng Sam Phan,bueng-sam-phan
-529,40,เมืองเพชรบูรณ์,Mueang Phetchabun,mueang-phetchabun
-530,40,วังโป่ง,Wang Pong,wang-pong
-531,40,วิเชียรบุรี,Wichian Buri,wichian-buri
-532,40,ศรีเทพ,Si Thep,si-thep
-533,40,หนองไผ่,Nong Phai,nong-phai
-534,40,หล่มเก่า,Lom Kao,lom-kao
-535,40,หล่มสัก,Lom Sak,lom-sak
-536,41,เด่นชัย,Den Chai,den-chai
-537,41,เมืองแพร่,Mueang Phrae,mueang-phrae
-538,41,ร้องกวาง,Rong Kwang,rong-kwang
-539,41,ลอง,Long,long
-540,41,วังชิ้น,Wang Chin,wang-chin
-541,41,สอง,Song,song
-542,41,สูงเม่น,Sung Men,sung-men
-543,41,หนองม่วงไข่,Nong Muang Khai,nong-muang-khai
-544,42,กะทู้,Kathu,kathu
-545,42,ถลาง,Thalang,thalang
-546,42,เมืองภูเก็ต,Mueang Phuket,mueang-phuket
-547,43,กันทรวิชัย,Kantharawichai,kantharawichai
-548,43,กุดรัง,Kut Rang,kut-rang
-549,43,แกดำ,Kae Dam,kae-dam
-550,43,โกสุมพิสัย,Kosum Phisai,kosum-phisai
-551,43,ชื่นชม,Chuen Chom,chuen-chom
-552,43,เชียงยืน,Chiang Yuen,chiang-yuen
-553,43,นาเชือก,Na Chueak,na-chueak
-554,43,นาดูน,Na Dun,na-dun
-555,43,บรบือ,Borabue,borabue
-556,43,พยัคฆภูมิพิสัย,Phayakkhaphum Phisai,phayakkhaphum-phisai
-557,43,เมืองมหาสารคาม,Mueang Maha Sarakham,mueang-maha-sarakham
-558,43,ยางสีสุราช,Yang Si Surat,yang-si-surat
-559,43,วาปีปทุม,Wapi Pathum,wapi-pathum
-560,44,คำชะอี,Khamcha-i,khamcha-i
-561,44,ดงหลวง,Dong Luang,dong-luang
-562,44,ดอนตาล,Don Tan,don-tan
-563,44,นิคมคำสร้อย,Nikhom Kham Soi,nikhom-kham-soi
-564,44,เมืองมุกดาหาร,Mueang Mukdahan,mueang-mukdahan
-565,44,หนองสูง,Nong Sung,nong-sung
-566,44,หว้านใหญ่,Wan Yai,wan-yai
-567,45,ขุนยวม,Khun Yuam,khun-yuam
-568,45,ปางมะผ้า,Pang Mapha,pang-mapha
-569,45,ปาย,Pai,pai
-570,45,เมืองแม่ฮ่องสอน,Mueang Mae Hong Son,mueang-mae-hong-son
-571,45,แม่ลาน้อย,Mae La Noi,mae-la-noi
-572,45,แม่สะเรียง,Mae Sariang,mae-sariang
-573,45,สบเมย,Sop Moei,sop-moei
-574,46,กุดชุม,Kut Chum,kut-chum
-575,46,ค้อวัง,Kho Wang,kho-wang
-576,46,คำเขื่อนแก้ว,Kham Khuean Kaeo,kham-khuean-kaeo
-577,46,ทรายมูล,Sai Mun,sai-mun
-578,46,ไทยเจริญ,Thai Charoen,thai-charoen
-579,46,ป่าติ้ว,Pa Tio,pa-tio
-580,46,มหาชนะชัย,Maha Chana Chai,maha-chana-chai
-581,46,เมืองยโสธร,Mueang Yasothon,mueang-yasothon
-582,46,เลิงนกทา,Loeng Nok Tha,loeng-nok-tha
-583,47,กรงปินัง,Krong Pinang,krong-pinang
-584,47,กาบัง,Kabang,kabang
-585,47,ธารโต,Than To,than-to
-586,47,บันนังสตา,Bannang Sata,bannang-sata
-587,47,เบตง,Betong,betong
-588,47,เมืองยะลา,Mueang Yala,mueang-yala
-589,47,ยะหา,Yaha,yaha
-590,47,รามัน,Raman,raman
-591,48,เกษตรวิสัย,Kaset Wisai,kaset-wisai
-592,48,จตุรพักตรพิมาน,Chaturaphak Phiman,chaturaphak-phiman
-593,48,จังหาร,Changhan,changhan
-594,48,เชียงขวัญ,Chiang Khwan,chiang-khwan
-595,48,ทุ่งเขาหลวง,Thung Khao Luang,thung-khao-luang
-596,48,ธวัชบุรี,Thawat Buri,thawat-buri
-597,48,ปทุมรัตต์,Pathum Rat,pathum-rat
-598,48,พนมไพร,Phanom Phrai,phanom-phrai
-599,48,โพธิ์ชัย,Pho Chai,pho-chai
-600,48,โพนทราย,Phon Sai,phon-sai
-601,48,โพนทอง,Phon Thong,phon-thong
-602,48,เมยวดี,Moei Wadi,moei-wadi
-603,48,เมืองร้อยเอ็ด,Mueang Roi Et,mueang-roi-et
-604,48,เมืองสรวง,Mueang Suang,mueang-suang
-605,48,ศรีสมเด็จ,Si Somdet,si-somdet
-606,48,สุวรรณภูมิ,Suwannaphum,suwannaphum
-607,48,เสลภูมิ,Selaphum,selaphum
-608,48,หนองพอก,Nong Phok,nong-phok
-609,48,หนองฮี,Nong Hi,nong-hi
-610,48,อาจสามารถ,At Samat,at-samat
-611,49,กระบุรี,Kra Buri,kra-buri
-612,49,กะเปอร์,Kapoe,kapoe
-613,49,เมืองระนอง,Mueang Ranong,mueang-ranong
-614,49,ละอุ่น,La-un,la-un
-615,49,สุขสำราญ,Suk Samran,suk-samran
-616,50,แกลง,Klaeng,klaeng
-617,50,เขาชะเมา,Khao Chamao,khao-chamao
-618,50,นิคมพัฒนา,Nikhom Phatthana,nikhom-phatthana
-619,50,บ้านค่าย,Ban Khai,ban-khai
-620,50,บ้านฉาง,Ban Chang,ban-chang
-621,50,ปลวกแดง,Pluak Daeng,pluak-daeng
-622,50,เมืองระยอง,Mueang Rayong,mueang-rayong
-623,50,วังจันทร์,Wang Chan,wang-chan
-624,51,จอมบึง,Chom Bueng,chom-bueng
-625,51,ดำเนินสะดวก,Damnoen Saduak,damnoen-saduak
-626,51,บางแพ,Bang Phae,bang-phae
-627,51,บ้านคา,Ban Kha,ban-kha
-628,51,บ้านโป่ง,Ban Pong,ban-pong
-629,51,ปากท่อ,Pak Tho,pak-tho
-630,51,โพธาราม,Photharam,photharam
-631,51,เมืองราชบุรี,Mueang Ratchaburi,mueang-ratchaburi
-632,51,วัดเพลง,Wat Phleng,wat-phleng
-633,51,สวนผึ้ง,Suan Phueng,suan-phueng
-634,52,โคกเจริญ,Khok Charoen,khok-charoen
-635,52,โคกสำโรง,Khok Samrong,khok-samrong
-636,52,ชัยบาดาล,Chai Badan,chai-badan
-637,52,ท่าวุ้ง,Tha Wung,tha-wung
-638,52,ท่าหลวง,Tha Luang,tha-luang
-639,52,บ้านหมี่,Ban Mi,ban-mi
-640,52,พัฒนานิคม,Phatthana Nikhom,phatthana-nikhom
-641,52,เมืองลพบุรี,Mueang Lop Buri,mueang-lop-buri
-642,52,ลำสนธิ,Lam Sonthi,lam-sonthi
-643,52,สระโบสถ์,Sa Bot,sa-bot
-644,52,หนองม่วง,Nong Muang,nong-muang
-645,53,เกาะคา,Ko Kha,ko-kha
-646,53,งาว,Ngao,ngao
-647,53,แจ้ห่ม,Chae Hom,chae-hom
-648,53,เถิน,Thoen,thoen
-649,53,เมืองปาน,Mueang Pan,mueang-pan
-650,53,เมืองลำปาง,Mueang Lampang,mueang-lampang
-651,53,แม่ทะ,Mae Tha,mae-tha
-652,53,แม่พริก,Mae Phrik,mae-phrik
-653,53,แม่เมาะ,Mae Mo,mae-mo
-654,53,วังเหนือ,Wang Nuea,wang-nuea
-655,53,สบปราบ,Sop Prap,sop-prap
-656,53,เสริมงาม,Soem Ngam,soem-ngam
-657,53,ห้างฉัตร,Hang Chat,hang-chat
-658,54,ทุ่งหัวช้าง,Thung Hua Chang,thung-hua-chang
-659,54,บ้านธิ,Ban Thi,ban-thi
-660,54,บ้านโฮ่ง,Ban Hong,ban-hong
-661,54,ป่าซาง,Pa Sang,pa-sang
-662,54,เมืองลำพูน,Mueang Lamphun,mueang-lamphun
-663,54,แม่ทา,Mae Tha,mae-tha
-664,54,ลี้,Li,li
-665,54,เวียงหนองล่อง,Wiang Nong Long,wiang-nong-long
-666,55,เชียงคาน,Chiang Khan,chiang-khan
-667,55,ด่านซ้าย,Dan Sai,dan-sai
-668,55,ท่าลี่,Tha Li,tha-li
-669,55,นาด้วง,Na Duang,na-duang
-670,55,นาแห้ว,Na Haeo,na-haeo
-671,55,ปากชม,Pak Chom,pak-chom
-672,55,ผาขาว,Pha Khao,pha-khao
-673,55,ภูกระดึง,Phu Kradueng,phu-kradueng
-674,55,ภูเรือ,Phu Ruea,phu-ruea
-675,55,ภูหลวง,Phu Luang,phu-luang
-676,55,เมืองเลย,Mueang Loei,mueang-loei
-677,55,วังสะพุง,Wang Saphung,wang-saphung
-678,55,หนองหิน,Nong Hin,nong-hin
-679,55,เอราวัณ,Erawan,erawan
-680,56,กันทรลักษ์,Kantharalak,kantharalak
-681,56,กันทรารมย์,Kanthararom,kanthararom
-682,56,ขุขันธ์,Khukhan,khukhan
-683,56,ขุนหาญ,Khun Han,khun-han
-684,56,น้ำเกลี้ยง,Nam Kliang,nam-kliang
-685,56,โนนคูณ,Non Khun,non-khun
-686,56,บึงบูรพ์,Bueng Bun,bueng-bun
-687,56,เบญจลักษ์,Benchalak,benchalak
-688,56,ปรางค์กู่,Prang Ku,prang-ku
-689,56,พยุห์,Phayu,phayu
-690,56,โพธิ์ศรีสุวรรณ,Pho Si Suwan,pho-si-suwan
-691,56,ไพรบึง,Phrai Bueng,phrai-bueng
-692,56,ภูสิงห์,Phu Sing,phu-sing
-693,56,เมืองจันทร์,Mueang Chan,mueang-chan
-694,56,เมืองศรีสะเกษ,Mueang Si Sa Ket,mueang-si-sa-ket
-695,56,ยางชุมน้อย,Yang Chum Noi,yang-chum-noi
-696,56,ราษีไศล,Rasi Salai,rasi-salai
-697,56,วังหิน,Wang Hin,wang-hin
-698,56,ศรีรัตนะ,Si Rattana,si-rattana
-699,56,ศิลาลาด,Sila Lat,sila-lat
-700,56,ห้วยทับทัน,Huai Thap Than,huai-thap-than
-701,56,อุทุมพรพิสัย,Uthumphon Phisai,uthumphon-phisai
-702,57,กุดบาก,Kut Bak,kut-bak
-703,57,กุสุมาลย์,Kusuman,kusuman
-704,57,คำตากล้า,Kham Ta Kla,kham-ta-kla
-705,57,โคกศรีสุพรรณ,Khok Si Suphan,khok-si-suphan
-706,57,เจริญศิลป์,Charoen Sin,charoen-sin
-707,57,เต่างอย,Tao Ngoi,tao-ngoi
-708,57,นิคมน้ำอูน,Nikhom Nam Un,nikhom-nam-un
-709,57,บ้านม่วง,Ban Muang,ban-muang
-710,57,พรรณานิคม,Phanna Nikhom,phanna-nikhom
-711,57,พังโคน,Phang Khon,phang-khon
-712,57,โพนนาแก้ว,Phon Na Kaeo,phon-na-kaeo
-713,57,ภูพาน,Phu Phan,phu-phan
-714,57,เมืองสกลนคร,Mueang Sakon Nakhon,mueang-sakon-nakhon
-715,57,วานรนิวาส,Wanon Niwat,wanon-niwat
-716,57,วาริชภูมิ,Waritchaphum,waritchaphum
-717,57,สว่างแดนดิน,Sawang Daen Din,sawang-daen-din
-718,57,ส่องดาว,Song Dao,song-dao
-719,57,อากาศอำนวย,Akat Amnuai,akat-amnuai
-720,58,กระแสสินธุ์,Krasae Sin,krasae-sin
-721,58,คลองหอยโข่ง,Khlong Hoi Khong,khlong-hoi-khong
-722,58,ควนเนียง,Khuan Niang,khuan-niang
-723,58,จะนะ,Chana,chana
-724,58,เทพา,Thepha,thepha
-725,58,นาทวี,Na Thawi,na-thawi
-726,58,นาหม่อม,Na Mom,na-mom
-727,58,บางกล่ำ,Bang Klam,bang-klam
-728,58,เมืองสงขลา,Mueang Songkhla,mueang-songkhla
-729,58,ระโนด,Ranot,ranot
-730,58,รัตภูมิ,Rattaphum,rattaphum
-731,58,สทิงพระ,Sathing Phra,sathing-phra
-732,58,สะเดา,Sadao,sadao
-733,58,สะบ้าย้อย,Saba Yoi,saba-yoi
-734,58,สิงหนคร,Singhanakhon,singhanakhon
-735,58,หาดใหญ่,Hat Yai,hat-yai
-736,59,ควนกาหลง,Khuan Kalong,khuan-kalong
-737,59,ควนโดน,Khuan Don,khuan-don
-738,59,ท่าแพ,Tha Phae,tha-phae
-739,59,ทุ่งหว้า,Thung Wa,thung-wa
-740,59,มะนัง,Manang,manang
-741,59,เมืองสตูล,Mueang Satun,mueang-satun
-742,59,ละงู,La-ngu,la-ngu
-743,60,บางบ่อ,Bang Bo,bang-bo
-744,60,บางพลี,Bang Phli,bang-phli
-745,60,บางเสาธง,Bang Sao Thong,bang-sao-thong
-746,60,พระประแดง,Phra Pradaeng,phra-pradaeng
-747,60,พระสมุทรเจดีย์,Phra Samut Chedi,phra-samut-chedi
-748,60,เมืองสมุทรปราการ,Mueang Samut Prakan,mueang-samut-prakan
-749,61,บางคนที,Bang Khonthi,bang-khonthi
-750,61,เมืองสมุทรสงคราม,Mueang Samut Songkhram,mueang-samut-songkhram
-751,61,อัมพวา,Amphawa,amphawa
-752,62,กระทุ่มแบน,Krathum Baen,krathum-baen
-753,62,บ้านแพ้ว,Ban Phaeo,ban-phaeo
-754,62,เมืองสมุทรสาคร,Mueang Samut Sakhon,mueang-samut-sakhon
-755,63,เขาฉกรรจ์,Khao Chakan,khao-chakan
-756,63,คลองหาด,Khlong Hat,khlong-hat
-757,63,โคกสูง,Khok Sung,khok-sung
-758,63,ตาพระยา,Ta Phraya,ta-phraya
-759,63,เมืองสระแก้ว,Mueang Sa Kaeo,mueang-sa-kaeo
-760,63,วังน้ำเย็น,Wang Nam Yen,wang-nam-yen
-761,63,วังสมบูรณ์,Wang Sombun,wang-sombun
-762,63,วัฒนานคร,Watthana Nakhon,watthana-nakhon
-763,63,อรัญประเทศ,Aranyaprathet,aranyaprathet
-764,64,แก่งคอย,Kaeng Khoi,kaeng-khoi
-765,64,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
-766,64,ดอนพุด,Don Phut,don-phut
-767,64,บ้านหมอ,Ban Mo,ban-mo
-768,64,พระพุทธบาท,Phra Phutthabat,phra-phutthabat
-769,64,มวกเหล็ก,Muak Lek,muak-lek
-770,64,เมืองสระบุรี,Mueang Saraburi,mueang-saraburi
-771,64,วังม่วง,Wang Muang,wang-muang
-772,64,วิหารแดง,Wihan Daeng,wihan-daeng
-773,64,เสาไห้,Sao Hai,sao-hai
-774,64,หนองแค,Nong Khae,nong-khae
-775,64,หนองแซง,Nong Saeng,nong-saeng
-776,64,หนองโดน,Nong Don,nong-don
-777,65,ค่ายบางระจัน,Khai Bang Rachan,khai-bang-rachan
-778,65,ท่าช้าง,Tha Chang,tha-chang
-779,65,บางระจัน,Bang Rachan,bang-rachan
-780,65,พรหมบุรี,Phrom Buri,phrom-buri
-781,65,เมืองสิงห์บุรี,Mueang Sing Buri,mueang-sing-buri
-782,65,อินทร์บุรี,In Buri,in-buri
-783,66,กงไกรลาศ,Kong Krailat,kong-krailat
-784,66,คีรีมาศ,Khiri Mat,khiri-mat
-785,66,ทุ่งเสลี่ยม,Thung Saliam,thung-saliam
-786,66,บ้านด่านลานหอย,Ban Dan Lan Hoi,ban-dan-lan-hoi
-787,66,เมืองสุโขทัย,Mueang Sukhothai,mueang-sukhothai
-788,66,ศรีนคร,Si Nakhon,si-nakhon
-789,66,ศรีสัชนาลัย,Si Satchanalai,si-satchanalai
-790,66,ศรีสำโรง,Si Samrong,si-samrong
-791,66,สวรรคโลก,Sawankhalok,sawankhalok
-792,67,ดอนเจดีย์,Don Chedi,don-chedi
-793,67,ด่านช้าง,Dan Chang,dan-chang
-794,67,เดิมบางนางบวช,Doem Bang Nang Buat,doem-bang-nang-buat
-795,67,บางปลาม้า,Bang Pla Ma,bang-pla-ma
-796,67,เมืองสุพรรณบุรี,Mueang Suphan Buri,mueang-suphan-buri
-797,67,ศรีประจันต์,Si Prachan,si-prachan
-798,67,สองพี่น้อง,Song Phi Nong,song-phi-nong
-799,67,สามชุก,Sam Chuk,sam-chuk
-800,67,หนองหญ้าไซ,Nong Ya Sai,nong-ya-sai
-801,67,อู่ทอง,U Thong,u-thong
-802,68,กาญจนดิษฐ์,Kanchanadit,kanchanadit
-803,68,เกาะพะงัน,Ko Pha-ngan,ko-pha-ngan
-804,68,เกาะสมุย,Ko Samui,ko-samui
-805,68,คีรีรัฐนิคม,Khiri Rat Nikhom,khiri-rat-nikhom
-806,68,เคียนซา,Khian Sa,khian-sa
-807,68,ชัยบุรี,Chai Buri,chai-buri
-808,68,ไชยา,Chaiya,chaiya
-809,68,ดอนสัก,Don Sak,don-sak
-810,68,ท่าฉาง,Tha Chang,tha-chang
-811,68,ท่าชนะ,Tha Chana,tha-chana
-812,68,บ้านตาขุน,Ban Ta Khun,ban-ta-khun
-813,68,บ้านนาเดิม,Ban Na Doem,ban-na-doem
-814,68,บ้านนาสาร,Ban Na San,ban-na-san
-815,68,พนม,Phanom,phanom
-816,68,พระแสง,Phrasaeng,phrasaeng
-817,68,พุนพิน,Phunphin,phunphin
-818,68,เมืองสุราษฎร์ธานี,Mueang Surat Thani,mueang-surat-thani
-819,68,วิภาวดี,Vibhavadi,vibhavadi
-820,68,เวียงสระ,Wiang Sa,wiang-sa
-821,69,กาบเชิง,Kap Choeng,kap-choeng
-822,69,เขวาสินรินทร์,Khwao Sinrin,khwao-sinrin
-823,69,จอมพระ,Chom Phra,chom-phra
-824,69,ชุมพลบุรี,Chumphon Buri,chumphon-buri
-825,69,ท่าตูม,Tha Tum,tha-tum
-826,69,โนนนารายณ์,Non Narai,non-narai
-827,69,บัวเชด,Buachet,buachet
-828,69,ปราสาท,Prasat,prasat
-829,69,พนมดงรัก,Phanom Dong Rak,phanom-dong-rak
-830,69,เมืองสุรินทร์,Mueang Surin,mueang-surin
-831,69,รัตนบุรี,Rattanaburi,rattanaburi
-832,69,ลำดวน,Lamduan,lamduan
-833,69,ศรีณรงค์,Si Narong,si-narong
-834,69,ศีขรภูมิ,Sikhoraphum,sikhoraphum
-835,69,สนม,Sanom,sanom
-836,69,สังขะ,Sangkha,sangkha
-837,69,สำโรงทาบ,Samrong Thap,samrong-thap
-838,70,ท่าบ่อ,Tha Bo,tha-bo
-839,70,เฝ้าไร่,Fao Rai,fao-rai
-840,70,โพธิ์ตาก,Pho Tak,pho-tak
-841,70,โพนพิสัย,Phon Phisai,phon-phisai
-842,70,เมืองหนองคาย,Mueang Nong Khai,mueang-nong-khai
-843,70,รัตนวาปี,Rattanawapi,rattanawapi
-844,70,ศรีเชียงใหม่,Si Chiang Mai,si-chiang-mai
-845,70,สระใคร,Sakhrai,sakhrai
-846,70,สังคม,Sangkhom,sangkhom
-847,71,นากลาง,Na Klang,na-klang
-848,71,นาวัง,Na Wang,na-wang
-849,71,โนนสัง,Non Sang,non-sang
-850,71,เมืองหนองบัวลำภู,Mueang Nong Bua Lam Phu,mueang-nong-bua-lam-phu
-851,71,ศรีบุญเรือง,Si Bun Rueang,si-bun-rueang
-852,71,สุวรรณคูหา,Suwannakhuha,suwannakhuha
-853,72,ไชโย,Chaiyo,chaiyo
-854,72,ป่าโมก,Pa Mok,pa-mok
-855,72,โพธิ์ทอง,Pho Thong,pho-thong
-856,72,เมืองอ่างทอง,Mueang Ang Thong,mueang-ang-thong
-857,72,วิเศษชัยชาญ,Wiset Chai Chan,wiset-chai-chan
-858,72,สามโก้,Samko,samko
-859,72,แสวงหา,Sawaeng Ha,sawaeng-ha
-860,73,ชานุมาน,Chanuman,chanuman
-861,73,ปทุมราชวงศา,Pathum Ratchawongsa,pathum-ratchawongsa
-862,73,พนา,Phana,phana
-863,73,เมืองอำนาจเจริญ,Mueang Amnat Charoen,mueang-amnat-charoen
-864,73,ลืออำนาจ,Lue Amnat,lue-amnat
-865,73,เสนางคนิคม,Senangkhanikhom,senangkhanikhom
-866,73,หัวตะพาน,Hua Taphan,hua-taphan
-867,74,กุดจับ,Kut Chap,kut-chap
-868,74,กุมภวาปี,Kumphawapi,kumphawapi
-869,74,กู่แก้ว,Ku Kaeo,ku-kaeo
-870,74,ไชยวาน,Chai Wan,chai-wan
-871,74,ทุ่งฝน,Thung Fon,thung-fon
-872,74,นายูง,Na Yung,na-yung
-873,74,น้ำโสม,Nam Som,nam-som
-874,74,โนนสะอาด,Non Sa-at,non-sa-at
-875,74,บ้านดุง,Ban Dung,ban-dung
-876,74,บ้านผือ,Ban Phue,ban-phue
-877,74,ประจักษ์ศิลปาคม,Prachak Sinlapakhom,prachak-sinlapakhom
-878,74,พิบูลย์รักษ์,Phibun Rak,phibun-rak
-879,74,เพ็ญ,Phen,phen
-880,74,เมืองอุดรธานี,Mueang Udon Thani,mueang-udon-thani
-881,74,วังสามหมอ,Wang Sam Mo,wang-sam-mo
-882,74,ศรีธาตุ,Si That,si-that
-883,74,สร้างคอม,Sang Khom,sang-khom
-884,74,หนองวัวซอ,Nong Wua So,nong-wua-so
-885,74,หนองแสง,Nong Saeng,nong-saeng
-886,74,หนองหาน,Nong Han,nong-han
-887,75,ตรอน,Tron,tron
-888,75,ทองแสนขัน,Thong Saen Khan,thong-saen-khan
-889,75,ท่าปลา,Tha Pla,tha-pla
-890,75,น้ำปาด,Nam Pat,nam-pat
-891,75,บ้านโคก,Ban Khok,ban-khok
-892,75,พิชัย,Phichai,phichai
-893,75,ฟากท่า,Fak Tha,fak-tha
-894,75,เมืองอุตรดิตถ์,Mueang Uttaradit,mueang-uttaradit
-895,75,ลับแล,Laplae,laplae
-896,76,ทัพทัน,Thap Than,thap-than
-897,76,บ้านไร่,Ban Rai,ban-rai
-898,76,เมืองอุทัยธานี,Mueang Uthai Thani,mueang-uthai-thani
-899,76,ลานสัก,Lan Sak,lan-sak
-900,76,สว่างอารมณ์,Sawang Arom,sawang-arom
-901,76,หนองขาหย่าง,Nong Khayang,nong-khayang
-902,76,หนองฉาง,Nong Chang,nong-chang
-903,76,ห้วยคต,Huai Khot,huai-khot
-904,77,กุดข้าวปุ้น,Kut Khaopun,kut-khaopun
-905,77,เขมราฐ,Khemarat,khemarat
-906,77,เขื่องใน,Khueang Nai,khueang-nai
-907,77,โขงเจียม,Khong Chiam,khong-chiam
-908,77,ดอนมดแดง,Don Mot Daeng,don-mot-daeng
-909,77,เดชอุดม,Det Udom,det-udom
-910,77,ตระการพืชผล,Trakan Phuet Phon,trakan-phuet-phon
-911,77,ตาลสุม,Tan Sum,tan-sum
-912,77,ทุ่งศรีอุดม,Thung Si Udom,thung-si-udom
-913,77,นาจะหลวย,Na Chaluai,na-chaluai
-914,77,นาตาล,Na Tan,na-tan
-915,77,นาเยีย,Na Yia,na-yia
-916,77,น้ำขุ่น,Nam Khun,nam-khun
-917,77,น้ำยืน,Nam Yuen,nam-yuen
-918,77,บุณฑริก,Buntharik,buntharik
-919,77,พิบูลมังสาหาร,Phibun Mangsahan,phibun-mangsahan
-920,77,โพธิ์ไทร,Pho Sai,pho-sai
-921,77,ม่วงสามสิบ,Muang Sam Sip,muang-sam-sip
-922,77,เมืองอุบลราชธานี,Mueang Ubon Ratchathani,mueang-ubon-ratchathani
-923,77,วารินชำราบ,Warin Chamrap,warin-chamrap
-924,77,ศรีเมืองใหม่,Si Mueang Mai,si-mueang-mai
-925,77,สว่างวีระวงศ์,Sawang Wirawong,sawang-wirawong
-926,77,สำโรง,Samrong,samrong
-927,77,สิรินธร,Sirindhorn,sirindhorn
-928,77,เหล่าเสือโก้ก,Lao Suea Kok,lao-suea-kok
+8103,81,เกาะลันตา,Ko Lanta,ko-lanta
+8102,81,เขาพนม,Khao Phanom,khao-phanom
+8104,81,คลองท่อม,Khlong Thom,khlong-thom
+8106,81,ปลายพระยา,Plai Phraya,plai-phraya
+8101,81,เมืองกระบี่,Mueang Krabi,mueang-krabi
+8107,81,ลำทับ,Lam Thap,lam-thap
+8108,81,เหนือคลอง,Nuea Khlong,nuea-khlong
+8105,81,อ่าวลึก,Ao Luek,ao-luek
+1033,10,คลองเตย,Khlong Toei,khlong-toei
+1018,10,คลองสาน,Khlong San,khlong-san
+1046,10,คลองสามวา,Khlong Sam Wa,khlong-sam-wa
+1043,10,คันนายาว,Khan Na Yao,khan-na-yao
+1030,10,จตุจักร,Chatuchak,chatuchak
+1035,10,จอมทอง,Chom Thong,chom-thong
+1036,10,ดอนเมือง,Don Mueang,don-mueang
+1026,10,ดินแดง,Din Daeng,din-daeng
+1002,10,ดุสิต,Dusit,dusit
+1019,10,ตลิ่งชัน,Taling Chan,taling-chan
+1048,10,ทวีวัฒนา,Thawi Watthana,thawi-watthana
+1049,10,ทุ่งครุ,Thung Khru,thung-khru
+1015,10,ธนบุรี,Thon Buri,thon-buri
+1020,10,บางกอกน้อย,Bangkok Noi,bangkok-noi
+1016,10,บางกอกใหญ่,Bangkok Yai,bangkok-yai
+1006,10,บางกะปิ,Bang Kapi,bang-kapi
+1021,10,บางขุนเทียน,Bang Khun Thian,bang-khun-thian
+1005,10,บางเขน,Bang Khen,bang-khen
+1031,10,บางคอแหลม,Bang Kho Laem,bang-kho-laem
+1040,10,บางแค,Bang Khae,bang-khae
+1029,10,บางซื่อ,Bang Sue,bang-sue
+1047,10,บางนา,Bang Na,bang-na
+1050,10,บางบอน,Bang Bon,bang-bon
+1025,10,บางพลัด,Bang Phlat,bang-phlat
+1004,10,บางรัก,Bang Rak,bang-rak
+1027,10,บึงกุ่ม,Bueng Kum,bueng-kum
+1007,10,ปทุมวัน,Pathum Wan,pathum-wan
+1032,10,ประเวศ,Prawet,prawet
+1008,10,ป้อมปราบศัตรูพ่าย,Pom Prap Sattru Phai,pom-prap-sattru-phai
+1014,10,พญาไท,Phaya Thai,phaya-thai
+1009,10,พระโขนง,Phra Khanong,phra-khanong
+1001,10,พระนคร,Phra Nakhon,phra-nakhon
+1022,10,ภาษีเจริญ,Phasi Charoen,phasi-charoen
+1010,10,มีนบุรี,Min Buri,min-buri
+1012,10,ยานนาวา,Yan Nawa,yan-nawa
+1037,10,ราชเทวี,Ratchathewi,ratchathewi
+1024,10,ราษฎร์บูรณะ,Rat Burana,rat-burana
+1011,10,ลาดกระบัง,Lat Krabang,lat-krabang
+1038,10,ลาดพร้าว,Lat Phrao,lat-phrao
+1045,10,วังทองหลาง,Wang Thonglang,wang-thonglang
+1039,10,วัฒนา,Vadhana,vadhana
+1034,10,สวนหลวง,Suan Luang,suan-luang
+1044,10,สะพานสูง,Saphan Sung,saphan-sung
+1013,10,สัมพันธวงศ์,Samphanthawong,samphanthawong
+1028,10,สาทร,Sathon,sathon
+1042,10,สายไหม,Sai Mai,sai-mai
+1023,10,หนองแขม,Nong Khaem,nong-khaem
+1003,10,หนองจอก,Nong Chok,nong-chok
+1041,10,หลักสี่,Lak Si,lak-si
+1017,10,ห้วยขวาง,Huai Khwang,huai-khwang
+7111,71,ด่านมะขามเตี้ย,Dan Makham Tia,dan-makham-tia
+7107,71,ทองผาภูมิ,Thong Pha Phum,thong-pha-phum
+7106,71,ท่าม่วง,Tha Muang,tha-muang
+7105,71,ท่ามะกา,Tha Maka,tha-maka
+7102,71,ไทรโยค,Sai Yok,sai-yok
+7103,71,บ่อพลอย,Bo Phloi,bo-phloi
+7109,71,พนมทวน,Phanom Thuan,phanom-thuan
+7101,71,เมืองกาญจนบุรี,Mueang Kanchanaburi,mueang-kanchanaburi
+7110,71,เลาขวัญ,Lao Khwan,lao-khwan
+7104,71,ศรีสวัสดิ์,Si Sawat,si-sawat
+7108,71,สังขละบุรี,Sangkhla Buri,sangkhla-buri
+7112,71,หนองปรือ,Nong Prue,nong-prue
+7113,71,ห้วยกระเจา,Huai Krachao,huai-krachao
+4603,46,กมลาไสย,Kamalasai,kamalasai
+4605,46,กุฉินารายณ์,Kuchinarai,kuchinarai
+4606,46,เขาวง,Khao Wong,khao-wong
+4610,46,คำม่วง,Kham Muang,kham-muang
+4618,46,ฆ้องชัย,Khong Chai,khong-chai
+4617,46,ดอนจาน,Don Chan,don-chan
+4611,46,ท่าคันโท,Tha Khantho,tha-khantho
+4616,46,นาคู,Na Khu,na-khu
+4602,46,นามน,Na Mon,na-mon
+4601,46,เมืองกาฬสินธุ์,Mueang Kalasin,mueang-kalasin
+4607,46,ยางตลาด,Yang Talat,yang-talat
+4604,46,ร่องคำ,Rong Kham,rong-kham
+4613,46,สมเด็จ,Somdet,somdet
+4609,46,สหัสขันธ์,Sahatsakhan,sahatsakhan
+4615,46,สามชัย,Sam Chai,sam-chai
+4612,46,หนองกุงศรี,Nong Kung Si,nong-kung-si
+4614,46,ห้วยผึ้ง,Huai Phueng,huai-phueng
+4608,46,ห้วยเม็ก,Huai Mek,huai-mek
+6211,62,โกสัมพีนคร,Kosamphi Nakhon,kosamphi-nakhon
+6204,62,ขาณุวรลักษบุรี,Khanu Woralaksaburi,khanu-woralaksaburi
+6205,62,คลองขลุง,Khlong Khlung,khlong-khlung
+6203,62,คลองลาน,Khlong Lan,khlong-lan
+6208,62,ทรายทองวัฒนา,Sai Thong Watthana,sai-thong-watthana
+6202,62,ไทรงาม,Sai Ngam,sai-ngam
+6210,62,บึงสามัคคี,Bueng Samakkhi,bueng-samakkhi
+6209,62,ปางศิลาทอง,Pang Sila Thong,pang-sila-thong
+6206,62,พรานกระต่าย,Phran Kratai,phran-kratai
+6201,62,เมืองกำแพงเพชร,Mueang Kamphaeng Phet,mueang-kamphaeng-phet
+6207,62,ลานกระบือ,Lan Krabue,lan-krabue
+4009,40,กระนวน,Kranuan,kranuan
+4019,40,เขาสวนกวาง,Khao Suan Kwang,khao-suan-kwang
+4022,40,โคกโพธิ์ไชย,Khok Pho Chai,khok-pho-chai
+4018,40,ชนบท,Chonnabot,chonnabot
+4005,40,ชุมแพ,Chum Phae,chum-phae
+4021,40,ซำสูง,Sam Sung,sam-sung
+4007,40,น้ำพอง,Nam Phong,nam-phong
+4025,40,โนนศิลา,Non Sila,non-sila
+4010,40,บ้านไผ่,Ban Phai,ban-phai
+4002,40,บ้านฝาง,Ban Fang,ban-fang
+4024,40,บ้านแฮด,Ban Haet,ban-haet
+4011,40,เปือยน้อย,Pueai Noi,pueai-noi
+4003,40,พระยืน,Phra Yuen,phra-yuen
+4012,40,พล,Phon,phon
+4020,40,ภูผาม่าน,Phu Pha Man,phu-pha-man
+4016,40,ภูเวียง,Phu Wiang,phu-wiang
+4017,40,มัญจาคีรี,Mancha Khiri,mancha-khiri
+4001,40,เมืองขอนแก่น,Mueang Khon Kaen,mueang-khon-kaen
+4029,40,เวียงเก่า,Wiang Kao,wiang-kao
+4014,40,แวงน้อย,Waeng Noi,waeng-noi
+4013,40,แวงใหญ่,Waeng Yai,waeng-yai
+4006,40,สีชมพู,Si Chomphu,si-chomphu
+4023,40,หนองนาคำ,Nong Na Kham,nong-na-kham
+4004,40,หนองเรือ,Nong Ruea,nong-ruea
+4015,40,หนองสองห้อง,Nong Song Hong,nong-song-hong
+4008,40,อุบลรัตน์,Ubolratana,ubolratana
+2208,22,แก่งหางแมว,Kaeng Hang Maeo,kaeng-hang-maeo
+2202,22,ขลุง,Khlung,khlung
+2210,22,เขาคิชฌกูฏ,Khao Khitchakut,khao-khitchakut
+2203,22,ท่าใหม่,Tha Mai,tha-mai
+2209,22,นายายอาม,Na Yai Am,na-yai-am
+2204,22,โป่งน้ำร้อน,Pong Nam Ron,pong-nam-ron
+2205,22,มะขาม,Makham,makham
+2201,22,เมืองจันทบุรี,Mueang Chanthaburi,mueang-chanthaburi
+2207,22,สอยดาว,Soi Dao,soi-dao
+2206,22,แหลมสิงห์,Laem Sing,laem-sing
+2411,24,คลองเขื่อน,Khlong Khuean,khlong-khuean
+2410,24,ท่าตะเกียบ,Tha Takiap,tha-takiap
+2402,24,บางคล้า,Bang Khla,bang-khla
+2403,24,บางน้ำเปรี้ยว,Bang Nam Priao,bang-nam-priao
+2404,24,บางปะกง,Bang Pakong,bang-pakong
+2405,24,บ้านโพธิ์,Ban Pho,ban-pho
+2409,24,แปลงยาว,Plaeng Yao,plaeng-yao
+2406,24,พนมสารคาม,Phanom Sarakham,phanom-sarakham
+2401,24,เมืองฉะเชิงเทรา,Mueang Chachoengsao,mueang-chachoengsao
+2407,24,ราชสาส์น,Ratchasan,ratchasan
+2408,24,สนามชัยเขต,Sanam Chai Khet,sanam-chai-khet
+2011,20,เกาะจันทร์,Ko Chan,ko-chan
+2008,20,เกาะสีชัง,Ko Sichang,ko-sichang
+2010,20,บ่อทอง,Bo Thong,bo-thong
+2004,20,บางละมุง,Bang Lamung,bang-lamung
+2002,20,บ้านบึง,Ban Bueng,ban-bueng
+2006,20,พนัสนิคม,Phanat Nikhom,phanat-nikhom
+2005,20,พานทอง,Phan Thong,phan-thong
+2001,20,เมืองชลบุรี,Mueang Chon Buri,mueang-chon-buri
+2007,20,ศรีราชา,Si Racha,si-racha
+2009,20,สัตหีบ,Sattahip,sattahip
+2003,20,หนองใหญ่,Nong Yai,nong-yai
+1808,18,เนินขาม,Noen Kham,noen-kham
+1802,18,มโนรมย์,Manorom,manorom
+1801,18,เมืองชัยนาท,Mueang Chai Nat,mueang-chai-nat
+1803,18,วัดสิงห์,Wat Sing,wat-sing
+1805,18,สรรคบุรี,Sankhaburi,sankhaburi
+1804,18,สรรพยา,Sapphaya,sapphaya
+1807,18,หนองมะโมง,Nong Mamong,nong-mamong
+1806,18,หันคา,Hankha,hankha
+3604,36,เกษตรสมบูรณ์,Kaset Sombun,kaset-sombun
+3612,36,แก้งคร้อ,Kaeng Khro,kaeng-khro
+3603,36,คอนสวรรค์,Khon Sawan,khon-sawan
+3613,36,คอนสาร,Khon San,khon-san
+3606,36,จัตุรัส,Chatturat,chatturat
+3616,36,ซับใหญ่,Sap Yai,sap-yai
+3609,36,เทพสถิต,Thep Sathit,thep-sathit
+3615,36,เนินสง่า,Noen Sa-nga,noen-sa-nga
+3602,36,บ้านเขว้า,Ban Khwao,ban-khwao
+3611,36,บ้านแท่น,Ban Thaen,ban-thaen
+3607,36,บำเหน็จณรงค์,Bamnet Narong,bamnet-narong
+3614,36,ภักดีชุมพล,Phakdi Chumphon,phakdi-chumphon
+3610,36,ภูเขียว,Phu Khiao,phu-khiao
+3601,36,เมืองชัยภูมิ,Mueang Chaiyaphum,mueang-chaiyaphum
+3605,36,หนองบัวแดง,Nong Bua Daeng,nong-bua-daeng
+3608,36,หนองบัวระเหว,Nong Bua Rawe,nong-bua-rawe
+8602,86,ท่าแซะ,Tha Sae,tha-sae
+8608,86,ทุ่งตะโก,Thung Tako,thung-tako
+8603,86,ปะทิว,Pathio,pathio
+8606,86,พะโต๊ะ,Phato,phato
+8601,86,เมืองชุมพร,Mueang Chumphon,mueang-chumphon
+8605,86,ละแม,Lamae,lamae
+8607,86,สวี,Sawi,sawi
+8604,86,หลังสวน,Lang Suan,lang-suan
+5714,57,ขุนตาล,Khun Tan,khun-tan
+5703,57,เชียงของ,Chiang Khong,chiang-khong
+5708,57,เชียงแสน,Chiang Saen,chiang-saen
+5718,57,ดอยหลวง,Doi Luang,doi-luang
+5704,57,เทิง,Thoeng,thoeng
+5706,57,ป่าแดด,Pa Daet,pa-daet
+5712,57,พญาเม็งราย,Phaya Mengrai,phaya-mengrai
+5705,57,พาน,Phan,phan
+5701,57,เมืองเชียงราย,Mueang Chiang Rai,mueang-chiang-rai
+5707,57,แม่จัน,Mae Chan,mae-chan
+5715,57,แม่ฟ้าหลวง,Mae Fa Luang,mae-fa-luang
+5716,57,แม่ลาว,Mae Lao,mae-lao
+5710,57,แม่สรวย,Mae Suai,mae-suai
+5709,57,แม่สาย,Mae Sai,mae-sai
+5713,57,เวียงแก่น,Wiang Kaen,wiang-kaen
+5702,57,เวียงชัย,Wiang Chai,wiang-chai
+5717,57,เวียงเชียงรุ้ง,Wiang Chiang Rung,wiang-chiang-rung
+5711,57,เวียงป่าเป้า,Wiang Pa Pao,wiang-pa-pao
+5025,50,กัลยาณิวัฒนา,Galayani Vadhana,galayani-vadhana
+5002,50,จอมทอง,Chom Thong,chom-thong
+5004,50,เชียงดาว,Chiang Dao,chiang-dao
+5021,50,ไชยปราการ,Chai Prakan,chai-prakan
+5017,50,ดอยเต่า,Doi Tao,doi-tao
+5005,50,ดอยสะเก็ด,Doi Saket,doi-saket
+5024,50,ดอยหล่อ,Doi Lo,doi-lo
+5009,50,ฝาง,Fang,fang
+5011,50,พร้าว,Phrao,phrao
+5001,50,เมืองเชียงใหม่,Mueang Chiang Mai,mueang-chiang-mai
+5003,50,แม่แจ่ม,Mae Chaem,mae-chaem
+5006,50,แม่แตง,Mae Taeng,mae-taeng
+5007,50,แม่ริม,Mae Rim,mae-rim
+5022,50,แม่วาง,Mae Wang,mae-wang
+5023,50,แม่ออน,Mae On,mae-on
+5010,50,แม่อาย,Mae Ai,mae-ai
+5020,50,เวียงแหง,Wiang Haeng,wiang-haeng
+5008,50,สะเมิง,Samoeng,samoeng
+5013,50,สันกำแพง,San Kamphaeng,san-kamphaeng
+5014,50,สันทราย,San Sai,san-sai
+5012,50,สันป่าตอง,San Pa Tong,san-pa-tong
+5019,50,สารภี,Saraphi,saraphi
+5015,50,หางดง,Hang Dong,hang-dong
+5018,50,อมก๋อย,Omkoi,omkoi
+5016,50,ฮอด,Hot,hot
+9202,92,กันตัง,Kantang,kantang
+9208,92,นาโยง,Na Yong,na-yong
+9204,92,ปะเหลียน,Palian,palian
+9201,92,เมืองตรัง,Mueang Trang,mueang-trang
+9203,92,ย่านตาขาว,Yan Ta Khao,yan-ta-khao
+9209,92,รัษฎา,Ratsada,ratsada
+9207,92,วังวิเศษ,Wang Wiset,wang-wiset
+9205,92,สิเกา,Sikao,sikao
+9206,92,ห้วยยอด,Huai Yot,huai-yot
+9210,92,หาดสำราญ,Hat Samran,hat-samran
+2306,23,เกาะกูด,Ko Kut,ko-kut
+2307,23,เกาะช้าง,Ko Chang,ko-chang
+2303,23,เขาสมิง,Khao Saming,khao-saming
+2302,23,คลองใหญ่,Khlong Yai,khlong-yai
+2304,23,บ่อไร่,Bo Rai,bo-rai
+2301,23,เมืองตราด,Mueang Trat,mueang-trat
+2305,23,แหลมงอบ,Laem Ngop,laem-ngop
+6305,63,ท่าสองยาง,Tha Song Yang,tha-song-yang
+6302,63,บ้านตาก,Ban Tak,ban-tak
+6307,63,พบพระ,Phop Phra,phop-phra
+6301,63,เมืองตาก,Mueang Tak,mueang-tak
+6304,63,แม่ระมาด,Mae Ramat,mae-ramat
+6306,63,แม่สอด,Mae Sot,mae-sot
+6309,63,วังเจ้า,Wang Chao,wang-chao
+6303,63,สามเงา,Sam Ngao,sam-ngao
+6308,63,อุ้มผาง,Umphang,umphang
+2603,26,บ้านนา,Ban Na,ban-na
+2602,26,ปากพลี,Pak Phli,pak-phli
+2601,26,เมืองนครนายก,Mueang Nakhon Nayok,mueang-nakhon-nayok
+2604,26,องครักษ์,Ongkharak,ongkharak
+7302,73,กำแพงแสน,Kamphaeng Saen,kamphaeng-saen
+7304,73,ดอนตูม,Don Tum,don-tum
+7303,73,นครชัยศรี,Nakhon Chai Si,nakhon-chai-si
+7305,73,บางเลน,Bang Len,bang-len
+7307,73,พุทธมณฑล,Phutthamonthon,phutthamonthon
+7301,73,เมืองนครปฐม,Mueang Nakhon Pathom,mueang-nakhon-pathom
+7306,73,สามพราน,Sam Phran,sam-phran
+4803,48,ท่าอุเทน,Tha Uthen,tha-uthen
+4805,48,ธาตุพนม,That Phanom,that-phanom
+4807,48,นาแก,Na Kae,na-kae
+4811,48,นาทม,Na Thom,na-thom
+4809,48,นาหว้า,Na Wa,na-wa
+4804,48,บ้านแพง,Ban Phaeng,ban-phaeng
+4802,48,ปลาปาก,Pla Pak,pla-pak
+4810,48,โพนสวรรค์,Phon Sawan,phon-sawan
+4801,48,เมืองนครพนม,Mueang Nakhon Phanom,mueang-nakhon-phanom
+4806,48,เรณูนคร,Renu Nakhon,renu-nakhon
+4812,48,วังยาง,Wang Yang,wang-yang
+4808,48,ศรีสงคราม,Si Songkhram,si-songkhram
+3023,30,แก้งสนามนาง,Kaeng Sanam Nang,kaeng-sanam-nang
+3019,30,ขามทะเลสอ,Kham Thale So,kham-thale-so
+3011,30,ขามสะแกแสง,Kham Sakaesaeng,kham-sakaesaeng
+3004,30,คง,Khong,khong
+3002,30,ครบุรี,Khon Buri,khon-buri
+3006,30,จักราช,Chakkarat,chakkarat
+3032,30,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
+3017,30,ชุมพวง,Chum Phuang,chum-phuang
+3007,30,โชคชัย,Chok Chai,chok-chai
+3008,30,ด่านขุนทด,Dan Khun Thot,dan-khun-thot
+3026,30,เทพารักษ์,Thepharak,thepharak
+3024,30,โนนแดง,Non Daeng,non-daeng
+3009,30,โนนไทย,Non Thai,non-thai
+3010,30,โนนสูง,Non Sung,non-sung
+3030,30,บัวลาย,Bua Lai,bua-lai
+3012,30,บัวใหญ่,Bua Yai,bua-yai
+3005,30,บ้านเหลื่อม,Ban Lueam,ban-lueam
+3013,30,ประทาย,Prathai,prathai
+3014,30,ปักธงชัย,Pak Thong Chai,pak-thong-chai
+3021,30,ปากช่อง,Pak Chong,pak-chong
+3028,30,พระทองคำ,Phra Thong Kham,phra-thong-kham
+3015,30,พิมาย,Phimai,phimai
+3001,30,เมืองนครราชสีมา,Mueang Nakhon Ratchasima,mueang-nakhon-ratchasima
+3027,30,เมืองยาง,Mueang Yang,mueang-yang
+3029,30,ลำทะเมนชัย,Lam Thamenchai,lam-thamenchai
+3025,30,วังน้ำเขียว,Wang Nam Khiao,wang-nam-khiao
+3020,30,สีคิ้ว,Sikhio,sikhio
+3031,30,สีดา,Sida,sida
+3018,30,สูงเนิน,Sung Noen,sung-noen
+3003,30,เสิงสาง,Soeng Sang,soeng-sang
+3022,30,หนองบุญมาก,Nong Bunmak,nong-bunmak
+3016,30,ห้วยแถลง,Huai Thalaeng,huai-thalaeng
+8015,80,ขนอม,Khanom,khanom
+8019,80,จุฬาภรณ์,Chulabhorn,chulabhorn
+8004,80,ฉวาง,Chawang,chawang
+8023,80,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
+8007,80,ชะอวด,Cha-uat,cha-uat
+8022,80,ช้างกลาง,Chang Klang,chang-klang
+8006,80,เชียรใหญ่,Chian Yai,chian-yai
+8018,80,ถ้ำพรรณรา,Tham Phannara,tham-phannara
+8008,80,ท่าศาลา,Tha Sala,tha-sala
+8009,80,ทุ่งสง,Thung Song,thung-song
+8011,80,ทุ่งใหญ่,Thung Yai,thung-yai
+8021,80,นบพิตำ,Nopphitam,nopphitam
+8010,80,นาบอน,Na Bon,na-bon
+8017,80,บางขัน,Bang Khan,bang-khan
+8012,80,ปากพนัง,Pak Phanang,pak-phanang
+8002,80,พรหมคีรี,Phrom Khiri,phrom-khiri
+8020,80,พระพรหม,Phra Phrom,phra-phrom
+8005,80,พิปูน,Phipun,phipun
+8001,80,เมืองนครศรีธรรมราช,Mueang Nakhon Si Thammarat,mueang-nakhon-si-thammarat
+8013,80,ร่อนพิบูลย์,Ron Phibun,ron-phibun
+8003,80,ลานสกา,Lan Saka,lan-saka
+8014,80,สิชล,Sichon,sichon
+8016,80,หัวไทร,Hua Sai,hua-sai
+6006,60,เก้าเลี้ยว,Kao Liao,kao-liao
+6002,60,โกรกพระ,Krok Phra,krok-phra
+6015,60,ชุมตาบง,Chum Ta Bong,chum-ta-bong
+6003,60,ชุมแสง,Chum Saeng,chum-saeng
+6012,60,ตากฟ้า,Tak Fa,tak-fa
+6007,60,ตาคลี,Takhli,takhli
+6008,60,ท่าตะโก,Tha Tako,tha-tako
+6005,60,บรรพตพิสัย,Banphot Phisai,banphot-phisai
+6010,60,พยุหะคีรี,Phayuha Khiri,phayuha-khiri
+6009,60,ไพศาลี,Phaisali,phaisali
+6001,60,เมืองนครสวรรค์,Mueang Nakhon Sawan,mueang-nakhon-sawan
+6014,60,แม่เปิน,Mae Poen,mae-poen
+6013,60,แม่วงก์,Mae Wong,mae-wong
+6011,60,ลาดยาว,Lat Yao,lat-yao
+6004,60,หนองบัว,Nong Bua,nong-bua
+1205,12,ไทรน้อย,Sai Noi,sai-noi
+1202,12,บางกรวย,Bang Kruai,bang-kruai
+1204,12,บางบัวทอง,Bang Bua Thong,bang-bua-thong
+1203,12,บางใหญ่,Bang Yai,bang-yai
+1206,12,ปากเกร็ด,Pak Kret,pak-kret
+1201,12,เมืองนนทบุรี,Mueang Nonthaburi,mueang-nonthaburi
+9612,96,จะแนะ,Chanae,chanae
+9613,96,เจาะไอร้อง,Cho-airong,cho-airong
+9602,96,ตากใบ,Tak Bai,tak-bai
+9603,96,บาเจาะ,Bacho,bacho
+9601,96,เมืองนราธิวาส,Mueang Narathiwat,mueang-narathiwat
+9604,96,ยี่งอ,Yi-ngo,yi-ngo
+9605,96,ระแงะ,Ra-ngae,ra-ngae
+9606,96,รือเสาะ,Rueso,rueso
+9608,96,แว้ง,Waeng,waeng
+9607,96,ศรีสาคร,Si Sakhon,si-sakhon
+9609,96,สุคิริน,Sukhirin,sukhirin
+9610,96,สุไหงโก-ลก,Su-ngai Kolok,su-ngai-kolok
+9611,96,สุไหงปาดี,Su-ngai Padi,su-ngai-padi
+5515,55,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
+5509,55,เชียงกลาง,Chiang Klang,chiang-klang
+5506,55,ท่าวังผา,Tha Wang Pha,tha-wang-pha
+5508,55,ทุ่งช้าง,Thung Chang,thung-chang
+5504,55,นาน้อย,Na Noi,na-noi
+5510,55,นาหมื่น,Na Muen,na-muen
+5512,55,บ่อเกลือ,Bo Kluea,bo-kluea
+5503,55,บ้านหลวง,Ban Luang,ban-luang
+5505,55,ปัว,Pua,pua
+5514,55,ภูเพียง,Phu Phiang,phu-phiang
+5501,55,เมืองน่าน,Mueang Nan,mueang-nan
+5502,55,แม่จริม,Mae Charim,mae-charim
+5507,55,เวียงสา,Wiang Sa,wiang-sa
+5513,55,สองแคว,Song Khwae,song-khwae
+5511,55,สันติสุข,Santi Suk,santi-suk
+3804,38,เซกา,Seka,seka
+3803,38,โซ่พิสัย,So Phisai,so-phisai
+3806,38,บึงโขงหลง,Bueng Khong Long,bueng-khong-long
+3808,38,บุ่งคล้า,Bung Khla,bung-khla
+3805,38,ปากคาด,Pak Khat,pak-khat
+3802,38,พรเจริญ,Phon Charoen,phon-charoen
+3801,38,เมืองบึงกาฬ,Mueang Bueng Kan,mueang-bueng-kan
+3807,38,ศรีวิไล,Si Wilai,si-wilai
+3103,31,กระสัง,Krasang,krasang
+3102,31,คูเมือง,Khu Mueang,khu-mueang
+3122,31,แคนดง,Khaen Dong,khaen-dong
+3123,31,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
+3118,31,ชำนิ,Chamni,chamni
+3104,31,นางรอง,Nang Rong,nang-rong
+3113,31,นาโพธิ์,Na Pho,na-pho
+3120,31,โนนดินแดง,Non Din Daeng,non-din-daeng
+3117,31,โนนสุวรรณ,Non Suwan,non-suwan
+3108,31,บ้านกรวด,Ban Kruat,ban-kruat
+3121,31,บ้านด่าน,Ban Dan,ban-dan
+3119,31,บ้านใหม่ไชยพจน์,Ban Mai Chaiyaphot,ban-mai-chaiyaphot
+3107,31,ประโคนชัย,Prakhon Chai,prakhon-chai
+3112,31,ปะคำ,Pakham,pakham
+3115,31,พลับพลาชัย,Phlapphla Chai,phlapphla-chai
+3109,31,พุทไธสง,Phutthaisong,phutthaisong
+3101,31,เมืองบุรีรัมย์,Mueang Buri Ram,mueang-buri-ram
+3106,31,ละหานทราย,Lahan Sai,lahan-sai
+3110,31,ลำปลายมาศ,Lam Plai Mat,lam-plai-mat
+3111,31,สตึก,Satuek,satuek
+3105,31,หนองกี่,Nong Ki,nong-ki
+3114,31,หนองหงส์,Nong Hong,nong-hong
+3116,31,ห้วยราช,Huai Rat,huai-rat
+1302,13,คลองหลวง,Khlong Luang,khlong-luang
+1303,13,ธัญบุรี,Thanyaburi,thanyaburi
+1301,13,เมืองปทุมธานี,Mueang Pathum Thani,mueang-pathum-thani
+1305,13,ลาดหลุมแก้ว,Lat Lum Kaeo,lat-lum-kaeo
+1306,13,ลำลูกกา,Lam Luk Ka,lam-luk-ka
+1307,13,สามโคก,Sam Khok,sam-khok
+1304,13,หนองเสือ,Nong Suea,nong-suea
+7702,77,กุยบุรี,Kui Buri,kui-buri
+7703,77,ทับสะแก,Thap Sakae,thap-sakae
+7704,77,บางสะพาน,Bang Saphan,bang-saphan
+7705,77,บางสะพานน้อย,Bang Saphan Noi,bang-saphan-noi
+7706,77,ปราณบุรี,Pran Buri,pran-buri
+7701,77,เมืองประจวบคีรีขันธ์,Mueang Prachuap Khiri Khan,mueang-prachuap-khiri-khan
+7708,77,สามร้อยยอด,Sam Roi Yot,sam-roi-yot
+7707,77,หัวหิน,Hua Hin,hua-hin
+2502,25,กบินทร์บุรี,Kabin Buri,kabin-buri
+2503,25,นาดี,Na Di,na-di
+2506,25,บ้านสร้าง,Ban Sang,ban-sang
+2507,25,ประจันตคาม,Prachantakham,prachantakham
+2501,25,เมืองปราจีนบุรี,Mueang Prachin Buri,mueang-prachin-buri
+2508,25,ศรีมหาโพธิ,Si Maha Phot,si-maha-phot
+2509,25,ศรีมโหสถ,Si Mahosot,si-mahosot
+9411,94,กะพ้อ,Kapho,kapho
+9402,94,โคกโพธิ์,Khok Pho,khok-pho
+9406,94,ทุ่งยางแดง,Thung Yang Daeng,thung-yang-daeng
+9404,94,ปะนาเระ,Panare,panare
+9405,94,มายอ,Mayo,mayo
+9401,94,เมืองปัตตานี,Mueang Pattani,mueang-pattani
+9412,94,แม่ลาน,Mae Lan,mae-lan
+9408,94,ไม้แก่น,Mai Kaen,mai-kaen
+9410,94,ยะรัง,Yarang,yarang
+9409,94,ยะหริ่ง,Yaring,yaring
+9407,94,สายบุรี,Sai Buri,sai-buri
+9403,94,หนองจิก,Nong Chik,nong-chik
+1402,14,ท่าเรือ,Tha Ruea,tha-ruea
+1403,14,นครหลวง,Nakhon Luang,nakhon-luang
+1413,14,บางซ้าย,Bang Sai,bang-sai
+1404,14,บางไทร,Bang Sai,bang-sai
+1405,14,บางบาล,Bang Ban,bang-ban
+1407,14,บางปะหัน,Bang Pahan,bang-pahan
+1406,14,บางปะอิน,Bang Pa-in,bang-pa-in
+1416,14,บ้านแพรก,Ban Phraek,ban-phraek
+1408,14,ผักไห่,Phak Hai,phak-hai
+1401,14,พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,phra-nakhon-si-ayutthaya
+1409,14,ภาชี,Phachi,phachi
+1415,14,มหาราช,Maha Rat,maha-rat
+1410,14,ลาดบัวหลวง,Lat Bua Luang,lat-bua-luang
+1411,14,วังน้อย,Wang Noi,wang-noi
+1412,14,เสนา,Sena,sena
+1414,14,อุทัย,Uthai,uthai
+5602,56,จุน,Chun,chun
+5603,56,เชียงคำ,Chiang Kham,chiang-kham
+5604,56,เชียงม่วน,Chiang Muan,chiang-muan
+5605,56,ดอกคำใต้,Dok Khamtai,dok-khamtai
+5606,56,ปง,Pong,pong
+5609,56,ภูกามยาว,Phu Kamyao,phu-kamyao
+5608,56,ภูซาง,Phu Sang,phu-sang
+5601,56,เมืองพะเยา,Mueang Phayao,mueang-phayao
+5607,56,แม่ใจ,Mae Chai,mae-chai
+8203,82,กะปง,Kapong,kapong
+8202,82,เกาะยาว,Ko Yao,ko-yao
+8206,82,คุระบุรี,Khura Buri,khura-buri
+8204,82,ตะกั่วทุ่ง,Takua Thung,takua-thung
+8205,82,ตะกั่วป่า,Takua Pa,takua-pa
+8207,82,ทับปุด,Thap Put,thap-put
+8208,82,ท้ายเหมือง,Thai Mueang,thai-mueang
+8201,82,เมืองพังงา,Mueang Phang-nga,mueang-phang-nga
+9302,93,กงหรา,Kong Ra,kong-ra
+9303,93,เขาชัยสน,Khao Chaison,khao-chaison
+9305,93,ควนขนุน,Khuan Khanun,khuan-khanun
+9304,93,ตะโหมด,Tamot,tamot
+9309,93,บางแก้ว,Bang Kaeo,bang-kaeo
+9306,93,ปากพะยูน,Pak Phayun,pak-phayun
+9308,93,ป่าบอน,Pa Bon,pa-bon
+9310,93,ป่าพะยอม,Pa Phayom,pa-phayom
+9301,93,เมืองพัทลุง,Mueang Phatthalung,mueang-phatthalung
+9311,93,ศรีนครินทร์,Srinagarindra,srinagarindra
+9307,93,ศรีบรรพต,Si Banphot,si-banphot
+6611,66,ดงเจริญ,Dong Charoen,dong-charoen
+6604,66,ตะพานหิน,Taphan Hin,taphan-hin
+6608,66,ทับคล้อ,Thap Khlo,thap-khlo
+6605,66,บางมูลนาก,Bang Mun Nak,bang-mun-nak
+6610,66,บึงนาราง,Bueng Na Rang,bueng-na-rang
+6606,66,โพทะเล,Pho Thale,pho-thale
+6603,66,โพธิ์ประทับช้าง,Pho Prathap Chang,pho-prathap-chang
+6601,66,เมืองพิจิตร,Mueang Phichit,mueang-phichit
+6612,66,วชิรบารมี,Wachirabarami,wachirabarami
+6602,66,วังทรายพูน,Wang Sai Phun,wang-sai-phun
+6609,66,สากเหล็ก,Sak Lek,sak-lek
+6607,66,สามง่าม,Sam Ngam,sam-ngam
+6503,65,ชาติตระการ,Chat Trakan,chat-trakan
+6502,65,นครไทย,Nakhon Thai,nakhon-thai
+6509,65,เนินมะปราง,Noen Maprang,noen-maprang
+6505,65,บางกระทุ่ม,Bang Krathum,bang-krathum
+6504,65,บางระกำ,Bang Rakam,bang-rakam
+6506,65,พรหมพิราม,Phrom Phiram,phrom-phiram
+6501,65,เมืองพิษณุโลก,Mueang Phitsanulok,mueang-phitsanulok
+6508,65,วังทอง,Wang Thong,wang-thong
+6507,65,วัดโบสถ์,Wat Bot,wat-bot
+7608,76,แก่งกระจาน,Kaeng Krachan,kaeng-krachan
+7602,76,เขาย้อย,Khao Yoi,khao-yoi
+7604,76,ชะอำ,Cha-am,cha-am
+7605,76,ท่ายาง,Tha Yang,tha-yang
+7606,76,บ้านลาด,Ban Lat,ban-lat
+7607,76,บ้านแหลม,Ban Laem,ban-laem
+7601,76,เมืองเพชรบุรี,Mueang Phetchaburi,mueang-phetchaburi
+7603,76,หนองหญ้าปล้อง,Nong Ya Plong,nong-ya-plong
+6711,67,เขาค้อ,Khao Kho,khao-kho
+6702,67,ชนแดน,Chon Daen,chon-daen
+6709,67,น้ำหนาว,Nam Nao,nam-nao
+6708,67,บึงสามพัน,Bueng Sam Phan,bueng-sam-phan
+6701,67,เมืองเพชรบูรณ์,Mueang Phetchabun,mueang-phetchabun
+6710,67,วังโป่ง,Wang Pong,wang-pong
+6705,67,วิเชียรบุรี,Wichian Buri,wichian-buri
+6706,67,ศรีเทพ,Si Thep,si-thep
+6707,67,หนองไผ่,Nong Phai,nong-phai
+6704,67,หล่มเก่า,Lom Kao,lom-kao
+6703,67,หล่มสัก,Lom Sak,lom-sak
+5405,54,เด่นชัย,Den Chai,den-chai
+5401,54,เมืองแพร่,Mueang Phrae,mueang-phrae
+5402,54,ร้องกวาง,Rong Kwang,rong-kwang
+5403,54,ลอง,Long,long
+5407,54,วังชิ้น,Wang Chin,wang-chin
+5406,54,สอง,Song,song
+5404,54,สูงเม่น,Sung Men,sung-men
+5408,54,หนองม่วงไข่,Nong Muang Khai,nong-muang-khai
+8302,83,กะทู้,Kathu,kathu
+8303,83,ถลาง,Thalang,thalang
+8301,83,เมืองภูเก็ต,Mueang Phuket,mueang-phuket
+4404,44,กันทรวิชัย,Kantharawichai,kantharawichai
+4412,44,กุดรัง,Kut Rang,kut-rang
+4402,44,แกดำ,Kae Dam,kae-dam
+4403,44,โกสุมพิสัย,Kosum Phisai,kosum-phisai
+4413,44,ชื่นชม,Chuen Chom,chuen-chom
+4405,44,เชียงยืน,Chiang Yuen,chiang-yuen
+4407,44,นาเชือก,Na Chueak,na-chueak
+4410,44,นาดูน,Na Dun,na-dun
+4406,44,บรบือ,Borabue,borabue
+4408,44,พยัคฆภูมิพิสัย,Phayakkhaphum Phisai,phayakkhaphum-phisai
+4401,44,เมืองมหาสารคาม,Mueang Maha Sarakham,mueang-maha-sarakham
+4411,44,ยางสีสุราช,Yang Si Surat,yang-si-surat
+4409,44,วาปีปทุม,Wapi Pathum,wapi-pathum
+4905,49,คำชะอี,Khamcha-i,khamcha-i
+4904,49,ดงหลวง,Dong Luang,dong-luang
+4903,49,ดอนตาล,Don Tan,don-tan
+4902,49,นิคมคำสร้อย,Nikhom Kham Soi,nikhom-kham-soi
+4901,49,เมืองมุกดาหาร,Mueang Mukdahan,mueang-mukdahan
+4907,49,หนองสูง,Nong Sung,nong-sung
+4906,49,หว้านใหญ่,Wan Yai,wan-yai
+5802,58,ขุนยวม,Khun Yuam,khun-yuam
+5807,58,ปางมะผ้า,Pang Mapha,pang-mapha
+5803,58,ปาย,Pai,pai
+5801,58,เมืองแม่ฮ่องสอน,Mueang Mae Hong Son,mueang-mae-hong-son
+5805,58,แม่ลาน้อย,Mae La Noi,mae-la-noi
+5804,58,แม่สะเรียง,Mae Sariang,mae-sariang
+5806,58,สบเมย,Sop Moei,sop-moei
+3503,35,กุดชุม,Kut Chum,kut-chum
+3507,35,ค้อวัง,Kho Wang,kho-wang
+3504,35,คำเขื่อนแก้ว,Kham Khuean Kaeo,kham-khuean-kaeo
+3502,35,ทรายมูล,Sai Mun,sai-mun
+3509,35,ไทยเจริญ,Thai Charoen,thai-charoen
+3505,35,ป่าติ้ว,Pa Tio,pa-tio
+3506,35,มหาชนะชัย,Maha Chana Chai,maha-chana-chai
+3501,35,เมืองยโสธร,Mueang Yasothon,mueang-yasothon
+3508,35,เลิงนกทา,Loeng Nok Tha,loeng-nok-tha
+9508,95,กรงปินัง,Krong Pinang,krong-pinang
+9507,95,กาบัง,Kabang,kabang
+9504,95,ธารโต,Than To,than-to
+9503,95,บันนังสตา,Bannang Sata,bannang-sata
+9502,95,เบตง,Betong,betong
+9501,95,เมืองยะลา,Mueang Yala,mueang-yala
+9505,95,ยะหา,Yaha,yaha
+9506,95,รามัน,Raman,raman
+4502,45,เกษตรวิสัย,Kaset Wisai,kaset-wisai
+4504,45,จตุรพักตรพิมาน,Chaturaphak Phiman,chaturaphak-phiman
+4517,45,จังหาร,Changhan,changhan
+4518,45,เชียงขวัญ,Chiang Khwan,chiang-khwan
+4520,45,ทุ่งเขาหลวง,Thung Khao Luang,thung-khao-luang
+4505,45,ธวัชบุรี,Thawat Buri,thawat-buri
+4503,45,ปทุมรัตต์,Pathum Rat,pathum-rat
+4506,45,พนมไพร,Phanom Phrai,phanom-phrai
+4508,45,โพธิ์ชัย,Pho Chai,pho-chai
+4513,45,โพนทราย,Phon Sai,phon-sai
+4507,45,โพนทอง,Phon Thong,phon-thong
+4515,45,เมยวดี,Moei Wadi,moei-wadi
+4501,45,เมืองร้อยเอ็ด,Mueang Roi Et,mueang-roi-et
+4512,45,เมืองสรวง,Mueang Suang,mueang-suang
+4516,45,ศรีสมเด็จ,Si Somdet,si-somdet
+4511,45,สุวรรณภูมิ,Suwannaphum,suwannaphum
+4510,45,เสลภูมิ,Selaphum,selaphum
+4509,45,หนองพอก,Nong Phok,nong-phok
+4519,45,หนองฮี,Nong Hi,nong-hi
+4514,45,อาจสามารถ,At Samat,at-samat
+8504,85,กระบุรี,Kra Buri,kra-buri
+8503,85,กะเปอร์,Kapoe,kapoe
+8501,85,เมืองระนอง,Mueang Ranong,mueang-ranong
+8502,85,ละอุ่น,La-un,la-un
+8505,85,สุขสำราญ,Suk Samran,suk-samran
+2103,21,แกลง,Klaeng,klaeng
+2107,21,เขาชะเมา,Khao Chamao,khao-chamao
+2108,21,นิคมพัฒนา,Nikhom Phatthana,nikhom-phatthana
+2105,21,บ้านค่าย,Ban Khai,ban-khai
+2102,21,บ้านฉาง,Ban Chang,ban-chang
+2106,21,ปลวกแดง,Pluak Daeng,pluak-daeng
+2101,21,เมืองระยอง,Mueang Rayong,mueang-rayong
+2104,21,วังจันทร์,Wang Chan,wang-chan
+7002,70,จอมบึง,Chom Bueng,chom-bueng
+7004,70,ดำเนินสะดวก,Damnoen Saduak,damnoen-saduak
+7006,70,บางแพ,Bang Phae,bang-phae
+7010,70,บ้านคา,Ban Kha,ban-kha
+7005,70,บ้านโป่ง,Ban Pong,ban-pong
+7008,70,ปากท่อ,Pak Tho,pak-tho
+7007,70,โพธาราม,Photharam,photharam
+7001,70,เมืองราชบุรี,Mueang Ratchaburi,mueang-ratchaburi
+7009,70,วัดเพลง,Wat Phleng,wat-phleng
+7003,70,สวนผึ้ง,Suan Phueng,suan-phueng
+1609,16,โคกเจริญ,Khok Charoen,khok-charoen
+1603,16,โคกสำโรง,Khok Samrong,khok-samrong
+1604,16,ชัยบาดาล,Chai Badan,chai-badan
+1605,16,ท่าวุ้ง,Tha Wung,tha-wung
+1607,16,ท่าหลวง,Tha Luang,tha-luang
+1606,16,บ้านหมี่,Ban Mi,ban-mi
+1602,16,พัฒนานิคม,Phatthana Nikhom,phatthana-nikhom
+1601,16,เมืองลพบุรี,Mueang Lop Buri,mueang-lop-buri
+1610,16,ลำสนธิ,Lam Sonthi,lam-sonthi
+1608,16,สระโบสถ์,Sa Bot,sa-bot
+1611,16,หนองม่วง,Nong Muang,nong-muang
+5203,52,เกาะคา,Ko Kha,ko-kha
+5205,52,งาว,Ngao,ngao
+5206,52,แจ้ห่ม,Chae Hom,chae-hom
+5208,52,เถิน,Thoen,thoen
+5213,52,เมืองปาน,Mueang Pan,mueang-pan
+5201,52,เมืองลำปาง,Mueang Lampang,mueang-lampang
+5210,52,แม่ทะ,Mae Tha,mae-tha
+5209,52,แม่พริก,Mae Phrik,mae-phrik
+5202,52,แม่เมาะ,Mae Mo,mae-mo
+5207,52,วังเหนือ,Wang Nuea,wang-nuea
+5211,52,สบปราบ,Sop Prap,sop-prap
+5204,52,เสริมงาม,Soem Ngam,soem-ngam
+5212,52,ห้างฉัตร,Hang Chat,hang-chat
+5105,51,ทุ่งหัวช้าง,Thung Hua Chang,thung-hua-chang
+5107,51,บ้านธิ,Ban Thi,ban-thi
+5103,51,บ้านโฮ่ง,Ban Hong,ban-hong
+5106,51,ป่าซาง,Pa Sang,pa-sang
+5101,51,เมืองลำพูน,Mueang Lamphun,mueang-lamphun
+5102,51,แม่ทา,Mae Tha,mae-tha
+5104,51,ลี้,Li,li
+5108,51,เวียงหนองล่อง,Wiang Nong Long,wiang-nong-long
+4203,42,เชียงคาน,Chiang Khan,chiang-khan
+4205,42,ด่านซ้าย,Dan Sai,dan-sai
+4208,42,ท่าลี่,Tha Li,tha-li
+4202,42,นาด้วง,Na Duang,na-duang
+4206,42,นาแห้ว,Na Haeo,na-haeo
+4204,42,ปากชม,Pak Chom,pak-chom
+4212,42,ผาขาว,Pha Khao,pha-khao
+4210,42,ภูกระดึง,Phu Kradueng,phu-kradueng
+4207,42,ภูเรือ,Phu Ruea,phu-ruea
+4211,42,ภูหลวง,Phu Luang,phu-luang
+4201,42,เมืองเลย,Mueang Loei,mueang-loei
+4209,42,วังสะพุง,Wang Saphung,wang-saphung
+4214,42,หนองหิน,Nong Hin,nong-hin
+4213,42,เอราวัณ,Erawan,erawan
+3304,33,กันทรลักษ์,Kantharalak,kantharalak
+3303,33,กันทรารมย์,Kanthararom,kanthararom
+3305,33,ขุขันธ์,Khukhan,khukhan
+3308,33,ขุนหาญ,Khun Han,khun-han
+3315,33,น้ำเกลี้ยง,Nam Kliang,nam-kliang
+3313,33,โนนคูณ,Non Khun,non-khun
+3311,33,บึงบูรพ์,Bueng Bun,bueng-bun
+3319,33,เบญจลักษ์,Benchalak,benchalak
+3307,33,ปรางค์กู่,Prang Ku,prang-ku
+3320,33,พยุห์,Phayu,phayu
+3321,33,โพธิ์ศรีสุวรรณ,Pho Si Suwan,pho-si-suwan
+3306,33,ไพรบึง,Phrai Bueng,phrai-bueng
+3317,33,ภูสิงห์,Phu Sing,phu-sing
+3318,33,เมืองจันทร์,Mueang Chan,mueang-chan
+3301,33,เมืองศรีสะเกษ,Mueang Si Sa Ket,mueang-si-sa-ket
+3302,33,ยางชุมน้อย,Yang Chum Noi,yang-chum-noi
+3309,33,ราษีไศล,Rasi Salai,rasi-salai
+3316,33,วังหิน,Wang Hin,wang-hin
+3314,33,ศรีรัตนะ,Si Rattana,si-rattana
+3322,33,ศิลาลาด,Sila Lat,sila-lat
+3312,33,ห้วยทับทัน,Huai Thap Than,huai-thap-than
+3310,33,อุทุมพรพิสัย,Uthumphon Phisai,uthumphon-phisai
+4703,47,กุดบาก,Kut Bak,kut-bak
+4702,47,กุสุมาลย์,Kusuman,kusuman
+4709,47,คำตากล้า,Kham Ta Kla,kham-ta-kla
+4715,47,โคกศรีสุพรรณ,Khok Si Suphan,khok-si-suphan
+4716,47,เจริญศิลป์,Charoen Sin,charoen-sin
+4714,47,เต่างอย,Tao Ngoi,tao-ngoi
+4707,47,นิคมน้ำอูน,Nikhom Nam Un,nikhom-nam-un
+4710,47,บ้านม่วง,Ban Muang,ban-muang
+4704,47,พรรณานิคม,Phanna Nikhom,phanna-nikhom
+4705,47,พังโคน,Phang Khon,phang-khon
+4717,47,โพนนาแก้ว,Phon Na Kaeo,phon-na-kaeo
+4718,47,ภูพาน,Phu Phan,phu-phan
+4701,47,เมืองสกลนคร,Mueang Sakon Nakhon,mueang-sakon-nakhon
+4708,47,วานรนิวาส,Wanon Niwat,wanon-niwat
+4706,47,วาริชภูมิ,Waritchaphum,waritchaphum
+4712,47,สว่างแดนดิน,Sawang Daen Din,sawang-daen-din
+4713,47,ส่องดาว,Song Dao,song-dao
+4711,47,อากาศอำนวย,Akat Amnuai,akat-amnuai
+9008,90,กระแสสินธุ์,Krasae Sin,krasae-sin
+9016,90,คลองหอยโข่ง,Khlong Hoi Khong,khlong-hoi-khong
+9013,90,ควนเนียง,Khuan Niang,khuan-niang
+9003,90,จะนะ,Chana,chana
+9005,90,เทพา,Thepha,thepha
+9004,90,นาทวี,Na Thawi,na-thawi
+9012,90,นาหม่อม,Na Mom,na-mom
+9014,90,บางกล่ำ,Bang Klam,bang-klam
+9001,90,เมืองสงขลา,Mueang Songkhla,mueang-songkhla
+9007,90,ระโนด,Ranot,ranot
+9009,90,รัตภูมิ,Rattaphum,rattaphum
+9002,90,สทิงพระ,Sathing Phra,sathing-phra
+9010,90,สะเดา,Sadao,sadao
+9006,90,สะบ้าย้อย,Saba Yoi,saba-yoi
+9015,90,สิงหนคร,Singhanakhon,singhanakhon
+9011,90,หาดใหญ่,Hat Yai,hat-yai
+9103,91,ควนกาหลง,Khuan Kalong,khuan-kalong
+9102,91,ควนโดน,Khuan Don,khuan-don
+9104,91,ท่าแพ,Tha Phae,tha-phae
+9106,91,ทุ่งหว้า,Thung Wa,thung-wa
+9107,91,มะนัง,Manang,manang
+9101,91,เมืองสตูล,Mueang Satun,mueang-satun
+9105,91,ละงู,La-ngu,la-ngu
+1102,11,บางบ่อ,Bang Bo,bang-bo
+1103,11,บางพลี,Bang Phli,bang-phli
+1106,11,บางเสาธง,Bang Sao Thong,bang-sao-thong
+1104,11,พระประแดง,Phra Pradaeng,phra-pradaeng
+1105,11,พระสมุทรเจดีย์,Phra Samut Chedi,phra-samut-chedi
+1101,11,เมืองสมุทรปราการ,Mueang Samut Prakan,mueang-samut-prakan
+7502,75,บางคนที,Bang Khonthi,bang-khonthi
+7501,75,เมืองสมุทรสงคราม,Mueang Samut Songkhram,mueang-samut-songkhram
+7503,75,อัมพวา,Amphawa,amphawa
+7402,74,กระทุ่มแบน,Krathum Baen,krathum-baen
+7403,74,บ้านแพ้ว,Ban Phaeo,ban-phaeo
+7401,74,เมืองสมุทรสาคร,Mueang Samut Sakhon,mueang-samut-sakhon
+2707,27,เขาฉกรรจ์,Khao Chakan,khao-chakan
+2702,27,คลองหาด,Khlong Hat,khlong-hat
+2708,27,โคกสูง,Khok Sung,khok-sung
+2703,27,ตาพระยา,Ta Phraya,ta-phraya
+2701,27,เมืองสระแก้ว,Mueang Sa Kaeo,mueang-sa-kaeo
+2704,27,วังน้ำเย็น,Wang Nam Yen,wang-nam-yen
+2709,27,วังสมบูรณ์,Wang Sombun,wang-sombun
+2705,27,วัฒนานคร,Watthana Nakhon,watthana-nakhon
+2706,27,อรัญประเทศ,Aranyaprathet,aranyaprathet
+1902,19,แก่งคอย,Kaeng Khoi,kaeng-khoi
+1913,19,เฉลิมพระเกียรติ,Chaloem Phra Kiat,chaloem-phra-kiat
+1907,19,ดอนพุด,Don Phut,don-phut
+1906,19,บ้านหมอ,Ban Mo,ban-mo
+1909,19,พระพุทธบาท,Phra Phutthabat,phra-phutthabat
+1911,19,มวกเหล็ก,Muak Lek,muak-lek
+1901,19,เมืองสระบุรี,Mueang Saraburi,mueang-saraburi
+1912,19,วังม่วง,Wang Muang,wang-muang
+1904,19,วิหารแดง,Wihan Daeng,wihan-daeng
+1910,19,เสาไห้,Sao Hai,sao-hai
+1903,19,หนองแค,Nong Khae,nong-khae
+1905,19,หนองแซง,Nong Saeng,nong-saeng
+1908,19,หนองโดน,Nong Don,nong-don
+1703,17,ค่ายบางระจัน,Khai Bang Rachan,khai-bang-rachan
+1705,17,ท่าช้าง,Tha Chang,tha-chang
+1702,17,บางระจัน,Bang Rachan,bang-rachan
+1704,17,พรหมบุรี,Phrom Buri,phrom-buri
+1701,17,เมืองสิงห์บุรี,Mueang Sing Buri,mueang-sing-buri
+1706,17,อินทร์บุรี,In Buri,in-buri
+6404,64,กงไกรลาศ,Kong Krailat,kong-krailat
+6403,64,คีรีมาศ,Khiri Mat,khiri-mat
+6409,64,ทุ่งเสลี่ยม,Thung Saliam,thung-saliam
+6402,64,บ้านด่านลานหอย,Ban Dan Lan Hoi,ban-dan-lan-hoi
+6401,64,เมืองสุโขทัย,Mueang Sukhothai,mueang-sukhothai
+6408,64,ศรีนคร,Si Nakhon,si-nakhon
+6405,64,ศรีสัชนาลัย,Si Satchanalai,si-satchanalai
+6406,64,ศรีสำโรง,Si Samrong,si-samrong
+6407,64,สวรรคโลก,Sawankhalok,sawankhalok
+7206,72,ดอนเจดีย์,Don Chedi,don-chedi
+7203,72,ด่านช้าง,Dan Chang,dan-chang
+7202,72,เดิมบางนางบวช,Doem Bang Nang Buat,doem-bang-nang-buat
+7204,72,บางปลาม้า,Bang Pla Ma,bang-pla-ma
+7201,72,เมืองสุพรรณบุรี,Mueang Suphan Buri,mueang-suphan-buri
+7205,72,ศรีประจันต์,Si Prachan,si-prachan
+7207,72,สองพี่น้อง,Song Phi Nong,song-phi-nong
+7208,72,สามชุก,Sam Chuk,sam-chuk
+7210,72,หนองหญ้าไซ,Nong Ya Sai,nong-ya-sai
+7209,72,อู่ทอง,U Thong,u-thong
+8402,84,กาญจนดิษฐ์,Kanchanadit,kanchanadit
+8405,84,เกาะพะงัน,Ko Pha-ngan,ko-pha-ngan
+8404,84,เกาะสมุย,Ko Samui,ko-samui
+8408,84,คีรีรัฐนิคม,Khiri Rat Nikhom,khiri-rat-nikhom
+8414,84,เคียนซา,Khian Sa,khian-sa
+8418,84,ชัยบุรี,Chai Buri,chai-buri
+8406,84,ไชยา,Chaiya,chaiya
+8403,84,ดอนสัก,Don Sak,don-sak
+8411,84,ท่าฉาง,Tha Chang,tha-chang
+8407,84,ท่าชนะ,Tha Chana,tha-chana
+8409,84,บ้านตาขุน,Ban Ta Khun,ban-ta-khun
+8413,84,บ้านนาเดิม,Ban Na Doem,ban-na-doem
+8412,84,บ้านนาสาร,Ban Na San,ban-na-san
+8410,84,พนม,Phanom,phanom
+8416,84,พระแสง,Phrasaeng,phrasaeng
+8417,84,พุนพิน,Phunphin,phunphin
+8401,84,เมืองสุราษฎร์ธานี,Mueang Surat Thani,mueang-surat-thani
+8419,84,วิภาวดี,Vibhavadi,vibhavadi
+8415,84,เวียงสระ,Wiang Sa,wiang-sa
+3206,32,กาบเชิง,Kap Choeng,kap-choeng
+3216,32,เขวาสินรินทร์,Khwao Sinrin,khwao-sinrin
+3204,32,จอมพระ,Chom Phra,chom-phra
+3202,32,ชุมพลบุรี,Chumphon Buri,chumphon-buri
+3203,32,ท่าตูม,Tha Tum,tha-tum
+3217,32,โนนนารายณ์,Non Narai,non-narai
+3213,32,บัวเชด,Buachet,buachet
+3205,32,ปราสาท,Prasat,prasat
+3214,32,พนมดงรัก,Phanom Dong Rak,phanom-dong-rak
+3201,32,เมืองสุรินทร์,Mueang Surin,mueang-surin
+3207,32,รัตนบุรี,Rattanaburi,rattanaburi
+3211,32,ลำดวน,Lamduan,lamduan
+3215,32,ศรีณรงค์,Si Narong,si-narong
+3209,32,ศีขรภูมิ,Sikhoraphum,sikhoraphum
+3208,32,สนม,Sanom,sanom
+3210,32,สังขะ,Sangkha,sangkha
+3212,32,สำโรงทาบ,Samrong Thap,samrong-thap
+4302,43,ท่าบ่อ,Tha Bo,tha-bo
+4315,43,เฝ้าไร่,Fao Rai,fao-rai
+4317,43,โพธิ์ตาก,Pho Tak,pho-tak
+4305,43,โพนพิสัย,Phon Phisai,phon-phisai
+4301,43,เมืองหนองคาย,Mueang Nong Khai,mueang-nong-khai
+4316,43,รัตนวาปี,Rattanawapi,rattanawapi
+4307,43,ศรีเชียงใหม่,Si Chiang Mai,si-chiang-mai
+4314,43,สระใคร,Sakhrai,sakhrai
+4308,43,สังคม,Sangkhom,sangkhom
+3902,39,นากลาง,Na Klang,na-klang
+3906,39,นาวัง,Na Wang,na-wang
+3903,39,โนนสัง,Non Sang,non-sang
+3901,39,เมืองหนองบัวลำภู,Mueang Nong Bua Lam Phu,mueang-nong-bua-lam-phu
+3904,39,ศรีบุญเรือง,Si Bun Rueang,si-bun-rueang
+3905,39,สุวรรณคูหา,Suwannakhuha,suwannakhuha
+1502,15,ไชโย,Chaiyo,chaiyo
+1503,15,ป่าโมก,Pa Mok,pa-mok
+1504,15,โพธิ์ทอง,Pho Thong,pho-thong
+1501,15,เมืองอ่างทอง,Mueang Ang Thong,mueang-ang-thong
+1506,15,วิเศษชัยชาญ,Wiset Chai Chan,wiset-chai-chan
+1507,15,สามโก้,Samko,samko
+1505,15,แสวงหา,Sawaeng Ha,sawaeng-ha
+3702,37,ชานุมาน,Chanuman,chanuman
+3703,37,ปทุมราชวงศา,Pathum Ratchawongsa,pathum-ratchawongsa
+3704,37,พนา,Phana,phana
+3701,37,เมืองอำนาจเจริญ,Mueang Amnat Charoen,mueang-amnat-charoen
+3707,37,ลืออำนาจ,Lue Amnat,lue-amnat
+3705,37,เสนางคนิคม,Senangkhanikhom,senangkhanikhom
+3706,37,หัวตะพาน,Hua Taphan,hua-taphan
+4102,41,กุดจับ,Kut Chap,kut-chap
+4104,41,กุมภวาปี,Kumphawapi,kumphawapi
+4124,41,กู่แก้ว,Ku Kaeo,ku-kaeo
+4108,41,ไชยวาน,Chai Wan,chai-wan
+4107,41,ทุ่งฝน,Thung Fon,thung-fon
+4122,41,นายูง,Na Yung,na-yung
+4118,41,น้ำโสม,Nam Som,nam-som
+4105,41,โนนสะอาด,Non Sa-at,non-sa-at
+4111,41,บ้านดุง,Ban Dung,ban-dung
+4117,41,บ้านผือ,Ban Phue,ban-phue
+4125,41,ประจักษ์ศิลปาคม,Prachak Sinlapakhom,prachak-sinlapakhom
+4123,41,พิบูลย์รักษ์,Phibun Rak,phibun-rak
+4119,41,เพ็ญ,Phen,phen
+4101,41,เมืองอุดรธานี,Mueang Udon Thani,mueang-udon-thani
+4110,41,วังสามหมอ,Wang Sam Mo,wang-sam-mo
+4109,41,ศรีธาตุ,Si That,si-that
+4120,41,สร้างคอม,Sang Khom,sang-khom
+4103,41,หนองวัวซอ,Nong Wua So,nong-wua-so
+4121,41,หนองแสง,Nong Saeng,nong-saeng
+4106,41,หนองหาน,Nong Han,nong-han
+5302,53,ตรอน,Tron,tron
+5309,53,ทองแสนขัน,Thong Saen Khan,thong-saen-khan
+5303,53,ท่าปลา,Tha Pla,tha-pla
+5304,53,น้ำปาด,Nam Pat,nam-pat
+5306,53,บ้านโคก,Ban Khok,ban-khok
+5307,53,พิชัย,Phichai,phichai
+5305,53,ฟากท่า,Fak Tha,fak-tha
+5301,53,เมืองอุตรดิตถ์,Mueang Uttaradit,mueang-uttaradit
+5308,53,ลับแล,Laplae,laplae
+6102,61,ทัพทัน,Thap Than,thap-than
+6106,61,บ้านไร่,Ban Rai,ban-rai
+6101,61,เมืองอุทัยธานี,Mueang Uthai Thani,mueang-uthai-thani
+6107,61,ลานสัก,Lan Sak,lan-sak
+6103,61,สว่างอารมณ์,Sawang Arom,sawang-arom
+6105,61,หนองขาหย่าง,Nong Khayang,nong-khayang
+6104,61,หนองฉาง,Nong Chang,nong-chang
+6108,61,ห้วยคต,Huai Khot,huai-khot
+3412,34,กุดข้าวปุ้น,Kut Khaopun,kut-khaopun
+3405,34,เขมราฐ,Khemarat,khemarat
+3404,34,เขื่องใน,Khueang Nai,khueang-nai
+3403,34,โขงเจียม,Khong Chiam,khong-chiam
+3424,34,ดอนมดแดง,Don Mot Daeng,don-mot-daeng
+3407,34,เดชอุดม,Det Udom,det-udom
+3411,34,ตระการพืชผล,Trakan Phuet Phon,trakan-phuet-phon
+3420,34,ตาลสุม,Tan Sum,tan-sum
+3426,34,ทุ่งศรีอุดม,Thung Si Udom,thung-si-udom
+3408,34,นาจะหลวย,Na Chaluai,na-chaluai
+3430,34,นาตาล,Na Tan,na-tan
+3429,34,นาเยีย,Na Yia,na-yia
+3433,34,น้ำขุ่น,Nam Khun,nam-khun
+3409,34,น้ำยืน,Nam Yuen,nam-yuen
+3410,34,บุณฑริก,Buntharik,buntharik
+3419,34,พิบูลมังสาหาร,Phibun Mangsahan,phibun-mangsahan
+3421,34,โพธิ์ไทร,Pho Sai,pho-sai
+3414,34,ม่วงสามสิบ,Muang Sam Sip,muang-sam-sip
+3401,34,เมืองอุบลราชธานี,Mueang Ubon Ratchathani,mueang-ubon-ratchathani
+3415,34,วารินชำราบ,Warin Chamrap,warin-chamrap
+3402,34,ศรีเมืองใหม่,Si Mueang Mai,si-mueang-mai
+3432,34,สว่างวีระวงศ์,Sawang Wirawong,sawang-wirawong
+3422,34,สำโรง,Samrong,samrong
+3425,34,สิรินธร,Sirindhorn,sirindhorn
+3431,34,เหล่าเสือโก้ก,Lao Suea Kok,lao-suea-kok
