@@ -12,6 +12,7 @@ The data contract grew DOPA codes and region fields, and the relational ids chan
 - 0.1.0 assigned sequential ids to those tables in row order. Any foreign key, join, or cached lookup built on the 0.1.0 numbers must be re-mapped, and `provinces.id` is no longer 1..77.
 - `postal-codes` keeps its 0.1.0 columns, but its `subdistrictId` values changed with `subdistricts.id`, so rows that used to point at a sequential subdistrict id now hold subdistrict codes.
 - Writing 0.1.0-shaped data into a 2.0.0 schema is not a supported upgrade path. Regenerate the outputs and migrate stored ids.
+- Relational outputs can hold fewer rows than the combined outputs: a canonical record missing any of the three codes is excluded from the relational layer, so the two row counts no longer match.
 
 ### Added
 
@@ -27,11 +28,17 @@ The data contract grew DOPA codes and region fields, and the relational ids chan
 - `--version` now reads the version from `package.json` through `createRequire`, replacing the hardcoded `0.1.0` string, so the CLI and the package can no longer disagree.
 - `README.md`, `README.en.md`, and `AGENTS.md` document the code contract, the region fields, and the breaking id change.
 
+### Fixed
+
+- Relational identity came from the Thai name and now comes from the DOPA code: `provinces` groups on `provinceId`, `districts` on `districtId`, and `subdistricts` on `subdistrictId`. Sibling codes that shared a name used to collapse into one row, and the second code disappeared; both rows now stay.
+- A record missing any of `provinceId`, `districtId`, or `subdistrictId` is excluded from all four relational outputs, kept in the combined outputs, and reported once on stderr, for example `thai-geo-db: warning: excluded 2 records with a missing province, district or subdistrict code from the relational outputs; they appear only in the combined files.`
+
 ### Unchanged
 
 - `dist/thai-postal-codes.txt` is unchanged and carries no codes: four tab-separated columns (subdistrict, district, province, `postalCode`) with no header and no region fields.
 - `postal_codes` keeps its 0.1.0 column set: a sequential junction `id`, `subdistrictId`, and `postalCode`.
 - Postal codes remain strings, slugs keep their 0.1.0 rules and styles, and no CLI flag was added or removed.
+- Slugs carry no uniqueness constraint and can collide: districts `1413` บางซ้าย and `1404` บางไทร both slug to `bang-sai`, and subdistricts `500911` แม่ข่า and `500910` แม่คะ both slug to `mae-kha`. Join on the DOPA code, not on a slug.
 - `id` on a canonical record is still the running record number in canonical output order. One subdistrict can hold several postal codes, so it is not a DOPA code.
 
 ### Verified against the committed workbook
@@ -39,6 +46,7 @@ The data contract grew DOPA codes and region fields, and the relational ids chan
 - `Table4` holds 7,537 postal-code rows; `ThepExcelTambon` holds 7,436 rows with 7,436 unique `TambonID`.
 - The `TambonID` join misses 0 rows and yields 77 distinct `ProvinceID` values and 928 distinct `DistrictID` values.
 - The region columns hold 0 empty cells, and the two columns shared with `Table4` disagree on 0 rows.
+- No same-name siblings: 0 districts share a name inside one province, 0 subdistricts share a name inside one district, and no province name carries two province codes.
 
 ## 0.1.0
 

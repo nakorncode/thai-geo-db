@@ -179,20 +179,18 @@ test('carries the three region fields on provinces rows', () => {
   });
 });
 
-test('leaves missing DOPA codes null instead of guessing', () => {
+test('excludes records missing a DOPA code from the relational model', () => {
   const data = toRelationalData([
     { ...records[0], provinceId: undefined, districtId: null, subdistrictId: '' },
-    { ...records[2], provinceId: undefined }
+    { ...records[2], provinceId: undefined },
+    records[2]
   ]);
 
-  assert.strictEqual(data.provinces[0].id, null);
-  assert.strictEqual(data.districts[0].id, null);
-  assert.strictEqual(data.districts[0].provinceId, null);
-  assert.strictEqual(data.subdistricts[0].id, null);
-  assert.strictEqual(data.subdistricts[0].districtId, null);
-  assert.strictEqual(data.postalCodes[0].subdistrictId, null);
-  assert.strictEqual(data.postalCodes[0].id, 1);
-  assert.strictEqual(data.provinces[1].id, null);
+  assert.strictEqual(data.droppedRecords, 2);
+  assert.deepStrictEqual(data.provinces.map((row) => row.id), [50]);
+  assert.deepStrictEqual(data.districts.map((row) => row.id), [5001]);
+  assert.deepStrictEqual(data.subdistricts.map((row) => row.id), [500101]);
+  assert.deepStrictEqual(data.postalCodes, [{ id: 1, subdistrictId: 500101, postalCode: '50200' }]);
 });
 
 test('decides codes exactly like normalizeCode', () => {
@@ -206,17 +204,49 @@ test('decides codes exactly like normalizeCode', () => {
     const data = toRelationalData([hostile]);
     const rendered = expected === null ? 'NULL' : String(expected);
 
-    assert.strictEqual(data.provinces[0].id, expected);
-    assert.strictEqual(data.districts[0].id, expected);
-    assert.strictEqual(data.subdistricts[0].id, expected);
-    assert.strictEqual(data.postalCodes[0].subdistrictId, expected);
+    if (expected === null) {
+      assert.strictEqual(data.droppedRecords, 1);
+      assert.deepStrictEqual([data.provinces, data.districts, data.subdistricts, data.postalCodes], [[], [], [], []]);
+    } else {
+      assert.strictEqual(data.droppedRecords, 0);
+      assert.strictEqual(data.provinces[0].id, expected);
+      assert.strictEqual(data.districts[0].id, expected);
+      assert.strictEqual(data.subdistricts[0].id, expected);
+      assert.strictEqual(data.postalCodes[0].subdistrictId, expected);
+    }
 
     const sql = toPostgresql([hostile]);
     assert.match(sql, new RegExp(`, ${rendered}, ${rendered}, ${rendered}, 'ภาคกลาง'`));
 
     const script = toMongodbRelational([hostile]);
-    assert.match(script, new RegExp(`"provinceId": ${rendered === 'NULL' ? 'null' : rendered}`));
+    if (expected === null) {
+      assert.match(script, /db\.getCollection\("provinces"\)\.insertMany\(\[\]\);/);
+    } else {
+      assert.match(script, new RegExp(`"provinceId": ${rendered}`));
+    }
   }
+});
+
+test('keys districts and subdistricts on the code, not the Thai name', () => {
+  const siblingDistricts = toRelationalData([
+    { ...records[0] },
+    { ...records[0], districtId: 1002, subdistrictId: 100201, subdistrict: 'ตลาดยอด', subdistrictEn: 'Talat Yot', subdistrictSlug: 'ตลาดยอด' }
+  ]);
+
+  assert.strictEqual(siblingDistricts.droppedRecords, 0);
+  assert.strictEqual(siblingDistricts.districts.length, 2);
+  assert.deepStrictEqual(siblingDistricts.districts.map((row) => row.id), [1001, 1002]);
+  assert.deepStrictEqual(siblingDistricts.districts.map((row) => row.name), ['พระนคร', 'พระนคร']);
+
+  const siblingSubdistricts = toRelationalData([
+    { ...records[0] },
+    { ...records[0], subdistrictId: 100199 }
+  ]);
+
+  assert.strictEqual(siblingSubdistricts.districts.length, 1);
+  assert.strictEqual(siblingSubdistricts.subdistricts.length, 2);
+  assert.deepStrictEqual(siblingSubdistricts.subdistricts.map((row) => row.id), [100101, 100199]);
+  assert.deepStrictEqual(siblingSubdistricts.subdistricts.map((row) => row.name), ['พระบรมมหาราชวัง', 'พระบรมมหาราชวัง']);
 });
 
 test('generates relational postgresql sql', () => {
@@ -378,6 +408,49 @@ test('keeps both dbLayout modes working for every db format', async () => {
     assert.match(await readFile(path.join(directory, 'relational', 'sql', 'mysql-relational.sql'), 'utf8'), /CREATE TABLE IF NOT EXISTS `provinces`/);
     await assert.rejects(readFile(path.join(directory, 'relational', 'sql', 'mysql.sql'), 'utf8'), /ENOENT/);
   } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
+test('drops a record missing a code from relational files only and warns once', async () => {
+  const directory = await mkdtemp(path.join(os.tmpdir(), 'thai-geo-db-'));
+  const originalWrite = process.stderr.write;
+  const warnings = [];
+
+  try {
+    process.stderr.write = (chunk) => {
+      warnings.push(String(chunk));
+      return true;
+    };
+    try {
+      await generateOutputs([records[2], { ...records[3], districtId: null }], { outputDir: directory, formats: ['json', 'csv'] });
+    } finally {
+      process.stderr.write = originalWrite;
+    }
+
+    const provinces = JSON.parse(await readFile(path.join(directory, 'relational', 'provinces.json'), 'utf8'));
+    const districts = JSON.parse(await readFile(path.join(directory, 'relational', 'districts.json'), 'utf8'));
+    const subdistricts = JSON.parse(await readFile(path.join(directory, 'relational', 'subdistricts.json'), 'utf8'));
+    const postalCodes = JSON.parse(await readFile(path.join(directory, 'relational', 'postal-codes.json'), 'utf8'));
+
+    assert.deepStrictEqual(provinces.map((row) => row.id), [50]);
+    assert.deepStrictEqual(districts.map((row) => row.id), [5001]);
+    assert.deepStrictEqual(subdistricts.map((row) => row.id), [500101]);
+    assert.deepStrictEqual(postalCodes.map((row) => row.subdistrictId), [500101]);
+
+    const combined = JSON.parse(await readFile(path.join(directory, 'thai-postal-codes.json'), 'utf8'));
+    assert.strictEqual(combined.length, 2);
+    assert.deepStrictEqual(combined.map((record) => record.subdistrict), ['ศรีภูมิ', 'ระแหง']);
+    assert.strictEqual(combined[1].districtId, null);
+
+    const csv = await readFile(path.join(directory, 'thai-postal-codes.csv'), 'utf8');
+    assert.strictEqual(csv.trim().split('\n').length, 3);
+    assert.match(csv, /^4,ตาก,Tak,เมืองตาก,Mueang Tak,ระแหง,Rahaeng,63,,630101,ภาคตะวันตก,ภาคเหนือ,ภาคเหนือ,ต่างจังหวัด,63000,ตาก,เมืองตาก,ระแหง$/m);
+
+    assert.strictEqual(warnings.length, 1);
+    assert.match(warnings[0], /^thai-geo-db: warning: excluded 1 record with a missing province, district or subdistrict code from the relational outputs; it appears only in the combined files\.\n$/);
+  } finally {
+    process.stderr.write = originalWrite;
     await rm(directory, { recursive: true, force: true });
   }
 });

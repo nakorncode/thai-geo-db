@@ -165,6 +165,8 @@ npx thai-geo-db build --format postgresql mysql mongodb
 
 ค่า default คือ `slug-case` โดยใช้ชื่อภาษาอังกฤษก่อน ถ้าไม่มีจึง fallback เป็นภาษาไทย
 
+slug มาจากชื่อและไม่ unique: อำเภอ `1413` บางซ้าย กับ `1404` บางไทร ได้ slug `bang-sai` เหมือนกัน และตำบล `500911` แม่ข่า กับ `500910` แม่คะ ได้ slug `mae-kha` เหมือนกัน เวลา join ให้ใช้รหัส DOPA ไม่ใช้ slug
+
 เลือก style ได้:
 
 ```bash
@@ -205,6 +207,12 @@ npx thai-geo-db build --format postgresql --db-layout relational
 - `districts` (id คือรหัสอำเภอ, `province_id` คือรหัสจังหวัด)
 - `subdistricts` (id คือรหัสตำบล, `district_id` คือรหัสอำเภอ)
 - `postal_codes` (id เป็นเลขรันของตารางกลาง, `subdistrict_id` คือรหัสตำบล)
+
+แถวของ relational ใช้รหัส DOPA เป็นตัวตน ไม่ใช้ชื่อภาษาไทย: `provinces` รวมแถวด้วย `provinceId`, `districts` ด้วย `districtId` และ `subdistricts` ด้วย `subdistrictId` สองหน่วยงานที่ชื่อซ้ำกันจึงยังเป็นสองแถว ไฟล์ SQL ยังคง unique ของชื่อไว้ (`provinces.name` และหนึ่งชื่อต่อหนึ่งพ่อใน `districts` กับ `subdistricts`) ชื่อซ้ำในพ่อเดียวกันจึงถูก reject ตอน load และถือเป็นข้อมูลต้นทางที่ต้องแก้ที่ต้นทาง ส่วน record ที่ขาดรหัสใดรหัสหนึ่งในสามรหัสจะไม่มีคีย์ในโมเดลนี้ จึงไม่ถูกใส่ใน output relational ทั้งสี่แบบ ขณะที่ไฟล์ combined ยังมีทุก record ไฟล์ relational จึงมีจำนวนแถวน้อยกว่า combined ได้ เมื่อมี record ที่ถูกตัดออก `build` จะเขียน warning หนึ่งบรรทัดทาง stderr เช่น
+
+```text
+thai-geo-db: warning: excluded 2 records with a missing province, district or subdistrict code from the relational outputs; they appear only in the combined files.
+```
 
 ## ปรับชื่อ Table และ Column
 

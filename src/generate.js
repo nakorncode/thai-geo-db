@@ -21,6 +21,11 @@ export async function generateOutputs(records, options = {}) {
   const formats = normalizeFormats(options.formats);
   const written = [];
 
+  const { droppedRecords } = toRelationalData(records);
+  if (droppedRecords > 0) {
+    warnDroppedRecords(droppedRecords);
+  }
+
   if (options.cleanOutput) {
     await rm(outputDir, { recursive: true, force: true });
   }
@@ -57,6 +62,15 @@ function normalizeFormats(formats) {
     return ['json', 'jsonl', 'csv', 'txt', 'yaml', 'postgresql', 'mysql', 'mongodb'];
   }
   return Array.isArray(formats) ? formats : String(formats).split(',').map((format) => format.trim()).filter(Boolean);
+}
+
+function warnDroppedRecords(count) {
+  const noun = count === 1 ? 'record' : 'records';
+  const pronoun = count === 1 ? 'it appears' : 'they appear';
+  process.stderr.write(
+    `thai-geo-db: warning: excluded ${count} ${noun} with a missing province, district or subdistrict code ` +
+    `from the relational outputs; ${pronoun} only in the combined files.\n`
+  );
 }
 
 async function writeJsonOutputs(records, outputDir) {
@@ -400,13 +414,25 @@ export function toRelationalData(records) {
   const districtRows = new Map();
   const subdistrictRows = new Map();
   const postalCodeKeys = new Set();
+  let droppedRecords = 0;
 
   for (const record of records) {
-    const provinceKey = record.province;
-    let province = provinceRows.get(provinceKey);
+    const provinceId = normalizeCode(record.provinceId);
+    const districtId = normalizeCode(record.districtId);
+    const subdistrictId = normalizeCode(record.subdistrictId);
+
+    // Identity is the DOPA code, never the Thai name: two sibling codes sharing a
+    // name stay two rows. A record without all three codes has no place in a
+    // code-keyed model and is left to the combined outputs.
+    if (provinceId === null || districtId === null || subdistrictId === null) {
+      droppedRecords += 1;
+      continue;
+    }
+
+    let province = provinceRows.get(provinceId);
     if (!province) {
       province = {
-        id: normalizeCode(record.provinceId),
+        id: provinceId,
         name: record.province,
         nameEn: record.provinceEn,
         slug: record.provinceSlug,
@@ -414,46 +440,44 @@ export function toRelationalData(records) {
         regionGroup: record.regionGroup ?? null,
         tourismRegion: record.tourismRegion ?? null
       };
-      provinceRows.set(provinceKey, province);
+      provinceRows.set(provinceId, province);
       provinces.push(province);
     }
 
-    const districtKey = `${provinceKey}\u001f${record.district}`;
-    let district = districtRows.get(districtKey);
+    let district = districtRows.get(districtId);
     if (!district) {
       district = {
-        id: normalizeCode(record.districtId),
+        id: districtId,
         provinceId: province.id,
         name: record.district,
         nameEn: record.districtEn,
         slug: record.districtSlug
       };
-      districtRows.set(districtKey, district);
+      districtRows.set(districtId, district);
       districts.push(district);
     }
 
-    const subdistrictKey = `${districtKey}\u001f${record.subdistrict}`;
-    let subdistrict = subdistrictRows.get(subdistrictKey);
+    let subdistrict = subdistrictRows.get(subdistrictId);
     if (!subdistrict) {
       subdistrict = {
-        id: normalizeCode(record.subdistrictId),
+        id: subdistrictId,
         districtId: district.id,
         name: record.subdistrict,
         nameEn: record.subdistrictEn,
         slug: record.subdistrictSlug
       };
-      subdistrictRows.set(subdistrictKey, subdistrict);
+      subdistrictRows.set(subdistrictId, subdistrict);
       subdistricts.push(subdistrict);
     }
 
-    const postalCodeKey = `${subdistrictKey}\u001f${record.postalCode}`;
+    const postalCodeKey = `${subdistrictId}\u001f${record.postalCode}`;
     if (!postalCodeKeys.has(postalCodeKey)) {
       postalCodeKeys.add(postalCodeKey);
       postalCodes.push({ id: postalCodes.length + 1, subdistrictId: subdistrict.id, postalCode: record.postalCode });
     }
   }
 
-  return { provinces, districts, subdistricts, postalCodes };
+  return { provinces, districts, subdistricts, postalCodes, droppedRecords };
 }
 
 async function writePostgresqlOutputs(records, outputDir, options = {}) {

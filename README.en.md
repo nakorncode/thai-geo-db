@@ -58,6 +58,8 @@ npx thai-geo-db extract --slug-style UPPER_UNDERSCORE_CASE
 
 The default is `slug-case`. Slugs use English names first and fall back to Thai when English is unavailable.
 
+Slugs are derived from names and are not unique: districts `1413` บางซ้าย and `1404` บางไทร both produce `bang-sai`, and subdistricts `500911` แม่ข่า and `500910` แม่คะ both produce `mae-kha`. Join on the DOPA code, never on a slug.
+
 ## Build All Outputs
 
 ```bash
@@ -113,6 +115,12 @@ Relational output:
 - `districts` (id is the DOPA district code, `province_id` is the province code)
 - `subdistricts` (id is the DOPA subdistrict code, `district_id` is the district code)
 - `postal_codes` (id is a sequential junction id, `subdistrict_id` is the subdistrict code)
+
+Relational rows are keyed on the DOPA code, never on the Thai name: `provinces` groups on `provinceId`, `districts` on `districtId`, and `subdistricts` on `subdistrictId`, so two sibling entities that share a name stay two rows. The SQL seed keeps its name-uniqueness constraints (`provinces.name`, and one name per parent in `districts` and `subdistricts`), so a same-parent duplicate name is rejected on load as a source-data error to fix upstream. A record missing any of the three codes has no key in that model, so it is left out of the four relational outputs while the combined files keep every record. Relational files can therefore hold fewer rows than the combined files. When a record is excluded, `build` writes one warning line to stderr, for example:
+
+```text
+thai-geo-db: warning: excluded 2 records with a missing province, district or subdistrict code from the relational outputs; they appear only in the combined files.
+```
 
 ## Custom SQL Example
 
