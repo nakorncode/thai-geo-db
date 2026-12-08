@@ -1,263 +1,114 @@
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import test from 'node:test';
-import { fileURLToPath } from 'node:url';
 import { extractPostalCodesFromXlsx } from '../src/extract.js';
-import { normalizeRecords } from '../src/normalize.js';
+import { normalizePostalCode, normalizeRecords, toSlug } from '../src/normalize.js';
+import { RECORD_FIELDS } from '../src/schema.js';
+import { compare, validate } from '../src/update.js';
 
-const testDirectory = path.dirname(fileURLToPath(import.meta.url));
-const fixturePath = path.join(testDirectory, 'fixtures', 'postal-codes.fixture.xlsx');
-const sourcePath = path.join(testDirectory, '..', 'sources', 'thai-postal-codes.xlsx');
+const fixturePath = path.join(import.meta.dirname, 'fixtures', 'postal-codes.fixture.xlsx');
+const sourcePath = path.join(import.meta.dirname, '..', 'sources', 'thai-postal-codes.xlsx');
 
-const CANONICAL_KEYS = [
-  'id',
-  'provinceId',
-  'province',
-  'provinceEn',
-  'districtId',
-  'district',
-  'districtEn',
-  'subdistrictId',
-  'subdistrict',
-  'subdistrictEn',
-  'postalCode',
-  'region',
-  'regionGroup',
-  'tourismRegion',
-  'bangkokMetropolitan',
-  'provinceSlug',
-  'districtSlug',
-  'subdistrictSlug'
-];
+// Extracted once: the committed workbook is large and every test only reads it.
+const committed = extractPostalCodesFromXlsx(sourcePath);
 
-// The fixture master table has TambonID but no ProvinceID, DistrictID, or region columns,
-// so these six fields must arrive as null rather than undefined or a guess.
-const MISSING_IN_FIXTURE = [
-  'provinceId',
-  'districtId',
-  'region',
-  'regionGroup',
-  'tourismRegion',
-  'bangkokMetropolitan'
-];
+const row = (overrides) => ({
+  province: 'เชียงใหม่',
+  district: 'ฝาง',
+  subdistrict: 'เวียง',
+  postalCode: '50110',
+  ...overrides
+});
 
-// assert.strictEqual(null, undefined) throws, and the key check catches a dropped property,
-// so a regression from null to undefined cannot stay green here.
-function assertNullField(record, field) {
-  assert.ok(Object.hasOwn(record, field), `${field} must be present on record ${record.id}, not undefined`);
-  assert.strictEqual(record[field], null, `${field} must be null on record ${record.id}, not undefined`);
-}
+test('reads the postal code table and joins English names from the tambon table', async () => {
+  const records = await extractPostalCodesFromXlsx(fixturePath);
 
-// undefined disappears from JSON.stringify entirely, which would silently strip the key
-// from dist/thai-postal-codes.json; this asserts every expected key survives a round trip.
-function assertKeysSurviveJson(record, fields) {
-  const roundTripped = JSON.parse(JSON.stringify(record));
-  assert.deepStrictEqual(
-    Object.keys(roundTripped).filter((key) => fields.includes(key)),
-    fields
+  assert.deepEqual(
+    records.map((record) => [record.province, record.postalCode, record.tambonId, record.fullSlug]),
+    [
+      ['กรุงเทพมหานคร', '10200', '100101', 'bangkok/phra-nakhon/phra-borom-maha-ratchawang'],
+      ['เชียงใหม่', '50200', '500101', 'chiang-mai/mueang-chiang-mai/si-phum']
+    ]
   );
-}
+});
 
-test('extracts and normalizes rows from table named รหัสไปรษณีย์', async () => {
-  const records = await extractPostalCodesFromXlsx(fixturePath, { tableName: 'รหัสไปรษณีย์' });
+test('every committed record has every field, in schema order', async () => {
+  const records = await committed;
 
-  assert.deepStrictEqual(records, [
-    {
-      id: 1,
-      provinceId: null,
-      province: 'กรุงเทพมหานคร',
-      provinceEn: 'Bangkok',
-      districtId: null,
-      district: 'พระนคร',
-      districtEn: 'Phra Nakhon',
-      subdistrictId: 100101,
-      subdistrict: 'พระบรมมหาราชวัง',
-      subdistrictEn: 'Phra Borom Maha Ratchawang',
-      postalCode: '10200',
-      region: null,
-      regionGroup: null,
-      tourismRegion: null,
-      bangkokMetropolitan: null,
-      provinceSlug: 'bangkok',
-      districtSlug: 'phra-nakhon',
-      subdistrictSlug: 'phra-borom-maha-ratchawang'
-    },
-    {
-      id: 2,
-      provinceId: null,
-      province: 'เชียงใหม่',
-      provinceEn: 'Chiang Mai',
-      districtId: null,
-      district: 'เมืองเชียงใหม่',
-      districtEn: 'Mueang Chiang Mai',
-      subdistrictId: 500101,
-      subdistrict: 'ศรีภูมิ',
-      subdistrictEn: 'Si Phum',
-      postalCode: '50200',
-      region: null,
-      regionGroup: null,
-      tourismRegion: null,
-      bangkokMetropolitan: null,
-      provinceSlug: 'chiang-mai',
-      districtSlug: 'mueang-chiang-mai',
-      subdistrictSlug: 'si-phum'
-    }
-  ]);
-
+  assert.ok(records.length >= 7000);
   for (const record of records) {
-    for (const field of MISSING_IN_FIXTURE) {
-      assertNullField(record, field);
-    }
-  }
-
-  assertKeysSurviveJson(records[0], MISSING_IN_FIXTURE);
-});
-
-test('extracts from worksheet named รหัสไปรษณีย์ when the table has a generic name', async () => {
-  const records = await extractPostalCodesFromXlsx(fixturePath, { tableName: 'WorksheetFallback' });
-
-  assert.strictEqual(records.length, 1);
-  assert.deepStrictEqual(records[0], {
-    id: 1,
-    provinceId: null,
-    province: 'กรุงเทพมหานคร',
-    provinceEn: 'Bangkok',
-    districtId: null,
-    district: 'สัมพันธวงศ์',
-    districtEn: 'Samphanthawong',
-    subdistrictId: 101301,
-    subdistrict: 'จักรวรรดิ',
-    subdistrictEn: 'Chakkrawat',
-    postalCode: '10100',
-    region: null,
-    regionGroup: null,
-    tourismRegion: null,
-    bangkokMetropolitan: null,
-    provinceSlug: 'bangkok',
-    districtSlug: 'samphanthawong',
-    subdistrictSlug: 'chakkrawat'
-  });
-
-  for (const field of MISSING_IN_FIXTURE) {
-    assertNullField(records[0], field);
+    assert.deepEqual(Object.keys(record), RECORD_FIELDS);
+    assert.ok(Object.values(record).every((value) => value.length > 0), record.fullSlug);
+    assert.match(record.provinceId, /^\d{2}$/);
+    assert.match(record.districtId, /^\d{4}$/);
+    assert.match(record.tambonId, /^\d{6}$/);
+    assert.match(record.postalCode, /^\d{5}$/);
+    assert.ok(record.tambonId.startsWith(record.districtId) && record.districtId.startsWith(record.provinceId));
+    assert.ok(record.postalCodeAll.includes(record.postalCode));
   }
 });
 
-test('supports alternate slug styles', async () => {
-  const records = await extractPostalCodesFromXlsx(fixturePath, { tableName: 'รหัสไปรษณีย์', slugStyle: 'PascalCase' });
+test('fullSlug and postalCode identify one record', async () => {
+  const records = await committed;
+  const keys = new Set(records.map((record) => `${record.fullSlug} ${record.postalCode}`));
 
-  assert.strictEqual(records[0].districtSlug, 'PhraNakhon');
-  assert.strictEqual(records[1].subdistrictSlug, 'SiPhum');
+  assert.equal(keys.size, records.length);
+  assert.equal(new Set(records.map((record) => record.fullSlug)).size, new Set(records.map((record) => record.tambonId)).size);
 });
 
-test('normalizes DOPA codes to numbers and passes region fields through', () => {
+test('suffixes colliding subdistrict slugs with the tambon code', () => {
   const records = normalizeRecords([
-    {
-      provinceId: '10',
-      province: 'กรุงเทพมหานคร',
-      provinceEn: 'Bangkok',
-      districtId: 1001,
-      district: 'พระนคร',
-      districtEn: 'Phra Nakhon',
-      subdistrictId: '100105',
-      subdistrict: 'พระบรมมหาราชวัง',
-      subdistrictEn: 'Phra Borom Maha Ratchawang',
-      postalCode: 10200,
-      region: 'ภาคกลาง',
-      regionGroup: '  ภาคกลาง  ',
-      tourismRegion: 'ภาคกลาง',
-      bangkokMetropolitan: 'กรุงเทพมหานครและปริมณฑล'
-    },
-    {
-      provinceId: 'ไม่ทราบ',
-      province: 'เชียงใหม่',
-      provinceEn: 'Chiang Mai',
-      districtId: '',
-      district: 'เมืองเชียงใหม่',
-      districtEn: 'Mueang Chiang Mai',
-      subdistrictId: null,
-      subdistrict: 'ศรีภูมิ',
-      subdistrictEn: 'Si Phum',
-      postalCode: '50200',
-      region: '  ',
-      regionGroup: undefined,
-      tourismRegion: null,
-      bangkokMetropolitan: ''
-    }
+    row({ subdistrict: 'แม่คะ', subdistrictEn: 'Mae Kha', districtEn: 'Fang', provinceEn: 'Chiang Mai', tambonId: '500910' }),
+    row({ subdistrict: 'แม่ข่า', subdistrictEn: 'Mae Kha', districtEn: 'Fang', provinceEn: 'Chiang Mai', tambonId: '500911' })
   ]);
 
-  assert.strictEqual(records.length, 2);
-  assert.deepStrictEqual(Object.keys(records[0]), CANONICAL_KEYS);
-  assert.deepStrictEqual(Object.keys(records[1]), CANONICAL_KEYS);
-  assert.deepStrictEqual(records[0], {
-    id: 1,
-    provinceId: 10,
-    province: 'กรุงเทพมหานคร',
-    provinceEn: 'Bangkok',
-    districtId: 1001,
-    district: 'พระนคร',
-    districtEn: 'Phra Nakhon',
-    subdistrictId: 100105,
-    subdistrict: 'พระบรมมหาราชวัง',
-    subdistrictEn: 'Phra Borom Maha Ratchawang',
-    postalCode: '10200',
-    region: 'ภาคกลาง',
-    regionGroup: 'ภาคกลาง',
-    tourismRegion: 'ภาคกลาง',
-    bangkokMetropolitan: 'กรุงเทพมหานครและปริมณฑล',
-    provinceSlug: 'bangkok',
-    districtSlug: 'phra-nakhon',
-    subdistrictSlug: 'phra-borom-maha-ratchawang'
-  });
-  // A gap in the source becomes null, never undefined and never a guess.
-  assert.deepStrictEqual(records[1], {
-    id: 2,
-    provinceId: null,
-    province: 'เชียงใหม่',
-    provinceEn: 'Chiang Mai',
-    districtId: null,
-    district: 'เมืองเชียงใหม่',
-    districtEn: 'Mueang Chiang Mai',
-    subdistrictId: null,
-    subdistrict: 'ศรีภูมิ',
-    subdistrictEn: 'Si Phum',
-    postalCode: '50200',
-    region: null,
-    regionGroup: null,
-    tourismRegion: null,
-    bangkokMetropolitan: null,
-    provinceSlug: 'chiang-mai',
-    districtSlug: 'mueang-chiang-mai',
-    subdistrictSlug: 'si-phum'
-  });
-
-  const gapFields = ['provinceId', 'districtId', 'subdistrictId', 'region', 'regionGroup', 'tourismRegion', 'bangkokMetropolitan'];
-
-  for (const field of gapFields) {
-    assertNullField(records[1], field);
-  }
-
-  assertKeysSurviveJson(records[1], gapFields);
+  assert.deepEqual(records.map((record) => record.fullSlug).sort(), [
+    'chiang-mai/fang/mae-kha-500910',
+    'chiang-mai/fang/mae-kha-500911'
+  ]);
 });
 
-test('carries DOPA codes and the four region fields from the committed workbook', async () => {
-  const records = await extractPostalCodesFromXlsx(sourcePath, { tableName: 'รหัสไปรษณีย์' });
+test('normalizes whitespace, deduplicates rows and skips incomplete ones', () => {
+  const records = normalizeRecords([
+    row({ subdistrict: '  เวียง ' }),
+    row({}),
+    row({ postalCode: '' })
+  ]);
 
-  assert.strictEqual(records.length, 7537);
+  assert.equal(records.length, 1);
+  assert.equal(records[0].subdistrict, 'เวียง');
+  assert.equal(records[0].subdistrictSlug, 'เวียง');
+});
 
-  for (const record of records) {
-    const label = `${record.province}/${record.district}/${record.subdistrict}`;
+test('keeps postal codes as five digit strings', () => {
+  assert.equal(normalizePostalCode(10200), '10200');
+  assert.equal(normalizePostalCode('10200.0'), '10200');
+  assert.equal(normalizePostalCode(''), '');
+});
 
-    for (const field of ['provinceId', 'districtId', 'subdistrictId']) {
-      assert.strictEqual(typeof record[field], 'number', `${field} must be a number for ${label}`);
-      assert.ok(Number.isInteger(record[field]), `${field} must be an integer for ${label}`);
-    }
+test('supports the documented slug styles', () => {
+  const value = 'Chiang Mai';
 
-    for (const field of ['region', 'regionGroup', 'tourismRegion', 'bangkokMetropolitan']) {
-      assert.strictEqual(typeof record[field], 'string', `${field} must be a string for ${label}`);
-      assert.notStrictEqual(record[field].trim(), '', `${field} must not be empty for ${label}`);
-    }
-  }
+  assert.deepEqual(
+    ['slug-case', 'snake_case', 'camelCase', 'PascalCase', 'UPPER_UNDERSCORE_CASE', 'lowercase', 'UPPERCASE'].map((style) => toSlug(value, style)),
+    ['chiang-mai', 'chiang_mai', 'chiangMai', 'ChiangMai', 'CHIANG_MAI', 'chiangmai', 'CHIANGMAI']
+  );
+});
 
-  assert.strictEqual(new Set(records.map((record) => record.provinceId)).size, 77);
+test('update refuses a truncated workbook and accepts the committed one', async () => {
+  const records = await committed;
+
+  assert.doesNotThrow(() => validate(records));
+  assert.throws(() => validate(records.slice(0, 100)), /Refusing the workbook/);
+});
+
+test('update reports added, removed and modified records', async () => {
+  const records = (await committed).slice(0, 3);
+  const next = [records[0], { ...records[1], region: 'x' }, { ...records[2], postalCode: '99999' }];
+
+  const difference = compare(records, next);
+
+  assert.equal(difference.added.length, 1);
+  assert.equal(difference.removed.length, 1);
+  assert.equal(difference.modified.length, 1);
 });

@@ -1,260 +1,216 @@
 # Thai Geo DB
 
-ฐานข้อมูลจังหวัดประเทศไทย อำเภอ ตำบล และรหัสไปรษณีย์ พร้อมรหัสจังหวัด/อำเภอ/ตำบลตามกรมการปกครอง (DOPA) และข้อมูลภูมิภาค export ได้เป็น JSON, CSV, YAML, SQL, MongoDB และ plain text นำไปใช้ในเว็บ แอป API backend ระบบค้นหาที่อยู่ ระบบสมาชิก ระบบจัดส่ง หรือ seed database เริ่มต้นของโปรเจกต์
+ฐานข้อมูลจังหวัด อำเภอ ตำบล และรหัสไปรษณีย์ของประเทศไทย สำหรับทำฟอร์มที่อยู่ จับคู่ข้อมูลพื้นที่ หรือ seed ฐานข้อมูลของโปรเจกต์ ดาวน์โหลดไฟล์ไปใช้ได้เลย ไม่ต้องติดตั้งอะไร
 
-โปรเจกต์นี้ช่วยแปลงไฟล์ Excel ต้นทางของข้อมูลภูมิศาสตร์ไทยให้เป็น format ที่นำไปใช้งานต่อได้ง่าย ทั้งแบบรวม table เดียวและแบบ relational แยกเป็น `provinces`, `districts`, `subdistricts`, และ `postal_codes`
+- 77 จังหวัด, 928 อำเภอ/เขต, 7,436 ตำบล/แขวง, 7,537 คู่ตำบลกับรหัสไปรษณีย์
+- ชื่อภาษาไทยและอังกฤษ ทั้งแบบสั้นและแบบเต็ม พร้อมภูมิภาค 4 แบบ
+- ใช้รหัสกรมการปกครอง (DOPA) เป็นตัวระบุ จึงไม่เปลี่ยนเมื่อข้อมูลอัปเดต
+- มีทั้ง JSON, CSV, Excel, SQL, SQLite, MongoDB, YAML, XML, Parquet และ TXT
 
-English README: [README.en.md](README.en.md)
+English: [README.en.md](README.en.md)
 
-## เหมาะสำหรับค้นหาและใช้งานเรื่อง
+ข้อมูลมาจาก [ThepExcel](https://www.thepexcel.com/thailand-tambon-database/) โปรเจกต์นี้**ไม่ใช่ฐานข้อมูลของหน่วยงานราชการ** โปรดตรวจสอบกับแหล่งข้อมูลทางการก่อนใช้ในงานสำคัญ
 
-- ฐานข้อมูลจังหวัดประเทศไทย
-- ฐานข้อมูลจังหวัด อำเภอ ตำบล
-- ฐานข้อมูลรหัสไปรษณีย์ไทย
-- รหัสจังหวัด อำเภอ ตำบล ตามกรมการปกครอง (DOPA code)
-- ฐานข้อมูลภูมิภาคจังหวัด ภาคกลาง ภาคเหนือ ภาคใต้ ภาคตะวันออก ภาคตะวันตก ภาคตะวันออกเฉียงเหนือ
-- รายชื่อจังหวัด อำเภอ ตำบล ภาษาไทยและภาษาอังกฤษ
-- Thai province district subdistrict database
-- Thailand postal code database
-- seed data จังหวัด อำเภอ ตำบล สำหรับ PostgreSQL, MySQL, MongoDB
-- JSON / CSV / YAML รายชื่อจังหวัดไทย
+## ดาวน์โหลด
 
-## ข้อมูลที่มี
+คลิกที่ลิงก์ในตารางแล้วกด **Download raw file** บน GitHub
 
-แต่ละ record หลักประกอบด้วย:
+### แยกตามระดับ
 
-- จังหวัด ภาษาไทยและภาษาอังกฤษ
-- อำเภอ/เขต ภาษาไทยและภาษาอังกฤษ
-- ตำบล/แขวง ภาษาไทยและภาษาอังกฤษ
-- รหัสไปรษณีย์
-- รหัสจังหวัด อำเภอ และตำบลตามกรมการปกครอง (DOPA)
-- ภูมิภาค ได้แก่ ภูมิภาคอย่างเป็นทางการ ภูมิภาคแบบสี่ภูมิภาค ภูมิภาคการท่องเที่ยว และกรุงเทพปริมณฑล/ต่างจังหวัด
-- slug ของจังหวัด อำเภอ และตำบล
+| ข้อมูล | JSON | CSV | Excel | SQL (PostgreSQL / MySQL / SQL Server) |
+| --- | --- | --- | --- | --- |
+| จังหวัด | [json](dist/relational/provinces.json) | [csv](dist/relational/provinces.csv) | [xlsx](dist/relational/provinces.xlsx) | [pg](dist/sql/postgresql/provinces.sql) / [mysql](dist/sql/mysql/provinces.sql) / [mssql](dist/sql/mssql/provinces.sql) |
+| อำเภอ/เขต | [json](dist/relational/districts.json) | [csv](dist/relational/districts.csv) | [xlsx](dist/relational/districts.xlsx) | [pg](dist/sql/postgresql/districts.sql) / [mysql](dist/sql/mysql/districts.sql) / [mssql](dist/sql/mssql/districts.sql) |
+| ตำบล/แขวง | [json](dist/relational/subdistricts.json) | [csv](dist/relational/subdistricts.csv) | [xlsx](dist/relational/subdistricts.xlsx) | [pg](dist/sql/postgresql/subdistricts.sql) / [mysql](dist/sql/mysql/subdistricts.sql) / [mssql](dist/sql/mssql/subdistricts.sql) |
+| รหัสไปรษณีย์ | [json](dist/relational/postal-codes.json) | [csv](dist/relational/postal-codes.csv) | [xlsx](dist/relational/postal-codes.xlsx) | [pg](dist/sql/postgresql/postal-codes.sql) / [mysql](dist/sql/mysql/postal-codes.sql) / [mssql](dist/sql/mssql/postal-codes.sql) |
 
-ตัวอย่าง canonical JSON:
+โฟลเดอร์ [dist/relational/](dist/relational/) ยังมี `.jsonl`, `.yaml`, `.xml`, `.parquet` และ `.txt` (คั่นด้วย tab) ของทุกระดับ
 
-```json
-{
-  "id": 1,
-  "provinceId": 81,
-  "province": "กระบี่",
-  "provinceEn": "Krabi",
-  "districtId": 8103,
-  "district": "เกาะลันตา",
-  "districtEn": "Ko Lanta",
-  "subdistrictId": 810303,
-  "subdistrict": "เกาะกลาง",
-  "subdistrictEn": "Ko Klang",
-  "postalCode": "81120",
-  "region": "ภาคใต้",
-  "regionGroup": "ภาคใต้",
-  "tourismRegion": "ภาคใต้",
-  "bangkokMetropolitan": "ต่างจังหวัด",
-  "provinceSlug": "krabi",
-  "districtSlug": "ko-lanta",
-  "subdistrictSlug": "ko-klang"
+### ทุกระดับพร้อมความสัมพันธ์ (foreign key)
+
+| ใช้กับ | ไฟล์ |
+| --- | --- |
+| PostgreSQL | [postgresql-relational.sql](dist/sql/postgresql-relational.sql) |
+| MySQL / MariaDB | [mysql-relational.sql](dist/sql/mysql-relational.sql) |
+| SQL Server | [mssql-relational.sql](dist/sql/mssql-relational.sql) |
+| MongoDB | [thai-postal-codes.relational.mongodb.js](dist/mongodb/thai-postal-codes.relational.mongodb.js) |
+| SQLite | [thai-postal-codes.sqlite](dist/thai-postal-codes.sqlite) |
+| Excel (แยกชีต) | [thai-postal-codes.xlsx](dist/thai-postal-codes.xlsx) |
+
+### ตารางเดียวรวมทุกอย่าง
+
+หนึ่งแถวคือหนึ่งตำบลกับหนึ่งรหัสไปรษณีย์ ไม่ต้อง join
+
+[JSON](dist/thai-postal-codes.json) · [JSONL](dist/thai-postal-codes.jsonl) · [CSV](dist/thai-postal-codes.csv) · [Excel](dist/thai-postal-codes.xlsx) · [YAML](dist/thai-postal-codes.yaml) · [XML](dist/thai-postal-codes.xml) · [Parquet](dist/thai-postal-codes.parquet) · [TXT](dist/thai-postal-codes.txt) · [PostgreSQL](dist/sql/postgresql.sql) · [MySQL](dist/sql/mysql.sql) · [SQL Server](dist/sql/mssql.sql) · [MongoDB](dist/mongodb/thai-postal-codes.mongodb.js)
+
+### แบบซ้อนชั้น สำหรับ dropdown ที่อยู่
+
+จังหวัด > อำเภอ > ตำบล > รหัสไปรษณีย์: [tree.json](dist/thai-postal-codes.tree.json) หรือแบบย่อขนาด [tree.min.json](dist/thai-postal-codes.tree.min.json)
+
+### ลิงก์ตรง
+
+```text
+https://raw.githubusercontent.com/nakorncode/thai-geo-db/main/dist/relational/provinces.json
+https://cdn.jsdelivr.net/gh/nakorncode/thai-geo-db@main/dist/relational/provinces.json
+```
+
+`main` คือข้อมูลล่าสุดเสมอ ถ้าใช้ใน production ให้เปลี่ยน `main` เป็น tag ของ [release](https://github.com/nakorncode/thai-geo-db/releases) หรือ commit hash เพื่อไม่ให้ข้อมูลเปลี่ยนเองโดยไม่รู้ตัว
+
+## ใช้ผ่าน npm
+
+```bash
+npm install @nakorncode/thai-geo-db
+```
+
+ต้องใช้เวอร์ชันที่ใหม่กว่า 2.0.0 (2.0.0 มีแต่ CLI ไม่มีข้อมูล) แพ็กเกจไม่มี dependency ใช้ได้กับ Node.js 20.10 ขึ้นไป TypeScript และ bundler เช่น Vite หรือ webpack
+
+```js
+import {
+  provinces,
+  getDistricts,
+  getSubdistricts,
+  getPostalCodes,
+  findByPostalCode
+} from '@nakorncode/thai-geo-db';
+
+getDistricts('50');          // อำเภอทั้งหมดของจังหวัดเชียงใหม่
+getSubdistricts('5001');     // ตำบลทั้งหมดของอำเภอเมืองเชียงใหม่
+getPostalCodes('500101');    // ['50200']
+
+// ค้นจากรหัสไปรษณีย์ ได้ตำบล อำเภอ จังหวัดกลับมา
+for (const { subdistrict, district, province } of findByPostalCode('50200')) {
+  console.log(subdistrict.name, district.name, province.name);
 }
 ```
 
-ลำดับคีย์ของ canonical record คือ `id`, `provinceId`, `province`, `provinceEn`, `districtId`, `district`, `districtEn`, `subdistrictId`, `subdistrict`, `subdistrictEn`, `postalCode`, `region`, `regionGroup`, `tourismRegion`, `bangkokMetropolitan`, `provinceSlug`, `districtSlug`, `subdistrictSlug`
+ฟังก์ชันอื่น: `getProvince`, `getDistrict`, `getSubdistrict` และข้อมูลดิบ `districts`, `subdistricts`, `postalCodes`
 
-รหัสไปรษณีย์เก็บเป็น string เสมอ และชื่อภาษาไทย/อังกฤษจะคงตามต้นฉบับ ยกเว้นการ normalize whitespace
+ถ้าต้องการเฉพาะไฟล์ import ตรงได้:
 
-รหัสจังหวัด (2 หลัก) รหัสอำเภอ (4 หลัก) และรหัสตำบล (6 หลัก) เป็น number ที่ดึงมาจากชีต `ThepExcelTambon` ในไฟล์ต้นฉบับ โดย join กับชีต postal code ด้วย `TambonID` ระบบไม่เดารหัสเอง: ถ้าต้นฉบับไม่มีรหัสของแถวนั้น ค่าจะเป็น `null` ไม่ใช่เลขรันหรือรหัสที่ใกล้เคียงที่สุด
-
-ไฟล์ combined CSV มีคีย์ชุดเดียวกันแต่เรียงต่างจากตัวอย่างนี้ คือ `postalCode` อยู่หลังคอลัมน์ภูมิภาค ส่วน combined JSONL ใช้ลำดับคีย์ตาม canonical ข้างบนทุกตัว
-
-## รหัส DOPA และ breaking change จาก 0.1.0
-
-ตั้งแต่ 2.0.0 ค่า `id` ของ output แบบ relational คือรหัส DOPA จากต้นฉบับ ไม่ใช่เลขรัน 1, 2, 3 ที่เคยสร้างขึ้นมาเอง
-
-```json
-{ "id": 81, "name": "กระบี่", "nameEn": "Krabi", "slug": "krabi", "region": "ภาคใต้", "regionGroup": "ภาคใต้", "tourismRegion": "ภาคใต้" }
+```js
+import provinces from '@nakorncode/thai-geo-db/provinces.json' with { type: 'json' };
+import tree from '@nakorncode/thai-geo-db/tree.json' with { type: 'json' };
 ```
 
-- `provinces.id` = รหัสจังหวัด และเพิ่มคอลัมน์ `region`, `regionGroup`, `tourismRegion`
-- `districts.id` = รหัสอำเภอ, `districts.provinceId` = รหัสจังหวัด
-- `subdistricts.id` = รหัสตำบล, `subdistricts.districtId` = รหัสอำเภอ
-- `postal-codes` ยังมีคอลัมน์ชุดเดิม คือ `id` เป็นเลขรันของตารางกลาง และ `subdistrictId` ที่ชี้ไปที่ `subdistricts.id` ค่าของ `subdistrictId` จึงเปลี่ยนตามเป็นรหัสตำบลด้วย
+ไฟล์ที่มีให้: `provinces.json`, `districts.json`, `subdistricts.json`, `postal-codes.json`, `records.json`, `tree.json`
 
-ถ้าโค้ดเดิมของคุณเก็บ `provinces.id` ไว้แล้วคาดว่าจะเป็น 1..77 หรือ join ด้วย `subdistrictId` แบบเลขรัน ให้ถือว่านี่คือ breaking change ต้อง map ข้อมูลเดิมใหม่ก่อนใช้งาน
+## นำเข้าฐานข้อมูล
 
-ค่า `id` ของ canonical record ยังเป็นเลขรันตามลำดับใน output เดียวกัน ไม่ใช่รหัส DOPA เพราะตำบลหนึ่งแห่งมีหลายรหัสไปรษณีย์ได้ ไฟล์ตัวอย่างที่ commit ไว้ใน `sources/` ให้ 7,537 records
+```bash
+# PostgreSQL
+psql -d mydb -v ON_ERROR_STOP=1 -f dist/sql/postgresql-relational.sql
 
-## Output ที่สร้างได้
+# MySQL / MariaDB
+mysql --default-character-set=utf8mb4 mydb < dist/sql/mysql-relational.sql
 
-ไฟล์แบบรวม:
+# SQL Server
+sqlcmd -S localhost -d mydb -b -i dist/sql/mssql-relational.sql
 
-- `dist/thai-postal-codes.json`
-- `dist/thai-postal-codes.jsonl`
-- `dist/thai-postal-codes.csv`
-- `dist/thai-postal-codes.txt`
-  - ไฟล์นี้เป็นรายการ 4 คอลัมน์คั่นด้วย tab คือ ตำบล อำเภอ จังหวัด รหัสไปรษณีย์ ไม่มีหัวตาราง ไม่มีรหัส DOPA และไม่มีข้อมูลภูมิภาค ข้อมูลที่มีรหัสและภูมิภาคอยู่ใน JSON (รวม `.jsonl`), CSV, YAML, SQL และ MongoDB
-- `dist/thai-postal-codes.yaml`
+# MongoDB
+mongosh mydb dist/mongodb/thai-postal-codes.relational.mongodb.js
+```
 
-ไฟล์แบบแยก entity:
+- ทุกไฟล์สร้างตารางและใส่ข้อมูลให้ ไม่ลบตารางเดิม ถ้ามีตารางชื่อเดียวกันและมีข้อมูลอยู่แล้ว การ import จะ error
+- ไฟล์ใน `dist/sql/<ฐานข้อมูล>/` เป็นตารางเดียวและไม่มี foreign key จึง import แยกทีละระดับได้
+- คอลัมน์ภูมิภาค ชื่อภาษาไทย และ index ของ `postal_code` มีให้ครบ
 
-- `dist/relational/provinces.*`
-- `dist/relational/districts.*`
-- `dist/relational/subdistricts.*`
-- `dist/relational/postal-codes.*`
+## โครงสร้างข้อมูล
 
-Database seed:
+รหัสทุกชนิดเป็น **string** ทุก format ชื่อ field ในไฟล์ JSON, CSV, Excel, YAML, XML เป็น camelCase ส่วน SQL, SQLite และ Parquet เป็น snake_case (`nameEn` คือ `name_en`)
 
-- `dist/sql/postgresql.sql`
-- `dist/sql/postgresql-relational.sql`
-- `dist/sql/mysql.sql`
-- `dist/sql/mysql-relational.sql`
-- `dist/mongodb/thai-postal-codes.mongodb.js`
-- `dist/mongodb/thai-postal-codes.relational.mongodb.js`
+| ตาราง | field |
+| --- | --- |
+| `provinces` | `id` (2 หลัก), `name`, `nameEn`, `slug`, `region`, `regionFourGroups`, `regionTourism`, `regionMetropolitan` |
+| `districts` | `id` (4 หลัก), `provinceId`, `name`, `nameEn`, `nameFull`, `nameFullEn`, `slug` |
+| `subdistricts` | `id` (6 หลัก), `districtId`, `provinceId`, `name`, `nameEn`, `nameFull`, `nameFullEn`, `slug`, `fullSlug`, `postalCodeMain` |
+| `postal_codes` | `subdistrictId`, `postalCode` (5 หลัก), `isMain` |
 
-ทุกครั้งที่ใช้ `build` ระบบจะล้าง output directory เดิมก่อนสร้างไฟล์ใหม่ เพื่อไม่ให้มีไฟล์เก่าค้างอยู่ใน `dist/`
+- ตำบลหนึ่งมีหลายรหัสไปรษณีย์ได้ (`isMain` บอกรหัสหลัก) และรหัสไปรษณีย์หนึ่งครอบคลุมได้หลายตำบล
+- `name` คือชื่อสั้น เช่น `เมืองเชียงใหม่` ส่วน `nameFull` มีคำนำหน้า เช่น `อำเภอเมืองเชียงใหม่`
+- **join ด้วย `id` อย่าใช้ `slug`** เพราะ slug ของอำเภอหรือตำบลซ้ำกันได้ ถ้าต้องการค่าที่ไม่ซ้ำสำหรับ URL ให้ใช้ `fullSlug`
 
-## แหล่งข้อมูลและเครดิตข้อมูล
-
-ข้อมูลตั้งต้นนำมาจาก ThepExcel: [ฐานข้อมูลตำบล อำเภอ จังหวัด รหัสไปรษณีย์ ของประเทศไทย V3](https://www.thepexcel.com/thailand-tambon-database/)
-
-ไฟล์ Excel ตัวอย่างจาก ThepExcel:
+ตารางรวม (`thai-postal-codes.*`) มี field เหล่านี้ตามลำดับ:
 
 ```text
-https://github.com/ThepExcel/download/blob/master/ThepExcel-Thailand-Tambon.xlsx
+fullSlug, provinceId, province, provinceEn, districtId, district, districtEn,
+tambonId, subdistrict, subdistrictEn, postalCode, postalCodeMain, postalCodeAll,
+provinceFull, provinceFullEn, districtFull, districtFullEn,
+subdistrictFull, subdistrictFullEn, region, regionFourGroups, regionTourism,
+regionMetropolitan, provinceSlug, districtSlug, subdistrictSlug
 ```
 
-โปรเจกต์นี้เป็นเครื่องมือแปลง format เพื่อให้นำข้อมูลไปใช้ต่อได้ง่ายขึ้น ไม่ใช่แหล่งข้อมูลราชการหรือ official government database โปรดตรวจสอบความถูกต้องกับแหล่งข้อมูลที่เหมาะสมก่อนใช้ในงานสำคัญ
+`postalCodeAll` เป็น array ใน JSON และ YAML ส่วน format อื่นคั่นด้วย `|`
 
-## ติดตั้ง
+ไฟล์ CSV เป็น UTF-8 ไม่มี BOM ถ้าจะเปิดด้วย Excel ให้ใช้ไฟล์ `.xlsx` แทน ภาษาไทยจะไม่เพี้ยนและรหัสไม่ถูกแปลงเป็นตัวเลข
+
+## อัปเดตข้อมูลจาก ThepExcel
+
+ต้องใช้ Node.js 22.13 ขึ้นไป
 
 ```bash
-npm install
-```
-
-วางไฟล์ต้นฉบับไว้ที่:
-
-```text
-sources/thai-postal-codes.xlsx
-```
-
-## Extract จาก XLSX
-
-```bash
-npm run extract
-```
-
-หรือระบุ path เอง:
-
-```bash
-npx thai-geo-db extract --source sources/thai-postal-codes.xlsx --table "รหัสไปรษณีย์"
-```
-
-Extractor จะอ่าน table/worksheet `รหัสไปรษณีย์` และอ่านชีต `TambonDatabase` (table `ThepExcelTambon`) เพิ่มเพื่อ join ชื่อภาษาอังกฤษ รหัส DOPA ของจังหวัด/อำเภอ/ตำบล และค่าภูมิภาคทั้งสี่คอลัมน์ผ่าน `TambonID`
-
-## Build Output ทั้งหมด
-
-```bash
-npm run build:outputs
-```
-
-หรือเลือกเฉพาะ format:
-
-```bash
-npx thai-geo-db build --format json csv yaml
-npx thai-geo-db build --format postgresql mysql mongodb
-```
-
-## Slug Style
-
-ค่า default คือ `slug-case` โดยใช้ชื่อภาษาอังกฤษก่อน ถ้าไม่มีจึง fallback เป็นภาษาไทย
-
-slug มาจากชื่อและไม่ unique: อำเภอ `1413` บางซ้าย กับ `1404` บางไทร ได้ slug `bang-sai` เหมือนกัน และตำบล `500911` แม่ข่า กับ `500910` แม่คะ ได้ slug `mae-kha` เหมือนกัน เวลา join ให้ใช้รหัส DOPA ไม่ใช้ slug
-
-เลือก style ได้:
-
-```bash
-npx thai-geo-db extract --slug-style slug-case
-npx thai-geo-db extract --slug-style snake_case
-npx thai-geo-db extract --slug-style camelCase
-npx thai-geo-db extract --slug-style PascalCase
-npx thai-geo-db extract --slug-style UPPER_UNDERSCORE_CASE
-npx thai-geo-db extract --slug-style lowercase
-npx thai-geo-db extract --slug-style UPPERCASE
-```
-
-## Interactive CLI
-
-```bash
-npm run wizard
-```
-
-Wizard ใช้เลือก output format, output directory, slug style, SQL table name, SQL column name, relational table/collection name และตัวเลือก SQL เช่น `DROP TABLE`, `CREATE TABLE`, และ `INSERT`
-
-## DB Output Layout
-
-ค่า default ของ DB output คือ `both` เพื่อสร้างทั้งแบบรวม table เดียวและแบบ relational
-
-```bash
-npx thai-geo-db build --format postgresql --db-layout both
-npx thai-geo-db build --format postgresql --db-layout combined
-npx thai-geo-db build --format postgresql --db-layout relational
-```
-
-แบบรวม table เดียว:
-
-- `thai_postal_codes`
-
-แบบ relational:
-
-- `provinces` (id คือรหัสจังหวัด DOPA พร้อม `region`, `region_group`, `tourism_region`)
-- `districts` (id คือรหัสอำเภอ, `province_id` คือรหัสจังหวัด)
-- `subdistricts` (id คือรหัสตำบล, `district_id` คือรหัสอำเภอ)
-- `postal_codes` (id เป็นเลขรันของตารางกลาง, `subdistrict_id` คือรหัสตำบล)
-
-แถวของ relational ใช้รหัส DOPA เป็นตัวตน ไม่ใช้ชื่อภาษาไทย: `provinces` รวมแถวด้วย `provinceId`, `districts` ด้วย `districtId` และ `subdistricts` ด้วย `subdistrictId` สองหน่วยงานที่ชื่อซ้ำกันจึงยังเป็นสองแถว ไฟล์ SQL ยังคง unique ของชื่อไว้ (`provinces.name` และหนึ่งชื่อต่อหนึ่งพ่อใน `districts` กับ `subdistricts`) ชื่อซ้ำในพ่อเดียวกันจึงถูก reject ตอน load และถือเป็นข้อมูลต้นทางที่ต้องแก้ที่ต้นทาง ส่วน record ที่ขาดรหัสใดรหัสหนึ่งในสามรหัสจะไม่มีคีย์ในโมเดลนี้ จึงไม่ถูกใส่ใน output relational ทั้งสี่แบบ ขณะที่ไฟล์ combined ยังมีทุก record ไฟล์ relational จึงมีจำนวนแถวน้อยกว่า combined ได้ เมื่อมี record ที่ถูกตัดออก `build` จะเขียน warning หนึ่งบรรทัดทาง stderr เช่น
-
-```text
-thai-geo-db: warning: excluded 2 records with a missing province, district or subdistrict code from the relational outputs; they appear only in the combined files.
-```
-
-## ปรับชื่อ Table และ Column
-
-ตัวอย่างเปลี่ยนชื่อ table/column สำหรับ output แบบรวม:
-
-```bash
-npx thai-geo-db build \
-  --format postgresql \
-  --table locations \
-  --column-postal-code zip_code
-```
-
-ตัวอย่างเปลี่ยนชื่อ relational table หรือ MongoDB collection:
-
-```bash
-npx thai-geo-db build \
-  --format postgresql mongodb \
-  --db-layout relational \
-  --table-provinces geo_provinces \
-  --table-districts geo_districts \
-  --table-subdistricts geo_subdistricts \
-  --table-postal-codes geo_postal_codes
-```
-
-ค่า default ของ combined SQL:
-
-- Table: `thai_postal_codes`
-- Columns เรียงตามลำดับ: `id`, `province`, `province_en`, `district`, `district_en`, `subdistrict`, `subdistrict_en`, `province_id`, `district_id`, `subdistrict_id`, `region`, `region_group`, `tourism_region`, `bangkok_metropolitan`, `postal_code`
-- ไฟล์ CSV แบบ combined จะมี `provinceSlug`, `districtSlug`, `subdistrictSlug` ต่อท้ายหลัง `postal_code` ส่วน JSONL เรียงคีย์ตาม canonical และ SQL ไม่มีคอลัมน์ slug
-
-## Development
-
-```bash
+npm ci
+npm run update -- --check   # ดูว่าต้นฉบับเปลี่ยนหรือไม่ โดยยังไม่เขียนไฟล์
+npm run update              # ดาวน์โหลด ตรวจ แล้วสร้าง dist/ ใหม่ทั้งหมด
 npm test
 ```
 
-ห้ามแก้ไฟล์ใน `dist/` ด้วยมือ ให้แก้ logic ใน `src/` แล้ว generate ใหม่
+คำสั่ง `update` ดาวน์โหลด workbook ล่าสุดจาก [ThepExcel บน GitHub](https://github.com/ThepExcel/download/blob/master/ThepExcel-Thailand-Tambon.xlsx) รายงานแถวที่เพิ่ม หาย หรือเปลี่ยน และไม่แตะไฟล์เดิมถ้า workbook ใหม่เสียหรือข้อมูลหายผิดปกติ repo นี้มี GitHub Actions ตรวจต้นฉบับทุกเดือนและเปิด issue เมื่อข้อมูลเปลี่ยน
+
+## สร้างไฟล์แบบกำหนดเอง
+
+```bash
+npm run extract            # sources/thai-postal-codes.xlsx -> dist/thai-postal-codes.json
+npm run build:outputs      # สร้างทุก format จาก JSON
+npm run wizard             # ถามทีละตัวเลือก
+```
+
+ตัวเลือกของ `extract`:
+
+| ตัวเลือก | ความหมาย |
+| --- | --- |
+| `--source <path>` | ไฟล์ Excel ต้นทาง |
+| `--table <name>` | ชื่อ table ใน Excel (ค่าเริ่มต้น `รหัสไปรษณีย์`) |
+| `--slug-style <style>` | `slug-case` (ค่าเริ่มต้น), `snake_case`, `camelCase`, `PascalCase`, `UPPER_UNDERSCORE_CASE`, `lowercase`, `UPPERCASE` |
+| `--output-dir <dir>` | โฟลเดอร์ปลายทาง |
+
+ตัวเลือกของ `build`:
+
+| ตัวเลือก | ความหมาย |
+| --- | --- |
+| `--format <list...>` | `json jsonl csv txt yaml xml tree xlsx sqlite parquet postgresql mysql mssql mongodb` |
+| `--db-layout <layout>` | `combined`, `relational` หรือ `both` |
+| `--table <name>` | ชื่อตารางรวม |
+| `--table-provinces`, `--table-districts`, `--table-subdistricts`, `--table-postal-codes` | ชื่อตารางหรือ collection แบบ relational |
+| `--column-id`, `--column-province`, `--column-province-en`, `--column-district`, `--column-district-en`, `--column-subdistrict`, `--column-subdistrict-en`, `--column-postal-code` | ชื่อคอลัมน์ของตารางรวม (`id` คือ `full_slug`) |
+| `--drop-table`, `--no-create-table`, `--no-insert-rows` | ควบคุมคำสั่ง SQL |
+| `--mongo-collection <name>` | ชื่อ collection ของตารางรวม |
+| `--output-dir <dir>` | โฟลเดอร์ที่มี `thai-postal-codes.json` |
+
+ตัวอย่าง (สร้างลงโฟลเดอร์ `custom/` เพื่อไม่ให้ทับไฟล์ใน `dist/`):
+
+```bash
+npm run extract -- --output-dir custom
+node src/cli.js build --output-dir custom --format postgresql --db-layout relational --table-provinces geo_provinces --drop-table
+```
+
+`build` จะลบไฟล์ที่ตัวเองสร้างไว้ก่อนสร้างใหม่ เมื่อเลือกบาง format ไฟล์ format อื่นจะหายไป ส่วน `thai-postal-codes.json` คงอยู่เสมอ
+
+## สำหรับผู้พัฒนา
+
+| คำสั่ง | ตรวจอะไร | ต้องมี |
+| --- | --- | --- |
+| `npm test` | unit test | Node.js |
+| `npm run verify:dist` | `dist/` ตรงกับ workbook | Node.js |
+| `npm run verify:formats` | อ่านทุกไฟล์ด้วย library ภายนอกแล้วเทียบกัน | `pip install -r scripts/requirements.txt` |
+| `npm run verify:databases` | import เข้า PostgreSQL, MySQL, MariaDB, SQL Server, MongoDB จริง | Docker |
+| `npm run verify:package` | pack แล้วติดตั้งใช้แบบผู้ใช้จริง (`-- --docker` ทดสอบ Node 20, 22, 24) | Node.js |
+
+CI รันทุกข้อข้างต้นกับทุก pull request ห้ามแก้ไฟล์ใน `dist/` ด้วยมือ ให้แก้ใน `src/` แล้ว generate ใหม่
+
+ดูการเปลี่ยนแปลงระหว่างเวอร์ชันที่ [CHANGELOG.md](CHANGELOG.md)
 
 ## License
 
-MIT
+โค้ดเป็น MIT ข้อมูลมาจาก [ThepExcel](https://www.thepexcel.com/thailand-tambon-database/) กรุณาให้เครดิตเมื่อนำข้อมูลไปเผยแพร่ต่อ
 
-## Credit
-
-โค้ดชุดนี้พัฒนาโดย NakornCode โดยใช้ GPT-5.5 ช่วย generate และปรับปรุง code
+พัฒนาโดย NakornCode

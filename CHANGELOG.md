@@ -2,7 +2,41 @@
 
 Notable changes to `thai-geo-db`, newest first. Versions follow Semantic Versioning: the canonical field set and the relational ids are part of the public contract, so a change to either one is a major version.
 
+## Unreleased
+
+Merges the two different "2.0.0" shapes into one: the npm release `@nakorncode/thai-geo-db@2.0.0` (richer fields, no data files) and the repository's 2.0.0 below (DOPA ids, never tagged).
+
+### Breaking changes
+
+Compared with the npm package 2.0.0:
+
+- The package now ships data and a lookup API. The `thai-geo-db` command and all runtime dependencies are gone; clone the repository to extract or build.
+- Relational `id` values are DOPA codes instead of sequential numbers, and `postal_codes` has no `id`: its key is `subdistrictId` and `postalCode`.
+- Tree nodes use `id` instead of `code`.
+
+Compared with the repository's 2.0.0:
+
+- Canonical records have no `id`. Identity is `fullSlug` with `postalCode`.
+- `subdistrictId` is `tambonId` in combined records, `regionGroup` is `regionFourGroups`, `tourismRegion` is `regionTourism`, and `bangkokMetropolitan` is `regionMetropolitan`.
+- Every code is a string, not a number.
+- SQL tables no longer declare unique names.
+
+### Added
+
+- Excel, SQL Server, per-level SQL scripts, per-level XML and Parquet, nested tree (also minified), and relational tables inside the SQLite file.
+- Full Thai and English names, `postalCodeMain`, `postalCodeAll`, `fullSlug`, and `isMain`.
+- `update` command that downloads, validates, and applies a new ThepExcel workbook, plus a monthly workflow that reports changes.
+- CI that rebuilds the outputs, reads them with third-party libraries, imports them into real databases, and consumes the packed npm package.
+
+### Fixed
+
+- Combined SQL failed to load because 97 subdistricts have more than one postal code.
+- MySQL scripts did not set the connection character set, and string literals did not escape backslashes.
+- `build` no longer deletes the whole output directory, only the files it generates, and a partial build keeps the canonical JSON.
+
 ## 2.0.0
+
+Repository only; never tagged. The npm package with the same number differs, see above.
 
 The data contract grew DOPA codes and region fields, and the relational ids changed from sequential numbers to the codes themselves.
 

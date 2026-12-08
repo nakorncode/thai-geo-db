@@ -1,0 +1,71 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24.x
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+
+      - name: Check the tag, the manifest and the changelog agree
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match package.json version $version"
+            exit 1
+          fi
+          awk -v heading="## $version" '$0 == heading {found=1; next} found && /^## / {exit} found' CHANGELOG.md > release-notes.md
+          if ! grep -q . release-notes.md; then
+            echo "::error::CHANGELOG.md has no section '## $version'"
+            exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - run: npm test
+      - run: npm run verify:dist
+      - run: npm run verify:package
+
+      - name: Publish to npm
+        run: |
+          name="$(node -p "require('./package.json').name")"
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "::warning::NPM_TOKEN is not set; publish $name@$VERSION by hand"
+          elif npm view "$name@$VERSION" version >/dev/null 2>&1; then
+            echo "$name@$VERSION is already published"
+          else
+            tag=latest
+            case "$VERSION" in *-*) tag=next ;; esac
+            npm publish --provenance --access public --tag "$tag"
+          fi
+
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          zip -qr "thai-geo-db-$VERSION.zip" dist README.md README.en.md CHANGELOG.md LICENSE
+          sha256sum "thai-geo-db-$VERSION.zip" > "thai-geo-db-$VERSION.zip.sha256"
+          flags=()
+          case "$VERSION" in *-*) flags+=(--prerelease) ;; esac
+          gh release create "$GITHUB_REF_NAME" \
+            "thai-geo-db-$VERSION.zip" \
+            "thai-geo-db-$VERSION.zip.sha256" \
+            dist/thai-postal-codes.xlsx \
+            dist/thai-postal-codes.sqlite \
+            dist/thai-postal-codes.json \
+            --title "$GITHUB_REF_NAME" \
+            --notes-file release-notes.md \
+            "${flags[@]}"
