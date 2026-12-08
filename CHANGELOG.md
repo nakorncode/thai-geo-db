@@ -2,7 +2,7 @@
 
 Notable changes to `thai-geo-db`, newest first. Versions follow Semantic Versioning: the canonical field set and the relational ids are part of the public contract, so a change to either one is a major version.
 
-## Unreleased
+## 3.0.0
 
 Merges the two different "2.0.0" shapes into one: the npm release `@nakorncode/thai-geo-db@2.0.0` (richer fields, no data files) and the repository's 2.0.0 below (DOPA ids, never tagged).
 
