@@ -102,6 +102,15 @@ test('update refuses a truncated workbook and accepts the committed one', async 
   assert.throws(() => validate(records.slice(0, 100)), /Refusing the workbook/);
 });
 
+test('update refuses spreadsheet errors and malformed codes', async () => {
+  const records = await committed;
+  const broken = (overrides) => [{ ...records[0], ...overrides }, ...records.slice(1)];
+
+  for (const overrides of [{ region: '#N/A' }, { postalCode: '#REF!' }, { tambonId: '1234' }, { postalCodeAll: ['1'] }]) {
+    assert.throws(() => validate(broken(overrides)), /invalid field/, JSON.stringify(overrides));
+  }
+});
+
 test('update reports added, removed and modified records', async () => {
   const records = (await committed).slice(0, 3);
   const next = [records[0], { ...records[1], region: 'x' }, { ...records[2], postalCode: '99999' }];

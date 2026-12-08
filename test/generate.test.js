@@ -141,10 +141,10 @@ test('applies custom table, column and DDL options', async () => {
     const script = await readText(outputDir, 'sql/postgresql.sql');
 
     assert.equal(written.length, 1);
-    assert.match(script, /DROP TABLE IF EXISTS geo;/);
-    assert.match(script, /PRIMARY KEY \(slug_path, zip\)/);
-    assert.match(script, /geo_zip_idx ON geo \(zip\)/);
-    assert.doesNotMatch(script, /INSERT INTO|full_slug|postal_code VARCHAR/);
+    assert.match(script, /DROP TABLE IF EXISTS "geo";/);
+    assert.match(script, /PRIMARY KEY \("slug_path", "zip"\)/);
+    assert.match(script, /"geo_zip_idx" ON "geo" \("zip"\)/);
+    assert.doesNotMatch(script, /INSERT INTO|full_slug|"postal_code" CHAR/);
   });
 });
 
@@ -157,9 +157,23 @@ test('applies custom relational and collection names', async () => {
   });
 });
 
-test('rejects an unknown format or layout', async () => {
-  await assert.rejects(withOutput({ formats: ['pdf'] }, () => {}), /Unsupported output format/);
-  await assert.rejects(withOutput({ formats: ['mysql'], sql: { dbLayout: 'x' } }, () => {}), /Unsupported DB layout/);
+test('rejects an unknown format or layout before deleting anything', async () => {
+  await withOutput({ formats: ['csv'] }, async (outputDir) => {
+    for (const [options, message] of [
+      [{ formats: ['csv', 'pdf'] }, /Unsupported output format: pdf/],
+      [{ formats: ['mysql'], sql: { dbLayout: 'x' } }, /Unsupported DB layout/]
+    ]) {
+      await assert.rejects(generateOutputs(records, { outputDir, cleanOutput: true, ...options }), message);
+      assert.ok(existsSync(path.join(outputDir, 'thai-postal-codes.csv')));
+    }
+  });
+});
+
+test('accepts comma separated formats', async () => {
+  await withOutput({ formats: ['csv,tree'] }, async (outputDir) => {
+    assert.ok(existsSync(path.join(outputDir, 'thai-postal-codes.csv')));
+    assert.ok(existsSync(path.join(outputDir, 'thai-postal-codes.tree.json')));
+  });
 });
 
 test('cleaning removes generated files only and keeps the canonical JSON', async () => {
@@ -168,11 +182,14 @@ test('cleaning removes generated files only and keeps the canonical JSON', async
     await mkdir(path.join(outputDir, 'notes'));
     await writeFile(path.join(outputDir, 'notes', 'keep.txt'), 'keep');
     await writeFile(path.join(outputDir, 'thai-postal-codes.xml'), 'stale');
+    await mkdir(path.join(outputDir, 'sql'));
+    await writeFile(path.join(outputDir, 'sql', 'mine.sql'), 'keep');
 
     await generateOutputs(records, { outputDir, formats: ['csv'], cleanOutput: true });
 
     assert.ok(existsSync(path.join(outputDir, 'notes', 'keep.txt')));
     assert.ok(!existsSync(path.join(outputDir, 'thai-postal-codes.xml')));
+    assert.ok(existsSync(path.join(outputDir, 'sql', 'mine.sql')));
     assert.deepEqual(await readCanonicalRecords(outputDir), records);
   } finally {
     await rm(outputDir, { recursive: true, force: true });

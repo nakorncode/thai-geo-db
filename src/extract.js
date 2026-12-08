@@ -224,18 +224,21 @@ function normalizeHeader(value) {
 }
 
 function normalizeCellValue(value) {
-  if (value && typeof value === 'object') {
-    if ('text' in value) {
-      return value.text;
-    }
-    if ('result' in value) {
-      return value.result;
-    }
-    if ('richText' in value) {
-      return value.richText.map((part) => part.text).join('');
-    }
+  if (!value || typeof value !== 'object' || value instanceof Date) {
+    return value;
   }
-  return value;
+  if ('richText' in value) {
+    return value.richText.map((part) => part.text).join('');
+  }
+  if ('error' in value) {
+    // Kept visible so that validation can refuse it.
+    return value.error;
+  }
+  if ('text' in value) {
+    return normalizeCellValue(value.text);
+  }
+  // A formula without a cached result reads as empty.
+  return normalizeCellValue(value.result ?? '');
 }
 
 function parseRange(ref) {

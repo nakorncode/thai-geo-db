@@ -1,9 +1,9 @@
 import { createHash } from 'node:crypto';
-import { appendFile, copyFile, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { appendFile, copyFile, cp, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { extractPostalCodesFromXlsx } from './extract.js';
-import { generateOutputs } from './generate.js';
+import { cleanOutputs, generateOutputs } from './generate.js';
 import { toRelationalData } from './relational.js';
 
 export const DEFAULT_SOURCE_URL = 'https://github.com/ThepExcel/download/raw/master/ThepExcel-Thailand-Tambon.xlsx';
@@ -45,8 +45,13 @@ export async function updateSource({ url, source, table, outputDir, check = fals
     await report(Object.values(difference).some((keys) => keys.length > 0));
 
     if (!check) {
+      // A generator failure must leave the current files as they were.
+      const staging = path.join(workDir, 'dist');
+      const written = await generateOutputs(records, { outputDir: staging, cleanOutput: true });
+      await cleanOutputs(outputDir);
+      await cp(staging, outputDir, { recursive: true });
+      // Last, so that an interrupted copy is retried by the next run.
       await copyFile(candidate, source);
-      const written = await generateOutputs(records, { outputDir, cleanOutput: true });
       console.log(`Updated ${source} and generated ${written.length} file(s) in ${outputDir}.`);
     }
     return { changed: true, ...difference };
@@ -62,10 +67,27 @@ export function validate(records) {
       throw new Error(`Refusing the workbook: only ${data[name].length} ${name}, expected at least ${minimum}.`);
     }
   }
-  const empty = records.find((record) => Object.values(record).some((value) => value.length === 0));
-  if (empty) {
-    throw new Error(`Refusing the workbook: empty field in record ${JSON.stringify(empty)}`);
+  const invalid = records.find((record) => !isValid(record));
+  if (invalid) {
+    throw new Error(`Refusing the workbook: invalid field in record ${JSON.stringify(invalid)}`);
   }
+}
+
+const CODE_PATTERNS = {
+  provinceId: /^\d{2}$/,
+  districtId: /^\d{4}$/,
+  tambonId: /^\d{6}$/,
+  postalCode: /^\d{5}$/,
+  postalCodeMain: /^\d{5}$/
+};
+
+function isValid(record) {
+  const values = Object.values(record).flat();
+  // "#N/A", "#REF!" and similar are broken spreadsheet formulas.
+  return Object.values(record).every((value) => value.length > 0)
+    && values.every((value) => !value.startsWith('#') && value !== '[object Object]')
+    && Object.entries(CODE_PATTERNS).every(([field, pattern]) => pattern.test(record[field]))
+    && record.postalCodeAll.every((code) => CODE_PATTERNS.postalCode.test(code));
 }
 
 export function compare(previous, next) {

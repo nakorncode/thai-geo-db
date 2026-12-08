@@ -5,27 +5,45 @@ on:
     tags: ['v*']
 
 permissions:
-  contents: write
-  id-token: write
+  contents: read
 
 jobs:
+  # The same checks as a pull request: formats, databases and the package.
+  verify:
+    uses: ./.github/workflows/ci.yml
+
   release:
+    needs: verify
     runs-on: ubuntu-latest
-    env:
-      NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+    permissions:
+      contents: write
+      id-token: write
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
           node-version: 24.x
           registry-url: https://registry.npmjs.org
       - run: npm ci
 
+      - name: Check the tagged commit is on main
+        run: |
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then
+            echo "::error::$GITHUB_REF_NAME does not point at a commit on main"
+            exit 1
+          fi
+
       - name: Check the tag, the manifest and the changelog agree
         run: |
           version="$(node -p "require('./package.json').version")"
           if [ "v$version" != "$GITHUB_REF_NAME" ]; then
             echo "::error::Tag $GITHUB_REF_NAME does not match package.json version $version"
+            exit 1
+          fi
+          if grep -qx '## Unreleased' CHANGELOG.md; then
+            echo "::error::Rename the 'Unreleased' section of CHANGELOG.md to the new version first"
             exit 1
           fi
           awk -v heading="## $version" '$0 == heading {found=1; next} found && /^## / {exit} found' CHANGELOG.md > release-notes.md
@@ -35,17 +53,20 @@ jobs:
           fi
           echo "VERSION=$version" >> "$GITHUB_ENV"
 
-      - run: npm test
-      - run: npm run verify:dist
-      - run: npm run verify:package
-
       - name: Publish to npm
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           name="$(node -p "require('./package.json').name")"
-          if [ -z "$NODE_AUTH_TOKEN" ]; then
+          if npm view "$name@$VERSION" version 2>/dev/null | grep -q .; then
+            # Only a rerun of this same commit may skip publishing.
+            if [ "$(npm view "$name@$VERSION" gitHead)" != "$GITHUB_SHA" ]; then
+              echo "::error::$name@$VERSION is already published from another commit; choose a new version"
+              exit 1
+            fi
+            echo "$name@$VERSION is already published from this commit"
+          elif [ -z "$NODE_AUTH_TOKEN" ]; then
             echo "::warning::NPM_TOKEN is not set; publish $name@$VERSION by hand"
-          elif npm view "$name@$VERSION" version >/dev/null 2>&1; then
-            echo "$name@$VERSION is already published"
           else
             tag=latest
             case "$VERSION" in *-*) tag=next ;; esac

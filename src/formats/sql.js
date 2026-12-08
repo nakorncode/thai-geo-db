@@ -6,7 +6,8 @@ const BATCH_SIZE = 1000;
 const quoteString = (value) => `'${String(value).replace(/'/g, "''")}'`;
 
 const postgresqlDialect = {
-  identifier: (value) => (/^[a-z_][a-z0-9_]*$/.test(value) ? value : `"${String(value).replace(/"/g, '""')}"`),
+  // Always quoted, so reserved words such as "user" or "order" stay usable.
+  identifier: (value) => `"${String(value).replace(/"/g, '""')}"`,
   preamble: ["SET client_encoding = 'UTF8';"],
   begin: 'BEGIN;',
   commit: 'COMMIT;',
@@ -61,7 +62,7 @@ const mssqlDialect = {
   boolean: (value) => (value ? '1' : '0'),
   drop: (table) => `DROP TABLE IF EXISTS ${table};`,
   createTable: (table, body) => [
-    `IF OBJECT_ID(${quoteString(table)}, N'U') IS NULL`,
+    `IF OBJECT_ID(N${quoteString(table)}, N'U') IS NULL`,
     `CREATE TABLE ${table} (`,
     body.join(',\n'),
     ');'

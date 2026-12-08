@@ -1,4 +1,4 @@
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rm, rmdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import YAML from 'yaml';
 import { ALL_FORMATS, CANONICAL_BASENAME, DEFAULT_MONGODB_OPTIONS, DEFAULT_SQL_OPTIONS } from './defaults.js';
@@ -28,6 +28,7 @@ export async function writeCanonicalRecords(records, outputDir) {
 }
 
 export async function generateOutputs(records, options = {}) {
+  const formats = normalizeFormats(options.formats);
   const context = {
     records,
     data: toRelationalData(records),
@@ -35,6 +36,9 @@ export async function generateOutputs(records, options = {}) {
     sql: mergeSqlOptions(options.sql),
     mongodb: options.mongodb ?? {}
   };
+  // Reject bad options before anything is deleted or written.
+  dbLayout(context.sql);
+  dbLayout(context.mongodb);
 
   if (options.cleanOutput) {
     await cleanOutputs(context.outputDir);
@@ -43,7 +47,7 @@ export async function generateOutputs(records, options = {}) {
   }
 
   const written = [];
-  for (const format of normalizeFormats(options.formats)) {
+  for (const format of formats) {
     written.push(...await writeFormat(format, context));
   }
   return written;
@@ -56,8 +60,7 @@ async function writeFormat(format, context) {
   if (format === 'xlsx') return writeWorkbooks(context);
   if (format === 'parquet') return writeParquetFiles(context);
   if (format === 'sqlite') return writeSqliteDatabase(context);
-  if (format === 'mongodb') return writeMongodb(context);
-  throw new Error(`Unsupported output format: ${format}`);
+  return writeMongodb(context);
 }
 
 async function writeDataFormat(format, { records, data, outputDir }) {
@@ -170,12 +173,30 @@ function relationalSqlTables(data, names) {
   return RELATIONAL_TABLES.map((spec) => ({ spec, file: spec.file, name: names[spec.key], rows: data[spec.key] }));
 }
 
-/** Remove only paths this generator writes, never the output directory itself. */
-async function cleanOutputs(outputDir) {
-  const combined = ['json', 'jsonl', 'csv', 'txt', 'yaml', 'xml', 'xlsx', 'parquet', 'sqlite', 'tree.json', 'tree.min.json']
+/** Every path, relative to the output directory, that this generator can write. */
+function generatedPaths() {
+  const dataExtensions = [...Object.keys(DATA_FORMATS), 'xlsx', 'parquet'];
+  const combined = [...dataExtensions, 'sqlite', 'tree.json', 'tree.min.json']
     .map((extension) => `${CANONICAL_BASENAME}.${extension}`);
-  for (const name of [...combined, 'relational', 'sql', 'mongodb']) {
-    await rm(path.join(outputDir, name), { recursive: true, force: true });
+  const relational = RELATIONAL_TABLES.flatMap((table) => dataExtensions.map((extension) => `relational/${table.file}.${extension}`));
+  const sql = Object.keys(SQL_DIALECTS).flatMap((dialect) => [
+    `sql/${dialect}.sql`,
+    `sql/${dialect}-relational.sql`,
+    ...RELATIONAL_TABLES.map((table) => `sql/${dialect}/${table.file}.sql`)
+  ]);
+  const mongodb = ['', '.relational'].map((layout) => `mongodb/${CANONICAL_BASENAME}${layout}.mongodb.js`);
+  return [...combined, ...relational, ...sql, ...mongodb];
+}
+
+/** Remove generated files and the folders they leave empty, never anything else. */
+export async function cleanOutputs(outputDir) {
+  for (const name of generatedPaths()) {
+    await rm(path.join(outputDir, name), { force: true });
+  }
+  const folders = [...Object.keys(SQL_DIALECTS).map((dialect) => `sql/${dialect}`), 'sql', 'relational', 'mongodb'];
+  for (const folder of folders) {
+    // Fails, harmlessly, when the folder is missing or holds other files.
+    await rmdir(path.join(outputDir, folder)).catch(() => {});
   }
 }
 
@@ -183,8 +204,12 @@ function normalizeFormats(formats) {
   if (!formats || formats.length === 0) {
     return ALL_FORMATS;
   }
-  const list = Array.isArray(formats) ? formats : String(formats).split(',');
-  return list.map((format) => format.trim()).filter(Boolean);
+  const names = [formats].flat().flatMap((value) => String(value).split(',')).map((format) => format.trim()).filter(Boolean);
+  const unknown = names.find((format) => !ALL_FORMATS.includes(format));
+  if (unknown) {
+    throw new Error(`Unsupported output format: ${unknown}`);
+  }
+  return names;
 }
 
 function mergeSqlOptions(options = {}) {
