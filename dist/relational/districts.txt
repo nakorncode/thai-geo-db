@@ -1,929 +1,929 @@
-id	provinceId	name	nameEn	slug
-8103	81	เกาะลันตา	Ko Lanta	ko-lanta
-8102	81	เขาพนม	Khao Phanom	khao-phanom
-8104	81	คลองท่อม	Khlong Thom	khlong-thom
-8106	81	ปลายพระยา	Plai Phraya	plai-phraya
-8101	81	เมืองกระบี่	Mueang Krabi	mueang-krabi
-8107	81	ลำทับ	Lam Thap	lam-thap
-8108	81	เหนือคลอง	Nuea Khlong	nuea-khlong
-8105	81	อ่าวลึก	Ao Luek	ao-luek
-1033	10	คลองเตย	Khlong Toei	khlong-toei
-1018	10	คลองสาน	Khlong San	khlong-san
-1046	10	คลองสามวา	Khlong Sam Wa	khlong-sam-wa
-1043	10	คันนายาว	Khan Na Yao	khan-na-yao
-1030	10	จตุจักร	Chatuchak	chatuchak
-1035	10	จอมทอง	Chom Thong	chom-thong
-1036	10	ดอนเมือง	Don Mueang	don-mueang
-1026	10	ดินแดง	Din Daeng	din-daeng
-1002	10	ดุสิต	Dusit	dusit
-1019	10	ตลิ่งชัน	Taling Chan	taling-chan
-1048	10	ทวีวัฒนา	Thawi Watthana	thawi-watthana
-1049	10	ทุ่งครุ	Thung Khru	thung-khru
-1015	10	ธนบุรี	Thon Buri	thon-buri
-1020	10	บางกอกน้อย	Bangkok Noi	bangkok-noi
-1016	10	บางกอกใหญ่	Bangkok Yai	bangkok-yai
-1006	10	บางกะปิ	Bang Kapi	bang-kapi
-1021	10	บางขุนเทียน	Bang Khun Thian	bang-khun-thian
-1005	10	บางเขน	Bang Khen	bang-khen
-1031	10	บางคอแหลม	Bang Kho Laem	bang-kho-laem
-1040	10	บางแค	Bang Khae	bang-khae
-1029	10	บางซื่อ	Bang Sue	bang-sue
-1047	10	บางนา	Bang Na	bang-na
-1050	10	บางบอน	Bang Bon	bang-bon
-1025	10	บางพลัด	Bang Phlat	bang-phlat
-1004	10	บางรัก	Bang Rak	bang-rak
-1027	10	บึงกุ่ม	Bueng Kum	bueng-kum
-1007	10	ปทุมวัน	Pathum Wan	pathum-wan
-1032	10	ประเวศ	Prawet	prawet
-1008	10	ป้อมปราบศัตรูพ่าย	Pom Prap Sattru Phai	pom-prap-sattru-phai
-1014	10	พญาไท	Phaya Thai	phaya-thai
-1009	10	พระโขนง	Phra Khanong	phra-khanong
-1001	10	พระนคร	Phra Nakhon	phra-nakhon
-1022	10	ภาษีเจริญ	Phasi Charoen	phasi-charoen
-1010	10	มีนบุรี	Min Buri	min-buri
-1012	10	ยานนาวา	Yan Nawa	yan-nawa
-1037	10	ราชเทวี	Ratchathewi	ratchathewi
-1024	10	ราษฎร์บูรณะ	Rat Burana	rat-burana
-1011	10	ลาดกระบัง	Lat Krabang	lat-krabang
-1038	10	ลาดพร้าว	Lat Phrao	lat-phrao
-1045	10	วังทองหลาง	Wang Thonglang	wang-thonglang
-1039	10	วัฒนา	Vadhana	vadhana
-1034	10	สวนหลวง	Suan Luang	suan-luang
-1044	10	สะพานสูง	Saphan Sung	saphan-sung
-1013	10	สัมพันธวงศ์	Samphanthawong	samphanthawong
-1028	10	สาทร	Sathon	sathon
-1042	10	สายไหม	Sai Mai	sai-mai
-1023	10	หนองแขม	Nong Khaem	nong-khaem
-1003	10	หนองจอก	Nong Chok	nong-chok
-1041	10	หลักสี่	Lak Si	lak-si
-1017	10	ห้วยขวาง	Huai Khwang	huai-khwang
-7111	71	ด่านมะขามเตี้ย	Dan Makham Tia	dan-makham-tia
-7107	71	ทองผาภูมิ	Thong Pha Phum	thong-pha-phum
-7106	71	ท่าม่วง	Tha Muang	tha-muang
-7105	71	ท่ามะกา	Tha Maka	tha-maka
-7102	71	ไทรโยค	Sai Yok	sai-yok
-7103	71	บ่อพลอย	Bo Phloi	bo-phloi
-7109	71	พนมทวน	Phanom Thuan	phanom-thuan
-7101	71	เมืองกาญจนบุรี	Mueang Kanchanaburi	mueang-kanchanaburi
-7110	71	เลาขวัญ	Lao Khwan	lao-khwan
-7104	71	ศรีสวัสดิ์	Si Sawat	si-sawat
-7108	71	สังขละบุรี	Sangkhla Buri	sangkhla-buri
-7112	71	หนองปรือ	Nong Prue	nong-prue
-7113	71	ห้วยกระเจา	Huai Krachao	huai-krachao
-4603	46	กมลาไสย	Kamalasai	kamalasai
-4605	46	กุฉินารายณ์	Kuchinarai	kuchinarai
-4606	46	เขาวง	Khao Wong	khao-wong
-4610	46	คำม่วง	Kham Muang	kham-muang
-4618	46	ฆ้องชัย	Khong Chai	khong-chai
-4617	46	ดอนจาน	Don Chan	don-chan
-4611	46	ท่าคันโท	Tha Khantho	tha-khantho
-4616	46	นาคู	Na Khu	na-khu
-4602	46	นามน	Na Mon	na-mon
-4601	46	เมืองกาฬสินธุ์	Mueang Kalasin	mueang-kalasin
-4607	46	ยางตลาด	Yang Talat	yang-talat
-4604	46	ร่องคำ	Rong Kham	rong-kham
-4613	46	สมเด็จ	Somdet	somdet
-4609	46	สหัสขันธ์	Sahatsakhan	sahatsakhan
-4615	46	สามชัย	Sam Chai	sam-chai
-4612	46	หนองกุงศรี	Nong Kung Si	nong-kung-si
-4614	46	ห้วยผึ้ง	Huai Phueng	huai-phueng
-4608	46	ห้วยเม็ก	Huai Mek	huai-mek
-6211	62	โกสัมพีนคร	Kosamphi Nakhon	kosamphi-nakhon
-6204	62	ขาณุวรลักษบุรี	Khanu Woralaksaburi	khanu-woralaksaburi
-6205	62	คลองขลุง	Khlong Khlung	khlong-khlung
-6203	62	คลองลาน	Khlong Lan	khlong-lan
-6208	62	ทรายทองวัฒนา	Sai Thong Watthana	sai-thong-watthana
-6202	62	ไทรงาม	Sai Ngam	sai-ngam
-6210	62	บึงสามัคคี	Bueng Samakkhi	bueng-samakkhi
-6209	62	ปางศิลาทอง	Pang Sila Thong	pang-sila-thong
-6206	62	พรานกระต่าย	Phran Kratai	phran-kratai
-6201	62	เมืองกำแพงเพชร	Mueang Kamphaeng Phet	mueang-kamphaeng-phet
-6207	62	ลานกระบือ	Lan Krabue	lan-krabue
-4009	40	กระนวน	Kranuan	kranuan
-4019	40	เขาสวนกวาง	Khao Suan Kwang	khao-suan-kwang
-4022	40	โคกโพธิ์ไชย	Khok Pho Chai	khok-pho-chai
-4018	40	ชนบท	Chonnabot	chonnabot
-4005	40	ชุมแพ	Chum Phae	chum-phae
-4021	40	ซำสูง	Sam Sung	sam-sung
-4007	40	น้ำพอง	Nam Phong	nam-phong
-4025	40	โนนศิลา	Non Sila	non-sila
-4010	40	บ้านไผ่	Ban Phai	ban-phai
-4002	40	บ้านฝาง	Ban Fang	ban-fang
-4024	40	บ้านแฮด	Ban Haet	ban-haet
-4011	40	เปือยน้อย	Pueai Noi	pueai-noi
-4003	40	พระยืน	Phra Yuen	phra-yuen
-4012	40	พล	Phon	phon
-4020	40	ภูผาม่าน	Phu Pha Man	phu-pha-man
-4016	40	ภูเวียง	Phu Wiang	phu-wiang
-4017	40	มัญจาคีรี	Mancha Khiri	mancha-khiri
-4001	40	เมืองขอนแก่น	Mueang Khon Kaen	mueang-khon-kaen
-4029	40	เวียงเก่า	Wiang Kao	wiang-kao
-4014	40	แวงน้อย	Waeng Noi	waeng-noi
-4013	40	แวงใหญ่	Waeng Yai	waeng-yai
-4006	40	สีชมพู	Si Chomphu	si-chomphu
-4023	40	หนองนาคำ	Nong Na Kham	nong-na-kham
-4004	40	หนองเรือ	Nong Ruea	nong-ruea
-4015	40	หนองสองห้อง	Nong Song Hong	nong-song-hong
-4008	40	อุบลรัตน์	Ubolratana	ubolratana
-2208	22	แก่งหางแมว	Kaeng Hang Maeo	kaeng-hang-maeo
-2202	22	ขลุง	Khlung	khlung
-2210	22	เขาคิชฌกูฏ	Khao Khitchakut	khao-khitchakut
-2203	22	ท่าใหม่	Tha Mai	tha-mai
-2209	22	นายายอาม	Na Yai Am	na-yai-am
-2204	22	โป่งน้ำร้อน	Pong Nam Ron	pong-nam-ron
-2205	22	มะขาม	Makham	makham
-2201	22	เมืองจันทบุรี	Mueang Chanthaburi	mueang-chanthaburi
-2207	22	สอยดาว	Soi Dao	soi-dao
-2206	22	แหลมสิงห์	Laem Sing	laem-sing
-2411	24	คลองเขื่อน	Khlong Khuean	khlong-khuean
-2410	24	ท่าตะเกียบ	Tha Takiap	tha-takiap
-2402	24	บางคล้า	Bang Khla	bang-khla
-2403	24	บางน้ำเปรี้ยว	Bang Nam Priao	bang-nam-priao
-2404	24	บางปะกง	Bang Pakong	bang-pakong
-2405	24	บ้านโพธิ์	Ban Pho	ban-pho
-2409	24	แปลงยาว	Plaeng Yao	plaeng-yao
-2406	24	พนมสารคาม	Phanom Sarakham	phanom-sarakham
-2401	24	เมืองฉะเชิงเทรา	Mueang Chachoengsao	mueang-chachoengsao
-2407	24	ราชสาส์น	Ratchasan	ratchasan
-2408	24	สนามชัยเขต	Sanam Chai Khet	sanam-chai-khet
-2011	20	เกาะจันทร์	Ko Chan	ko-chan
-2008	20	เกาะสีชัง	Ko Sichang	ko-sichang
-2010	20	บ่อทอง	Bo Thong	bo-thong
-2004	20	บางละมุง	Bang Lamung	bang-lamung
-2002	20	บ้านบึง	Ban Bueng	ban-bueng
-2006	20	พนัสนิคม	Phanat Nikhom	phanat-nikhom
-2005	20	พานทอง	Phan Thong	phan-thong
-2001	20	เมืองชลบุรี	Mueang Chon Buri	mueang-chon-buri
-2007	20	ศรีราชา	Si Racha	si-racha
-2009	20	สัตหีบ	Sattahip	sattahip
-2003	20	หนองใหญ่	Nong Yai	nong-yai
-1808	18	เนินขาม	Noen Kham	noen-kham
-1802	18	มโนรมย์	Manorom	manorom
-1801	18	เมืองชัยนาท	Mueang Chai Nat	mueang-chai-nat
-1803	18	วัดสิงห์	Wat Sing	wat-sing
-1805	18	สรรคบุรี	Sankhaburi	sankhaburi
-1804	18	สรรพยา	Sapphaya	sapphaya
-1807	18	หนองมะโมง	Nong Mamong	nong-mamong
-1806	18	หันคา	Hankha	hankha
-3604	36	เกษตรสมบูรณ์	Kaset Sombun	kaset-sombun
-3612	36	แก้งคร้อ	Kaeng Khro	kaeng-khro
-3603	36	คอนสวรรค์	Khon Sawan	khon-sawan
-3613	36	คอนสาร	Khon San	khon-san
-3606	36	จัตุรัส	Chatturat	chatturat
-3616	36	ซับใหญ่	Sap Yai	sap-yai
-3609	36	เทพสถิต	Thep Sathit	thep-sathit
-3615	36	เนินสง่า	Noen Sa-nga	noen-sa-nga
-3602	36	บ้านเขว้า	Ban Khwao	ban-khwao
-3611	36	บ้านแท่น	Ban Thaen	ban-thaen
-3607	36	บำเหน็จณรงค์	Bamnet Narong	bamnet-narong
-3614	36	ภักดีชุมพล	Phakdi Chumphon	phakdi-chumphon
-3610	36	ภูเขียว	Phu Khiao	phu-khiao
-3601	36	เมืองชัยภูมิ	Mueang Chaiyaphum	mueang-chaiyaphum
-3605	36	หนองบัวแดง	Nong Bua Daeng	nong-bua-daeng
-3608	36	หนองบัวระเหว	Nong Bua Rawe	nong-bua-rawe
-8602	86	ท่าแซะ	Tha Sae	tha-sae
-8608	86	ทุ่งตะโก	Thung Tako	thung-tako
-8603	86	ปะทิว	Pathio	pathio
-8606	86	พะโต๊ะ	Phato	phato
-8601	86	เมืองชุมพร	Mueang Chumphon	mueang-chumphon
-8605	86	ละแม	Lamae	lamae
-8607	86	สวี	Sawi	sawi
-8604	86	หลังสวน	Lang Suan	lang-suan
-5714	57	ขุนตาล	Khun Tan	khun-tan
-5703	57	เชียงของ	Chiang Khong	chiang-khong
-5708	57	เชียงแสน	Chiang Saen	chiang-saen
-5718	57	ดอยหลวง	Doi Luang	doi-luang
-5704	57	เทิง	Thoeng	thoeng
-5706	57	ป่าแดด	Pa Daet	pa-daet
-5712	57	พญาเม็งราย	Phaya Mengrai	phaya-mengrai
-5705	57	พาน	Phan	phan
-5701	57	เมืองเชียงราย	Mueang Chiang Rai	mueang-chiang-rai
-5707	57	แม่จัน	Mae Chan	mae-chan
-5715	57	แม่ฟ้าหลวง	Mae Fa Luang	mae-fa-luang
-5716	57	แม่ลาว	Mae Lao	mae-lao
-5710	57	แม่สรวย	Mae Suai	mae-suai
-5709	57	แม่สาย	Mae Sai	mae-sai
-5713	57	เวียงแก่น	Wiang Kaen	wiang-kaen
-5702	57	เวียงชัย	Wiang Chai	wiang-chai
-5717	57	เวียงเชียงรุ้ง	Wiang Chiang Rung	wiang-chiang-rung
-5711	57	เวียงป่าเป้า	Wiang Pa Pao	wiang-pa-pao
-5025	50	กัลยาณิวัฒนา	Galayani Vadhana	galayani-vadhana
-5002	50	จอมทอง	Chom Thong	chom-thong
-5004	50	เชียงดาว	Chiang Dao	chiang-dao
-5021	50	ไชยปราการ	Chai Prakan	chai-prakan
-5017	50	ดอยเต่า	Doi Tao	doi-tao
-5005	50	ดอยสะเก็ด	Doi Saket	doi-saket
-5024	50	ดอยหล่อ	Doi Lo	doi-lo
-5009	50	ฝาง	Fang	fang
-5011	50	พร้าว	Phrao	phrao
-5001	50	เมืองเชียงใหม่	Mueang Chiang Mai	mueang-chiang-mai
-5003	50	แม่แจ่ม	Mae Chaem	mae-chaem
-5006	50	แม่แตง	Mae Taeng	mae-taeng
-5007	50	แม่ริม	Mae Rim	mae-rim
-5022	50	แม่วาง	Mae Wang	mae-wang
-5023	50	แม่ออน	Mae On	mae-on
-5010	50	แม่อาย	Mae Ai	mae-ai
-5020	50	เวียงแหง	Wiang Haeng	wiang-haeng
-5008	50	สะเมิง	Samoeng	samoeng
-5013	50	สันกำแพง	San Kamphaeng	san-kamphaeng
-5014	50	สันทราย	San Sai	san-sai
-5012	50	สันป่าตอง	San Pa Tong	san-pa-tong
-5019	50	สารภี	Saraphi	saraphi
-5015	50	หางดง	Hang Dong	hang-dong
-5018	50	อมก๋อย	Omkoi	omkoi
-5016	50	ฮอด	Hot	hot
-9202	92	กันตัง	Kantang	kantang
-9208	92	นาโยง	Na Yong	na-yong
-9204	92	ปะเหลียน	Palian	palian
-9201	92	เมืองตรัง	Mueang Trang	mueang-trang
-9203	92	ย่านตาขาว	Yan Ta Khao	yan-ta-khao
-9209	92	รัษฎา	Ratsada	ratsada
-9207	92	วังวิเศษ	Wang Wiset	wang-wiset
-9205	92	สิเกา	Sikao	sikao
-9206	92	ห้วยยอด	Huai Yot	huai-yot
-9210	92	หาดสำราญ	Hat Samran	hat-samran
-2306	23	เกาะกูด	Ko Kut	ko-kut
-2307	23	เกาะช้าง	Ko Chang	ko-chang
-2303	23	เขาสมิง	Khao Saming	khao-saming
-2302	23	คลองใหญ่	Khlong Yai	khlong-yai
-2304	23	บ่อไร่	Bo Rai	bo-rai
-2301	23	เมืองตราด	Mueang Trat	mueang-trat
-2305	23	แหลมงอบ	Laem Ngop	laem-ngop
-6305	63	ท่าสองยาง	Tha Song Yang	tha-song-yang
-6302	63	บ้านตาก	Ban Tak	ban-tak
-6307	63	พบพระ	Phop Phra	phop-phra
-6301	63	เมืองตาก	Mueang Tak	mueang-tak
-6304	63	แม่ระมาด	Mae Ramat	mae-ramat
-6306	63	แม่สอด	Mae Sot	mae-sot
-6309	63	วังเจ้า	Wang Chao	wang-chao
-6303	63	สามเงา	Sam Ngao	sam-ngao
-6308	63	อุ้มผาง	Umphang	umphang
-2603	26	บ้านนา	Ban Na	ban-na
-2602	26	ปากพลี	Pak Phli	pak-phli
-2601	26	เมืองนครนายก	Mueang Nakhon Nayok	mueang-nakhon-nayok
-2604	26	องครักษ์	Ongkharak	ongkharak
-7302	73	กำแพงแสน	Kamphaeng Saen	kamphaeng-saen
-7304	73	ดอนตูม	Don Tum	don-tum
-7303	73	นครชัยศรี	Nakhon Chai Si	nakhon-chai-si
-7305	73	บางเลน	Bang Len	bang-len
-7307	73	พุทธมณฑล	Phutthamonthon	phutthamonthon
-7301	73	เมืองนครปฐม	Mueang Nakhon Pathom	mueang-nakhon-pathom
-7306	73	สามพราน	Sam Phran	sam-phran
-4803	48	ท่าอุเทน	Tha Uthen	tha-uthen
-4805	48	ธาตุพนม	That Phanom	that-phanom
-4807	48	นาแก	Na Kae	na-kae
-4811	48	นาทม	Na Thom	na-thom
-4809	48	นาหว้า	Na Wa	na-wa
-4804	48	บ้านแพง	Ban Phaeng	ban-phaeng
-4802	48	ปลาปาก	Pla Pak	pla-pak
-4810	48	โพนสวรรค์	Phon Sawan	phon-sawan
-4801	48	เมืองนครพนม	Mueang Nakhon Phanom	mueang-nakhon-phanom
-4806	48	เรณูนคร	Renu Nakhon	renu-nakhon
-4812	48	วังยาง	Wang Yang	wang-yang
-4808	48	ศรีสงคราม	Si Songkhram	si-songkhram
-3023	30	แก้งสนามนาง	Kaeng Sanam Nang	kaeng-sanam-nang
-3019	30	ขามทะเลสอ	Kham Thale So	kham-thale-so
-3011	30	ขามสะแกแสง	Kham Sakaesaeng	kham-sakaesaeng
-3004	30	คง	Khong	khong
-3002	30	ครบุรี	Khon Buri	khon-buri
-3006	30	จักราช	Chakkarat	chakkarat
-3032	30	เฉลิมพระเกียรติ	Chaloem Phra Kiat	chaloem-phra-kiat
-3017	30	ชุมพวง	Chum Phuang	chum-phuang
-3007	30	โชคชัย	Chok Chai	chok-chai
-3008	30	ด่านขุนทด	Dan Khun Thot	dan-khun-thot
-3026	30	เทพารักษ์	Thepharak	thepharak
-3024	30	โนนแดง	Non Daeng	non-daeng
-3009	30	โนนไทย	Non Thai	non-thai
-3010	30	โนนสูง	Non Sung	non-sung
-3030	30	บัวลาย	Bua Lai	bua-lai
-3012	30	บัวใหญ่	Bua Yai	bua-yai
-3005	30	บ้านเหลื่อม	Ban Lueam	ban-lueam
-3013	30	ประทาย	Prathai	prathai
-3014	30	ปักธงชัย	Pak Thong Chai	pak-thong-chai
-3021	30	ปากช่อง	Pak Chong	pak-chong
-3028	30	พระทองคำ	Phra Thong Kham	phra-thong-kham
-3015	30	พิมาย	Phimai	phimai
-3001	30	เมืองนครราชสีมา	Mueang Nakhon Ratchasima	mueang-nakhon-ratchasima
-3027	30	เมืองยาง	Mueang Yang	mueang-yang
-3029	30	ลำทะเมนชัย	Lam Thamenchai	lam-thamenchai
-3025	30	วังน้ำเขียว	Wang Nam Khiao	wang-nam-khiao
-3020	30	สีคิ้ว	Sikhio	sikhio
-3031	30	สีดา	Sida	sida
-3018	30	สูงเนิน	Sung Noen	sung-noen
-3003	30	เสิงสาง	Soeng Sang	soeng-sang
-3022	30	หนองบุญมาก	Nong Bunmak	nong-bunmak
-3016	30	ห้วยแถลง	Huai Thalaeng	huai-thalaeng
-8015	80	ขนอม	Khanom	khanom
-8019	80	จุฬาภรณ์	Chulabhorn	chulabhorn
-8004	80	ฉวาง	Chawang	chawang
-8023	80	เฉลิมพระเกียรติ	Chaloem Phra Kiat	chaloem-phra-kiat
-8007	80	ชะอวด	Cha-uat	cha-uat
-8022	80	ช้างกลาง	Chang Klang	chang-klang
-8006	80	เชียรใหญ่	Chian Yai	chian-yai
-8018	80	ถ้ำพรรณรา	Tham Phannara	tham-phannara
-8008	80	ท่าศาลา	Tha Sala	tha-sala
-8009	80	ทุ่งสง	Thung Song	thung-song
-8011	80	ทุ่งใหญ่	Thung Yai	thung-yai
-8021	80	นบพิตำ	Nopphitam	nopphitam
-8010	80	นาบอน	Na Bon	na-bon
-8017	80	บางขัน	Bang Khan	bang-khan
-8012	80	ปากพนัง	Pak Phanang	pak-phanang
-8002	80	พรหมคีรี	Phrom Khiri	phrom-khiri
-8020	80	พระพรหม	Phra Phrom	phra-phrom
-8005	80	พิปูน	Phipun	phipun
-8001	80	เมืองนครศรีธรรมราช	Mueang Nakhon Si Thammarat	mueang-nakhon-si-thammarat
-8013	80	ร่อนพิบูลย์	Ron Phibun	ron-phibun
-8003	80	ลานสกา	Lan Saka	lan-saka
-8014	80	สิชล	Sichon	sichon
-8016	80	หัวไทร	Hua Sai	hua-sai
-6006	60	เก้าเลี้ยว	Kao Liao	kao-liao
-6002	60	โกรกพระ	Krok Phra	krok-phra
-6015	60	ชุมตาบง	Chum Ta Bong	chum-ta-bong
-6003	60	ชุมแสง	Chum Saeng	chum-saeng
-6012	60	ตากฟ้า	Tak Fa	tak-fa
-6007	60	ตาคลี	Takhli	takhli
-6008	60	ท่าตะโก	Tha Tako	tha-tako
-6005	60	บรรพตพิสัย	Banphot Phisai	banphot-phisai
-6010	60	พยุหะคีรี	Phayuha Khiri	phayuha-khiri
-6009	60	ไพศาลี	Phaisali	phaisali
-6001	60	เมืองนครสวรรค์	Mueang Nakhon Sawan	mueang-nakhon-sawan
-6014	60	แม่เปิน	Mae Poen	mae-poen
-6013	60	แม่วงก์	Mae Wong	mae-wong
-6011	60	ลาดยาว	Lat Yao	lat-yao
-6004	60	หนองบัว	Nong Bua	nong-bua
-1205	12	ไทรน้อย	Sai Noi	sai-noi
-1202	12	บางกรวย	Bang Kruai	bang-kruai
-1204	12	บางบัวทอง	Bang Bua Thong	bang-bua-thong
-1203	12	บางใหญ่	Bang Yai	bang-yai
-1206	12	ปากเกร็ด	Pak Kret	pak-kret
-1201	12	เมืองนนทบุรี	Mueang Nonthaburi	mueang-nonthaburi
-9612	96	จะแนะ	Chanae	chanae
-9613	96	เจาะไอร้อง	Cho-airong	cho-airong
-9602	96	ตากใบ	Tak Bai	tak-bai
-9603	96	บาเจาะ	Bacho	bacho
-9601	96	เมืองนราธิวาส	Mueang Narathiwat	mueang-narathiwat
-9604	96	ยี่งอ	Yi-ngo	yi-ngo
-9605	96	ระแงะ	Ra-ngae	ra-ngae
-9606	96	รือเสาะ	Rueso	rueso
-9608	96	แว้ง	Waeng	waeng
-9607	96	ศรีสาคร	Si Sakhon	si-sakhon
-9609	96	สุคิริน	Sukhirin	sukhirin
-9610	96	สุไหงโก-ลก	Su-ngai Kolok	su-ngai-kolok
-9611	96	สุไหงปาดี	Su-ngai Padi	su-ngai-padi
-5515	55	เฉลิมพระเกียรติ	Chaloem Phra Kiat	chaloem-phra-kiat
-5509	55	เชียงกลาง	Chiang Klang	chiang-klang
-5506	55	ท่าวังผา	Tha Wang Pha	tha-wang-pha
-5508	55	ทุ่งช้าง	Thung Chang	thung-chang
-5504	55	นาน้อย	Na Noi	na-noi
-5510	55	นาหมื่น	Na Muen	na-muen
-5512	55	บ่อเกลือ	Bo Kluea	bo-kluea
-5503	55	บ้านหลวง	Ban Luang	ban-luang
-5505	55	ปัว	Pua	pua
-5514	55	ภูเพียง	Phu Phiang	phu-phiang
-5501	55	เมืองน่าน	Mueang Nan	mueang-nan
-5502	55	แม่จริม	Mae Charim	mae-charim
-5507	55	เวียงสา	Wiang Sa	wiang-sa
-5513	55	สองแคว	Song Khwae	song-khwae
-5511	55	สันติสุข	Santi Suk	santi-suk
-3804	38	เซกา	Seka	seka
-3803	38	โซ่พิสัย	So Phisai	so-phisai
-3806	38	บึงโขงหลง	Bueng Khong Long	bueng-khong-long
-3808	38	บุ่งคล้า	Bung Khla	bung-khla
-3805	38	ปากคาด	Pak Khat	pak-khat
-3802	38	พรเจริญ	Phon Charoen	phon-charoen
-3801	38	เมืองบึงกาฬ	Mueang Bueng Kan	mueang-bueng-kan
-3807	38	ศรีวิไล	Si Wilai	si-wilai
-3103	31	กระสัง	Krasang	krasang
-3102	31	คูเมือง	Khu Mueang	khu-mueang
-3122	31	แคนดง	Khaen Dong	khaen-dong
-3123	31	เฉลิมพระเกียรติ	Chaloem Phra Kiat	chaloem-phra-kiat
-3118	31	ชำนิ	Chamni	chamni
-3104	31	นางรอง	Nang Rong	nang-rong
-3113	31	นาโพธิ์	Na Pho	na-pho
-3120	31	โนนดินแดง	Non Din Daeng	non-din-daeng
-3117	31	โนนสุวรรณ	Non Suwan	non-suwan
-3108	31	บ้านกรวด	Ban Kruat	ban-kruat
-3121	31	บ้านด่าน	Ban Dan	ban-dan
-3119	31	บ้านใหม่ไชยพจน์	Ban Mai Chaiyaphot	ban-mai-chaiyaphot
-3107	31	ประโคนชัย	Prakhon Chai	prakhon-chai
-3112	31	ปะคำ	Pakham	pakham
-3115	31	พลับพลาชัย	Phlapphla Chai	phlapphla-chai
-3109	31	พุทไธสง	Phutthaisong	phutthaisong
-3101	31	เมืองบุรีรัมย์	Mueang Buri Ram	mueang-buri-ram
-3106	31	ละหานทราย	Lahan Sai	lahan-sai
-3110	31	ลำปลายมาศ	Lam Plai Mat	lam-plai-mat
-3111	31	สตึก	Satuek	satuek
-3105	31	หนองกี่	Nong Ki	nong-ki
-3114	31	หนองหงส์	Nong Hong	nong-hong
-3116	31	ห้วยราช	Huai Rat	huai-rat
-1302	13	คลองหลวง	Khlong Luang	khlong-luang
-1303	13	ธัญบุรี	Thanyaburi	thanyaburi
-1301	13	เมืองปทุมธานี	Mueang Pathum Thani	mueang-pathum-thani
-1305	13	ลาดหลุมแก้ว	Lat Lum Kaeo	lat-lum-kaeo
-1306	13	ลำลูกกา	Lam Luk Ka	lam-luk-ka
-1307	13	สามโคก	Sam Khok	sam-khok
-1304	13	หนองเสือ	Nong Suea	nong-suea
-7702	77	กุยบุรี	Kui Buri	kui-buri
-7703	77	ทับสะแก	Thap Sakae	thap-sakae
-7704	77	บางสะพาน	Bang Saphan	bang-saphan
-7705	77	บางสะพานน้อย	Bang Saphan Noi	bang-saphan-noi
-7706	77	ปราณบุรี	Pran Buri	pran-buri
-7701	77	เมืองประจวบคีรีขันธ์	Mueang Prachuap Khiri Khan	mueang-prachuap-khiri-khan
-7708	77	สามร้อยยอด	Sam Roi Yot	sam-roi-yot
-7707	77	หัวหิน	Hua Hin	hua-hin
-2502	25	กบินทร์บุรี	Kabin Buri	kabin-buri
-2503	25	นาดี	Na Di	na-di
-2506	25	บ้านสร้าง	Ban Sang	ban-sang
-2507	25	ประจันตคาม	Prachantakham	prachantakham
-2501	25	เมืองปราจีนบุรี	Mueang Prachin Buri	mueang-prachin-buri
-2508	25	ศรีมหาโพธิ	Si Maha Phot	si-maha-phot
-2509	25	ศรีมโหสถ	Si Mahosot	si-mahosot
-9411	94	กะพ้อ	Kapho	kapho
-9402	94	โคกโพธิ์	Khok Pho	khok-pho
-9406	94	ทุ่งยางแดง	Thung Yang Daeng	thung-yang-daeng
-9404	94	ปะนาเระ	Panare	panare
-9405	94	มายอ	Mayo	mayo
-9401	94	เมืองปัตตานี	Mueang Pattani	mueang-pattani
-9412	94	แม่ลาน	Mae Lan	mae-lan
-9408	94	ไม้แก่น	Mai Kaen	mai-kaen
-9410	94	ยะรัง	Yarang	yarang
-9409	94	ยะหริ่ง	Yaring	yaring
-9407	94	สายบุรี	Sai Buri	sai-buri
-9403	94	หนองจิก	Nong Chik	nong-chik
-1402	14	ท่าเรือ	Tha Ruea	tha-ruea
-1403	14	นครหลวง	Nakhon Luang	nakhon-luang
-1413	14	บางซ้าย	Bang Sai	bang-sai
-1404	14	บางไทร	Bang Sai	bang-sai
-1405	14	บางบาล	Bang Ban	bang-ban
-1407	14	บางปะหัน	Bang Pahan	bang-pahan
-1406	14	บางปะอิน	Bang Pa-in	bang-pa-in
-1416	14	บ้านแพรก	Ban Phraek	ban-phraek
-1408	14	ผักไห่	Phak Hai	phak-hai
-1401	14	พระนครศรีอยุธยา	Phra Nakhon Si Ayutthaya	phra-nakhon-si-ayutthaya
-1409	14	ภาชี	Phachi	phachi
-1415	14	มหาราช	Maha Rat	maha-rat
-1410	14	ลาดบัวหลวง	Lat Bua Luang	lat-bua-luang
-1411	14	วังน้อย	Wang Noi	wang-noi
-1412	14	เสนา	Sena	sena
-1414	14	อุทัย	Uthai	uthai
-5602	56	จุน	Chun	chun
-5603	56	เชียงคำ	Chiang Kham	chiang-kham
-5604	56	เชียงม่วน	Chiang Muan	chiang-muan
-5605	56	ดอกคำใต้	Dok Khamtai	dok-khamtai
-5606	56	ปง	Pong	pong
-5609	56	ภูกามยาว	Phu Kamyao	phu-kamyao
-5608	56	ภูซาง	Phu Sang	phu-sang
-5601	56	เมืองพะเยา	Mueang Phayao	mueang-phayao
-5607	56	แม่ใจ	Mae Chai	mae-chai
-8203	82	กะปง	Kapong	kapong
-8202	82	เกาะยาว	Ko Yao	ko-yao
-8206	82	คุระบุรี	Khura Buri	khura-buri
-8204	82	ตะกั่วทุ่ง	Takua Thung	takua-thung
-8205	82	ตะกั่วป่า	Takua Pa	takua-pa
-8207	82	ทับปุด	Thap Put	thap-put
-8208	82	ท้ายเหมือง	Thai Mueang	thai-mueang
-8201	82	เมืองพังงา	Mueang Phang-nga	mueang-phang-nga
-9302	93	กงหรา	Kong Ra	kong-ra
-9303	93	เขาชัยสน	Khao Chaison	khao-chaison
-9305	93	ควนขนุน	Khuan Khanun	khuan-khanun
-9304	93	ตะโหมด	Tamot	tamot
-9309	93	บางแก้ว	Bang Kaeo	bang-kaeo
-9306	93	ปากพะยูน	Pak Phayun	pak-phayun
-9308	93	ป่าบอน	Pa Bon	pa-bon
-9310	93	ป่าพะยอม	Pa Phayom	pa-phayom
-9301	93	เมืองพัทลุง	Mueang Phatthalung	mueang-phatthalung
-9311	93	ศรีนครินทร์	Srinagarindra	srinagarindra
-9307	93	ศรีบรรพต	Si Banphot	si-banphot
-6611	66	ดงเจริญ	Dong Charoen	dong-charoen
-6604	66	ตะพานหิน	Taphan Hin	taphan-hin
-6608	66	ทับคล้อ	Thap Khlo	thap-khlo
-6605	66	บางมูลนาก	Bang Mun Nak	bang-mun-nak
-6610	66	บึงนาราง	Bueng Na Rang	bueng-na-rang
-6606	66	โพทะเล	Pho Thale	pho-thale
-6603	66	โพธิ์ประทับช้าง	Pho Prathap Chang	pho-prathap-chang
-6601	66	เมืองพิจิตร	Mueang Phichit	mueang-phichit
-6612	66	วชิรบารมี	Wachirabarami	wachirabarami
-6602	66	วังทรายพูน	Wang Sai Phun	wang-sai-phun
-6609	66	สากเหล็ก	Sak Lek	sak-lek
-6607	66	สามง่าม	Sam Ngam	sam-ngam
-6503	65	ชาติตระการ	Chat Trakan	chat-trakan
-6502	65	นครไทย	Nakhon Thai	nakhon-thai
-6509	65	เนินมะปราง	Noen Maprang	noen-maprang
-6505	65	บางกระทุ่ม	Bang Krathum	bang-krathum
-6504	65	บางระกำ	Bang Rakam	bang-rakam
-6506	65	พรหมพิราม	Phrom Phiram	phrom-phiram
-6501	65	เมืองพิษณุโลก	Mueang Phitsanulok	mueang-phitsanulok
-6508	65	วังทอง	Wang Thong	wang-thong
-6507	65	วัดโบสถ์	Wat Bot	wat-bot
-7608	76	แก่งกระจาน	Kaeng Krachan	kaeng-krachan
-7602	76	เขาย้อย	Khao Yoi	khao-yoi
-7604	76	ชะอำ	Cha-am	cha-am
-7605	76	ท่ายาง	Tha Yang	tha-yang
-7606	76	บ้านลาด	Ban Lat	ban-lat
-7607	76	บ้านแหลม	Ban Laem	ban-laem
-7601	76	เมืองเพชรบุรี	Mueang Phetchaburi	mueang-phetchaburi
-7603	76	หนองหญ้าปล้อง	Nong Ya Plong	nong-ya-plong
-6711	67	เขาค้อ	Khao Kho	khao-kho
-6702	67	ชนแดน	Chon Daen	chon-daen
-6709	67	น้ำหนาว	Nam Nao	nam-nao
-6708	67	บึงสามพัน	Bueng Sam Phan	bueng-sam-phan
-6701	67	เมืองเพชรบูรณ์	Mueang Phetchabun	mueang-phetchabun
-6710	67	วังโป่ง	Wang Pong	wang-pong
-6705	67	วิเชียรบุรี	Wichian Buri	wichian-buri
-6706	67	ศรีเทพ	Si Thep	si-thep
-6707	67	หนองไผ่	Nong Phai	nong-phai
-6704	67	หล่มเก่า	Lom Kao	lom-kao
-6703	67	หล่มสัก	Lom Sak	lom-sak
-5405	54	เด่นชัย	Den Chai	den-chai
-5401	54	เมืองแพร่	Mueang Phrae	mueang-phrae
-5402	54	ร้องกวาง	Rong Kwang	rong-kwang
-5403	54	ลอง	Long	long
-5407	54	วังชิ้น	Wang Chin	wang-chin
-5406	54	สอง	Song	song
-5404	54	สูงเม่น	Sung Men	sung-men
-5408	54	หนองม่วงไข่	Nong Muang Khai	nong-muang-khai
-8302	83	กะทู้	Kathu	kathu
-8303	83	ถลาง	Thalang	thalang
-8301	83	เมืองภูเก็ต	Mueang Phuket	mueang-phuket
-4404	44	กันทรวิชัย	Kantharawichai	kantharawichai
-4412	44	กุดรัง	Kut Rang	kut-rang
-4402	44	แกดำ	Kae Dam	kae-dam
-4403	44	โกสุมพิสัย	Kosum Phisai	kosum-phisai
-4413	44	ชื่นชม	Chuen Chom	chuen-chom
-4405	44	เชียงยืน	Chiang Yuen	chiang-yuen
-4407	44	นาเชือก	Na Chueak	na-chueak
-4410	44	นาดูน	Na Dun	na-dun
-4406	44	บรบือ	Borabue	borabue
-4408	44	พยัคฆภูมิพิสัย	Phayakkhaphum Phisai	phayakkhaphum-phisai
-4401	44	เมืองมหาสารคาม	Mueang Maha Sarakham	mueang-maha-sarakham
-4411	44	ยางสีสุราช	Yang Si Surat	yang-si-surat
-4409	44	วาปีปทุม	Wapi Pathum	wapi-pathum
-4905	49	คำชะอี	Khamcha-i	khamcha-i
-4904	49	ดงหลวง	Dong Luang	dong-luang
-4903	49	ดอนตาล	Don Tan	don-tan
-4902	49	นิคมคำสร้อย	Nikhom Kham Soi	nikhom-kham-soi
-4901	49	เมืองมุกดาหาร	Mueang Mukdahan	mueang-mukdahan
-4907	49	หนองสูง	Nong Sung	nong-sung
-4906	49	หว้านใหญ่	Wan Yai	wan-yai
-5802	58	ขุนยวม	Khun Yuam	khun-yuam
-5807	58	ปางมะผ้า	Pang Mapha	pang-mapha
-5803	58	ปาย	Pai	pai
-5801	58	เมืองแม่ฮ่องสอน	Mueang Mae Hong Son	mueang-mae-hong-son
-5805	58	แม่ลาน้อย	Mae La Noi	mae-la-noi
-5804	58	แม่สะเรียง	Mae Sariang	mae-sariang
-5806	58	สบเมย	Sop Moei	sop-moei
-3503	35	กุดชุม	Kut Chum	kut-chum
-3507	35	ค้อวัง	Kho Wang	kho-wang
-3504	35	คำเขื่อนแก้ว	Kham Khuean Kaeo	kham-khuean-kaeo
-3502	35	ทรายมูล	Sai Mun	sai-mun
-3509	35	ไทยเจริญ	Thai Charoen	thai-charoen
-3505	35	ป่าติ้ว	Pa Tio	pa-tio
-3506	35	มหาชนะชัย	Maha Chana Chai	maha-chana-chai
-3501	35	เมืองยโสธร	Mueang Yasothon	mueang-yasothon
-3508	35	เลิงนกทา	Loeng Nok Tha	loeng-nok-tha
-9508	95	กรงปินัง	Krong Pinang	krong-pinang
-9507	95	กาบัง	Kabang	kabang
-9504	95	ธารโต	Than To	than-to
-9503	95	บันนังสตา	Bannang Sata	bannang-sata
-9502	95	เบตง	Betong	betong
-9501	95	เมืองยะลา	Mueang Yala	mueang-yala
-9505	95	ยะหา	Yaha	yaha
-9506	95	รามัน	Raman	raman
-4502	45	เกษตรวิสัย	Kaset Wisai	kaset-wisai
-4504	45	จตุรพักตรพิมาน	Chaturaphak Phiman	chaturaphak-phiman
-4517	45	จังหาร	Changhan	changhan
-4518	45	เชียงขวัญ	Chiang Khwan	chiang-khwan
-4520	45	ทุ่งเขาหลวง	Thung Khao Luang	thung-khao-luang
-4505	45	ธวัชบุรี	Thawat Buri	thawat-buri
-4503	45	ปทุมรัตต์	Pathum Rat	pathum-rat
-4506	45	พนมไพร	Phanom Phrai	phanom-phrai
-4508	45	โพธิ์ชัย	Pho Chai	pho-chai
-4513	45	โพนทราย	Phon Sai	phon-sai
-4507	45	โพนทอง	Phon Thong	phon-thong
-4515	45	เมยวดี	Moei Wadi	moei-wadi
-4501	45	เมืองร้อยเอ็ด	Mueang Roi Et	mueang-roi-et
-4512	45	เมืองสรวง	Mueang Suang	mueang-suang
-4516	45	ศรีสมเด็จ	Si Somdet	si-somdet
-4511	45	สุวรรณภูมิ	Suwannaphum	suwannaphum
-4510	45	เสลภูมิ	Selaphum	selaphum
-4509	45	หนองพอก	Nong Phok	nong-phok
-4519	45	หนองฮี	Nong Hi	nong-hi
-4514	45	อาจสามารถ	At Samat	at-samat
-8504	85	กระบุรี	Kra Buri	kra-buri
-8503	85	กะเปอร์	Kapoe	kapoe
-8501	85	เมืองระนอง	Mueang Ranong	mueang-ranong
-8502	85	ละอุ่น	La-un	la-un
-8505	85	สุขสำราญ	Suk Samran	suk-samran
-2103	21	แกลง	Klaeng	klaeng
-2107	21	เขาชะเมา	Khao Chamao	khao-chamao
-2108	21	นิคมพัฒนา	Nikhom Phatthana	nikhom-phatthana
-2105	21	บ้านค่าย	Ban Khai	ban-khai
-2102	21	บ้านฉาง	Ban Chang	ban-chang
-2106	21	ปลวกแดง	Pluak Daeng	pluak-daeng
-2101	21	เมืองระยอง	Mueang Rayong	mueang-rayong
-2104	21	วังจันทร์	Wang Chan	wang-chan
-7002	70	จอมบึง	Chom Bueng	chom-bueng
-7004	70	ดำเนินสะดวก	Damnoen Saduak	damnoen-saduak
-7006	70	บางแพ	Bang Phae	bang-phae
-7010	70	บ้านคา	Ban Kha	ban-kha
-7005	70	บ้านโป่ง	Ban Pong	ban-pong
-7008	70	ปากท่อ	Pak Tho	pak-tho
-7007	70	โพธาราม	Photharam	photharam
-7001	70	เมืองราชบุรี	Mueang Ratchaburi	mueang-ratchaburi
-7009	70	วัดเพลง	Wat Phleng	wat-phleng
-7003	70	สวนผึ้ง	Suan Phueng	suan-phueng
-1609	16	โคกเจริญ	Khok Charoen	khok-charoen
-1603	16	โคกสำโรง	Khok Samrong	khok-samrong
-1604	16	ชัยบาดาล	Chai Badan	chai-badan
-1605	16	ท่าวุ้ง	Tha Wung	tha-wung
-1607	16	ท่าหลวง	Tha Luang	tha-luang
-1606	16	บ้านหมี่	Ban Mi	ban-mi
-1602	16	พัฒนานิคม	Phatthana Nikhom	phatthana-nikhom
-1601	16	เมืองลพบุรี	Mueang Lop Buri	mueang-lop-buri
-1610	16	ลำสนธิ	Lam Sonthi	lam-sonthi
-1608	16	สระโบสถ์	Sa Bot	sa-bot
-1611	16	หนองม่วง	Nong Muang	nong-muang
-5203	52	เกาะคา	Ko Kha	ko-kha
-5205	52	งาว	Ngao	ngao
-5206	52	แจ้ห่ม	Chae Hom	chae-hom
-5208	52	เถิน	Thoen	thoen
-5213	52	เมืองปาน	Mueang Pan	mueang-pan
-5201	52	เมืองลำปาง	Mueang Lampang	mueang-lampang
-5210	52	แม่ทะ	Mae Tha	mae-tha
-5209	52	แม่พริก	Mae Phrik	mae-phrik
-5202	52	แม่เมาะ	Mae Mo	mae-mo
-5207	52	วังเหนือ	Wang Nuea	wang-nuea
-5211	52	สบปราบ	Sop Prap	sop-prap
-5204	52	เสริมงาม	Soem Ngam	soem-ngam
-5212	52	ห้างฉัตร	Hang Chat	hang-chat
-5105	51	ทุ่งหัวช้าง	Thung Hua Chang	thung-hua-chang
-5107	51	บ้านธิ	Ban Thi	ban-thi
-5103	51	บ้านโฮ่ง	Ban Hong	ban-hong
-5106	51	ป่าซาง	Pa Sang	pa-sang
-5101	51	เมืองลำพูน	Mueang Lamphun	mueang-lamphun
-5102	51	แม่ทา	Mae Tha	mae-tha
-5104	51	ลี้	Li	li
-5108	51	เวียงหนองล่อง	Wiang Nong Long	wiang-nong-long
-4203	42	เชียงคาน	Chiang Khan	chiang-khan
-4205	42	ด่านซ้าย	Dan Sai	dan-sai
-4208	42	ท่าลี่	Tha Li	tha-li
-4202	42	นาด้วง	Na Duang	na-duang
-4206	42	นาแห้ว	Na Haeo	na-haeo
-4204	42	ปากชม	Pak Chom	pak-chom
-4212	42	ผาขาว	Pha Khao	pha-khao
-4210	42	ภูกระดึง	Phu Kradueng	phu-kradueng
-4207	42	ภูเรือ	Phu Ruea	phu-ruea
-4211	42	ภูหลวง	Phu Luang	phu-luang
-4201	42	เมืองเลย	Mueang Loei	mueang-loei
-4209	42	วังสะพุง	Wang Saphung	wang-saphung
-4214	42	หนองหิน	Nong Hin	nong-hin
-4213	42	เอราวัณ	Erawan	erawan
-3304	33	กันทรลักษ์	Kantharalak	kantharalak
-3303	33	กันทรารมย์	Kanthararom	kanthararom
-3305	33	ขุขันธ์	Khukhan	khukhan
-3308	33	ขุนหาญ	Khun Han	khun-han
-3315	33	น้ำเกลี้ยง	Nam Kliang	nam-kliang
-3313	33	โนนคูณ	Non Khun	non-khun
-3311	33	บึงบูรพ์	Bueng Bun	bueng-bun
-3319	33	เบญจลักษ์	Benchalak	benchalak
-3307	33	ปรางค์กู่	Prang Ku	prang-ku
-3320	33	พยุห์	Phayu	phayu
-3321	33	โพธิ์ศรีสุวรรณ	Pho Si Suwan	pho-si-suwan
-3306	33	ไพรบึง	Phrai Bueng	phrai-bueng
-3317	33	ภูสิงห์	Phu Sing	phu-sing
-3318	33	เมืองจันทร์	Mueang Chan	mueang-chan
-3301	33	เมืองศรีสะเกษ	Mueang Si Sa Ket	mueang-si-sa-ket
-3302	33	ยางชุมน้อย	Yang Chum Noi	yang-chum-noi
-3309	33	ราษีไศล	Rasi Salai	rasi-salai
-3316	33	วังหิน	Wang Hin	wang-hin
-3314	33	ศรีรัตนะ	Si Rattana	si-rattana
-3322	33	ศิลาลาด	Sila Lat	sila-lat
-3312	33	ห้วยทับทัน	Huai Thap Than	huai-thap-than
-3310	33	อุทุมพรพิสัย	Uthumphon Phisai	uthumphon-phisai
-4703	47	กุดบาก	Kut Bak	kut-bak
-4702	47	กุสุมาลย์	Kusuman	kusuman
-4709	47	คำตากล้า	Kham Ta Kla	kham-ta-kla
-4715	47	โคกศรีสุพรรณ	Khok Si Suphan	khok-si-suphan
-4716	47	เจริญศิลป์	Charoen Sin	charoen-sin
-4714	47	เต่างอย	Tao Ngoi	tao-ngoi
-4707	47	นิคมน้ำอูน	Nikhom Nam Un	nikhom-nam-un
-4710	47	บ้านม่วง	Ban Muang	ban-muang
-4704	47	พรรณานิคม	Phanna Nikhom	phanna-nikhom
-4705	47	พังโคน	Phang Khon	phang-khon
-4717	47	โพนนาแก้ว	Phon Na Kaeo	phon-na-kaeo
-4718	47	ภูพาน	Phu Phan	phu-phan
-4701	47	เมืองสกลนคร	Mueang Sakon Nakhon	mueang-sakon-nakhon
-4708	47	วานรนิวาส	Wanon Niwat	wanon-niwat
-4706	47	วาริชภูมิ	Waritchaphum	waritchaphum
-4712	47	สว่างแดนดิน	Sawang Daen Din	sawang-daen-din
-4713	47	ส่องดาว	Song Dao	song-dao
-4711	47	อากาศอำนวย	Akat Amnuai	akat-amnuai
-9008	90	กระแสสินธุ์	Krasae Sin	krasae-sin
-9016	90	คลองหอยโข่ง	Khlong Hoi Khong	khlong-hoi-khong
-9013	90	ควนเนียง	Khuan Niang	khuan-niang
-9003	90	จะนะ	Chana	chana
-9005	90	เทพา	Thepha	thepha
-9004	90	นาทวี	Na Thawi	na-thawi
-9012	90	นาหม่อม	Na Mom	na-mom
-9014	90	บางกล่ำ	Bang Klam	bang-klam
-9001	90	เมืองสงขลา	Mueang Songkhla	mueang-songkhla
-9007	90	ระโนด	Ranot	ranot
-9009	90	รัตภูมิ	Rattaphum	rattaphum
-9002	90	สทิงพระ	Sathing Phra	sathing-phra
-9010	90	สะเดา	Sadao	sadao
-9006	90	สะบ้าย้อย	Saba Yoi	saba-yoi
-9015	90	สิงหนคร	Singhanakhon	singhanakhon
-9011	90	หาดใหญ่	Hat Yai	hat-yai
-9103	91	ควนกาหลง	Khuan Kalong	khuan-kalong
-9102	91	ควนโดน	Khuan Don	khuan-don
-9104	91	ท่าแพ	Tha Phae	tha-phae
-9106	91	ทุ่งหว้า	Thung Wa	thung-wa
-9107	91	มะนัง	Manang	manang
-9101	91	เมืองสตูล	Mueang Satun	mueang-satun
-9105	91	ละงู	La-ngu	la-ngu
-1102	11	บางบ่อ	Bang Bo	bang-bo
-1103	11	บางพลี	Bang Phli	bang-phli
-1106	11	บางเสาธง	Bang Sao Thong	bang-sao-thong
-1104	11	พระประแดง	Phra Pradaeng	phra-pradaeng
-1105	11	พระสมุทรเจดีย์	Phra Samut Chedi	phra-samut-chedi
-1101	11	เมืองสมุทรปราการ	Mueang Samut Prakan	mueang-samut-prakan
-7502	75	บางคนที	Bang Khonthi	bang-khonthi
-7501	75	เมืองสมุทรสงคราม	Mueang Samut Songkhram	mueang-samut-songkhram
-7503	75	อัมพวา	Amphawa	amphawa
-7402	74	กระทุ่มแบน	Krathum Baen	krathum-baen
-7403	74	บ้านแพ้ว	Ban Phaeo	ban-phaeo
-7401	74	เมืองสมุทรสาคร	Mueang Samut Sakhon	mueang-samut-sakhon
-2707	27	เขาฉกรรจ์	Khao Chakan	khao-chakan
-2702	27	คลองหาด	Khlong Hat	khlong-hat
-2708	27	โคกสูง	Khok Sung	khok-sung
-2703	27	ตาพระยา	Ta Phraya	ta-phraya
-2701	27	เมืองสระแก้ว	Mueang Sa Kaeo	mueang-sa-kaeo
-2704	27	วังน้ำเย็น	Wang Nam Yen	wang-nam-yen
-2709	27	วังสมบูรณ์	Wang Sombun	wang-sombun
-2705	27	วัฒนานคร	Watthana Nakhon	watthana-nakhon
-2706	27	อรัญประเทศ	Aranyaprathet	aranyaprathet
-1902	19	แก่งคอย	Kaeng Khoi	kaeng-khoi
-1913	19	เฉลิมพระเกียรติ	Chaloem Phra Kiat	chaloem-phra-kiat
-1907	19	ดอนพุด	Don Phut	don-phut
-1906	19	บ้านหมอ	Ban Mo	ban-mo
-1909	19	พระพุทธบาท	Phra Phutthabat	phra-phutthabat
-1911	19	มวกเหล็ก	Muak Lek	muak-lek
-1901	19	เมืองสระบุรี	Mueang Saraburi	mueang-saraburi
-1912	19	วังม่วง	Wang Muang	wang-muang
-1904	19	วิหารแดง	Wihan Daeng	wihan-daeng
-1910	19	เสาไห้	Sao Hai	sao-hai
-1903	19	หนองแค	Nong Khae	nong-khae
-1905	19	หนองแซง	Nong Saeng	nong-saeng
-1908	19	หนองโดน	Nong Don	nong-don
-1703	17	ค่ายบางระจัน	Khai Bang Rachan	khai-bang-rachan
-1705	17	ท่าช้าง	Tha Chang	tha-chang
-1702	17	บางระจัน	Bang Rachan	bang-rachan
-1704	17	พรหมบุรี	Phrom Buri	phrom-buri
-1701	17	เมืองสิงห์บุรี	Mueang Sing Buri	mueang-sing-buri
-1706	17	อินทร์บุรี	In Buri	in-buri
-6404	64	กงไกรลาศ	Kong Krailat	kong-krailat
-6403	64	คีรีมาศ	Khiri Mat	khiri-mat
-6409	64	ทุ่งเสลี่ยม	Thung Saliam	thung-saliam
-6402	64	บ้านด่านลานหอย	Ban Dan Lan Hoi	ban-dan-lan-hoi
-6401	64	เมืองสุโขทัย	Mueang Sukhothai	mueang-sukhothai
-6408	64	ศรีนคร	Si Nakhon	si-nakhon
-6405	64	ศรีสัชนาลัย	Si Satchanalai	si-satchanalai
-6406	64	ศรีสำโรง	Si Samrong	si-samrong
-6407	64	สวรรคโลก	Sawankhalok	sawankhalok
-7206	72	ดอนเจดีย์	Don Chedi	don-chedi
-7203	72	ด่านช้าง	Dan Chang	dan-chang
-7202	72	เดิมบางนางบวช	Doem Bang Nang Buat	doem-bang-nang-buat
-7204	72	บางปลาม้า	Bang Pla Ma	bang-pla-ma
-7201	72	เมืองสุพรรณบุรี	Mueang Suphan Buri	mueang-suphan-buri
-7205	72	ศรีประจันต์	Si Prachan	si-prachan
-7207	72	สองพี่น้อง	Song Phi Nong	song-phi-nong
-7208	72	สามชุก	Sam Chuk	sam-chuk
-7210	72	หนองหญ้าไซ	Nong Ya Sai	nong-ya-sai
-7209	72	อู่ทอง	U Thong	u-thong
-8402	84	กาญจนดิษฐ์	Kanchanadit	kanchanadit
-8405	84	เกาะพะงัน	Ko Pha-ngan	ko-pha-ngan
-8404	84	เกาะสมุย	Ko Samui	ko-samui
-8408	84	คีรีรัฐนิคม	Khiri Rat Nikhom	khiri-rat-nikhom
-8414	84	เคียนซา	Khian Sa	khian-sa
-8418	84	ชัยบุรี	Chai Buri	chai-buri
-8406	84	ไชยา	Chaiya	chaiya
-8403	84	ดอนสัก	Don Sak	don-sak
-8411	84	ท่าฉาง	Tha Chang	tha-chang
-8407	84	ท่าชนะ	Tha Chana	tha-chana
-8409	84	บ้านตาขุน	Ban Ta Khun	ban-ta-khun
-8413	84	บ้านนาเดิม	Ban Na Doem	ban-na-doem
-8412	84	บ้านนาสาร	Ban Na San	ban-na-san
-8410	84	พนม	Phanom	phanom
-8416	84	พระแสง	Phrasaeng	phrasaeng
-8417	84	พุนพิน	Phunphin	phunphin
-8401	84	เมืองสุราษฎร์ธานี	Mueang Surat Thani	mueang-surat-thani
-8419	84	วิภาวดี	Vibhavadi	vibhavadi
-8415	84	เวียงสระ	Wiang Sa	wiang-sa
-3206	32	กาบเชิง	Kap Choeng	kap-choeng
-3216	32	เขวาสินรินทร์	Khwao Sinrin	khwao-sinrin
-3204	32	จอมพระ	Chom Phra	chom-phra
-3202	32	ชุมพลบุรี	Chumphon Buri	chumphon-buri
-3203	32	ท่าตูม	Tha Tum	tha-tum
-3217	32	โนนนารายณ์	Non Narai	non-narai
-3213	32	บัวเชด	Buachet	buachet
-3205	32	ปราสาท	Prasat	prasat
-3214	32	พนมดงรัก	Phanom Dong Rak	phanom-dong-rak
-3201	32	เมืองสุรินทร์	Mueang Surin	mueang-surin
-3207	32	รัตนบุรี	Rattanaburi	rattanaburi
-3211	32	ลำดวน	Lamduan	lamduan
-3215	32	ศรีณรงค์	Si Narong	si-narong
-3209	32	ศีขรภูมิ	Sikhoraphum	sikhoraphum
-3208	32	สนม	Sanom	sanom
-3210	32	สังขะ	Sangkha	sangkha
-3212	32	สำโรงทาบ	Samrong Thap	samrong-thap
-4302	43	ท่าบ่อ	Tha Bo	tha-bo
-4315	43	เฝ้าไร่	Fao Rai	fao-rai
-4317	43	โพธิ์ตาก	Pho Tak	pho-tak
-4305	43	โพนพิสัย	Phon Phisai	phon-phisai
-4301	43	เมืองหนองคาย	Mueang Nong Khai	mueang-nong-khai
-4316	43	รัตนวาปี	Rattanawapi	rattanawapi
-4307	43	ศรีเชียงใหม่	Si Chiang Mai	si-chiang-mai
-4314	43	สระใคร	Sakhrai	sakhrai
-4308	43	สังคม	Sangkhom	sangkhom
-3902	39	นากลาง	Na Klang	na-klang
-3906	39	นาวัง	Na Wang	na-wang
-3903	39	โนนสัง	Non Sang	non-sang
-3901	39	เมืองหนองบัวลำภู	Mueang Nong Bua Lam Phu	mueang-nong-bua-lam-phu
-3904	39	ศรีบุญเรือง	Si Bun Rueang	si-bun-rueang
-3905	39	สุวรรณคูหา	Suwannakhuha	suwannakhuha
-1502	15	ไชโย	Chaiyo	chaiyo
-1503	15	ป่าโมก	Pa Mok	pa-mok
-1504	15	โพธิ์ทอง	Pho Thong	pho-thong
-1501	15	เมืองอ่างทอง	Mueang Ang Thong	mueang-ang-thong
-1506	15	วิเศษชัยชาญ	Wiset Chai Chan	wiset-chai-chan
-1507	15	สามโก้	Samko	samko
-1505	15	แสวงหา	Sawaeng Ha	sawaeng-ha
-3702	37	ชานุมาน	Chanuman	chanuman
-3703	37	ปทุมราชวงศา	Pathum Ratchawongsa	pathum-ratchawongsa
-3704	37	พนา	Phana	phana
-3701	37	เมืองอำนาจเจริญ	Mueang Amnat Charoen	mueang-amnat-charoen
-3707	37	ลืออำนาจ	Lue Amnat	lue-amnat
-3705	37	เสนางคนิคม	Senangkhanikhom	senangkhanikhom
-3706	37	หัวตะพาน	Hua Taphan	hua-taphan
-4102	41	กุดจับ	Kut Chap	kut-chap
-4104	41	กุมภวาปี	Kumphawapi	kumphawapi
-4124	41	กู่แก้ว	Ku Kaeo	ku-kaeo
-4108	41	ไชยวาน	Chai Wan	chai-wan
-4107	41	ทุ่งฝน	Thung Fon	thung-fon
-4122	41	นายูง	Na Yung	na-yung
-4118	41	น้ำโสม	Nam Som	nam-som
-4105	41	โนนสะอาด	Non Sa-at	non-sa-at
-4111	41	บ้านดุง	Ban Dung	ban-dung
-4117	41	บ้านผือ	Ban Phue	ban-phue
-4125	41	ประจักษ์ศิลปาคม	Prachak Sinlapakhom	prachak-sinlapakhom
-4123	41	พิบูลย์รักษ์	Phibun Rak	phibun-rak
-4119	41	เพ็ญ	Phen	phen
-4101	41	เมืองอุดรธานี	Mueang Udon Thani	mueang-udon-thani
-4110	41	วังสามหมอ	Wang Sam Mo	wang-sam-mo
-4109	41	ศรีธาตุ	Si That	si-that
-4120	41	สร้างคอม	Sang Khom	sang-khom
-4103	41	หนองวัวซอ	Nong Wua So	nong-wua-so
-4121	41	หนองแสง	Nong Saeng	nong-saeng
-4106	41	หนองหาน	Nong Han	nong-han
-5302	53	ตรอน	Tron	tron
-5309	53	ทองแสนขัน	Thong Saen Khan	thong-saen-khan
-5303	53	ท่าปลา	Tha Pla	tha-pla
-5304	53	น้ำปาด	Nam Pat	nam-pat
-5306	53	บ้านโคก	Ban Khok	ban-khok
-5307	53	พิชัย	Phichai	phichai
-5305	53	ฟากท่า	Fak Tha	fak-tha
-5301	53	เมืองอุตรดิตถ์	Mueang Uttaradit	mueang-uttaradit
-5308	53	ลับแล	Laplae	laplae
-6102	61	ทัพทัน	Thap Than	thap-than
-6106	61	บ้านไร่	Ban Rai	ban-rai
-6101	61	เมืองอุทัยธานี	Mueang Uthai Thani	mueang-uthai-thani
-6107	61	ลานสัก	Lan Sak	lan-sak
-6103	61	สว่างอารมณ์	Sawang Arom	sawang-arom
-6105	61	หนองขาหย่าง	Nong Khayang	nong-khayang
-6104	61	หนองฉาง	Nong Chang	nong-chang
-6108	61	ห้วยคต	Huai Khot	huai-khot
-3412	34	กุดข้าวปุ้น	Kut Khaopun	kut-khaopun
-3405	34	เขมราฐ	Khemarat	khemarat
-3404	34	เขื่องใน	Khueang Nai	khueang-nai
-3403	34	โขงเจียม	Khong Chiam	khong-chiam
-3424	34	ดอนมดแดง	Don Mot Daeng	don-mot-daeng
-3407	34	เดชอุดม	Det Udom	det-udom
-3411	34	ตระการพืชผล	Trakan Phuet Phon	trakan-phuet-phon
-3420	34	ตาลสุม	Tan Sum	tan-sum
-3426	34	ทุ่งศรีอุดม	Thung Si Udom	thung-si-udom
-3408	34	นาจะหลวย	Na Chaluai	na-chaluai
-3430	34	นาตาล	Na Tan	na-tan
-3429	34	นาเยีย	Na Yia	na-yia
-3433	34	น้ำขุ่น	Nam Khun	nam-khun
-3409	34	น้ำยืน	Nam Yuen	nam-yuen
-3410	34	บุณฑริก	Buntharik	buntharik
-3419	34	พิบูลมังสาหาร	Phibun Mangsahan	phibun-mangsahan
-3421	34	โพธิ์ไทร	Pho Sai	pho-sai
-3414	34	ม่วงสามสิบ	Muang Sam Sip	muang-sam-sip
-3401	34	เมืองอุบลราชธานี	Mueang Ubon Ratchathani	mueang-ubon-ratchathani
-3415	34	วารินชำราบ	Warin Chamrap	warin-chamrap
-3402	34	ศรีเมืองใหม่	Si Mueang Mai	si-mueang-mai
-3432	34	สว่างวีระวงศ์	Sawang Wirawong	sawang-wirawong
-3422	34	สำโรง	Samrong	samrong
-3425	34	สิรินธร	Sirindhorn	sirindhorn
-3431	34	เหล่าเสือโก้ก	Lao Suea Kok	lao-suea-kok
+id	provinceId	name	nameEn	nameFull	nameFullEn	slug
+1001	10	พระนคร	Phra Nakhon	เขตพระนคร	Khet Phra Nakhon	phra-nakhon
+1002	10	ดุสิต	Dusit	เขตดุสิต	Khet Dusit	dusit
+1003	10	หนองจอก	Nong Chok	เขตหนองจอก	Khet Nong Chok	nong-chok
+1004	10	บางรัก	Bang Rak	เขตบางรัก	Khet Bang Rak	bang-rak
+1005	10	บางเขน	Bang Khen	เขตบางเขน	Khet Bang Khen	bang-khen
+1006	10	บางกะปิ	Bang Kapi	เขตบางกะปิ	Khet Bang Kapi	bang-kapi
+1007	10	ปทุมวัน	Pathum Wan	เขตปทุมวัน	Khet Pathum Wan	pathum-wan
+1008	10	ป้อมปราบศัตรูพ่าย	Pom Prap Sattru Phai	เขตป้อมปราบศัตรูพ่าย	Khet Pom Prap Sattru Phai	pom-prap-sattru-phai
+1009	10	พระโขนง	Phra Khanong	เขตพระโขนง	Khet Phra Khanong	phra-khanong
+1010	10	มีนบุรี	Min Buri	เขตมีนบุรี	Khet Min Buri	min-buri
+1011	10	ลาดกระบัง	Lat Krabang	เขตลาดกระบัง	Khet Lat Krabang	lat-krabang
+1012	10	ยานนาวา	Yan Nawa	เขตยานนาวา	Khet Yan Nawa	yan-nawa
+1013	10	สัมพันธวงศ์	Samphanthawong	เขตสัมพันธวงศ์	Khet Samphanthawong	samphanthawong
+1014	10	พญาไท	Phaya Thai	เขตพญาไท	Khet Phaya Thai	phaya-thai
+1015	10	ธนบุรี	Thon Buri	เขตธนบุรี	Khet Thon Buri	thon-buri
+1016	10	บางกอกใหญ่	Bangkok Yai	เขตบางกอกใหญ่	Khet Bangkok Yai	bangkok-yai
+1017	10	ห้วยขวาง	Huai Khwang	เขตห้วยขวาง	Khet Huai Khwang	huai-khwang
+1018	10	คลองสาน	Khlong San	เขตคลองสาน	Khet Khlong San	khlong-san
+1019	10	ตลิ่งชัน	Taling Chan	เขตตลิ่งชัน	Khet Taling Chan	taling-chan
+1020	10	บางกอกน้อย	Bangkok Noi	เขตบางกอกน้อย	Khet Bangkok Noi	bangkok-noi
+1021	10	บางขุนเทียน	Bang Khun Thian	เขตบางขุนเทียน	Khet Bang Khun Thian	bang-khun-thian
+1022	10	ภาษีเจริญ	Phasi Charoen	เขตภาษีเจริญ	Khet Phasi Charoen	phasi-charoen
+1023	10	หนองแขม	Nong Khaem	เขตหนองแขม	Khet Nong Khaem	nong-khaem
+1024	10	ราษฎร์บูรณะ	Rat Burana	เขตราษฎร์บูรณะ	Khet Rat Burana	rat-burana
+1025	10	บางพลัด	Bang Phlat	เขตบางพลัด	Khet Bang Phlat	bang-phlat
+1026	10	ดินแดง	Din Daeng	เขตดินแดง	Khet Din Daeng	din-daeng
+1027	10	บึงกุ่ม	Bueng Kum	เขตบึงกุ่ม	Khet Bueng Kum	bueng-kum
+1028	10	สาทร	Sathon	เขตสาทร	Khet Sathon	sathon
+1029	10	บางซื่อ	Bang Sue	เขตบางซื่อ	Khet Bang Sue	bang-sue
+1030	10	จตุจักร	Chatuchak	เขตจตุจักร	Khet Chatuchak	chatuchak
+1031	10	บางคอแหลม	Bang Kho Laem	เขตบางคอแหลม	Khet Bang Kho Laem	bang-kho-laem
+1032	10	ประเวศ	Prawet	เขตประเวศ	Khet Prawet	prawet
+1033	10	คลองเตย	Khlong Toei	เขตคลองเตย	Khet Khlong Toei	khlong-toei
+1034	10	สวนหลวง	Suan Luang	เขตสวนหลวง	Khet Suan Luang	suan-luang
+1035	10	จอมทอง	Chom Thong	เขตจอมทอง	Khet Chom Thong	chom-thong
+1036	10	ดอนเมือง	Don Mueang	เขตดอนเมือง	Khet Don Mueang	don-mueang
+1037	10	ราชเทวี	Ratchathewi	เขตราชเทวี	Khet Ratchathewi	ratchathewi
+1038	10	ลาดพร้าว	Lat Phrao	เขตลาดพร้าว	Khet Lat Phrao	lat-phrao
+1039	10	วัฒนา	Vadhana	เขตวัฒนา	Khet Vadhana	vadhana
+1040	10	บางแค	Bang Khae	เขตบางแค	Khet Bang Khae	bang-khae
+1041	10	หลักสี่	Lak Si	เขตหลักสี่	Khet Lak Si	lak-si
+1042	10	สายไหม	Sai Mai	เขตสายไหม	Khet Sai Mai	sai-mai
+1043	10	คันนายาว	Khan Na Yao	เขตคันนายาว	Khet Khan Na Yao	khan-na-yao
+1044	10	สะพานสูง	Saphan Sung	เขตสะพานสูง	Khet Saphan Sung	saphan-sung
+1045	10	วังทองหลาง	Wang Thonglang	เขตวังทองหลาง	Khet Wang Thonglang	wang-thonglang
+1046	10	คลองสามวา	Khlong Sam Wa	เขตคลองสามวา	Khet Khlong Sam Wa	khlong-sam-wa
+1047	10	บางนา	Bang Na	เขตบางนา	Khet Bang Na	bang-na
+1048	10	ทวีวัฒนา	Thawi Watthana	เขตทวีวัฒนา	Khet Thawi Watthana	thawi-watthana
+1049	10	ทุ่งครุ	Thung Khru	เขตทุ่งครุ	Khet Thung Khru	thung-khru
+1050	10	บางบอน	Bang Bon	เขตบางบอน	Khet Bang Bon	bang-bon
+1101	11	เมืองสมุทรปราการ	Mueang Samut Prakan	อำเภอเมืองสมุทรปราการ	Amphoe Mueang Samut Prakan	mueang-samut-prakan
+1102	11	บางบ่อ	Bang Bo	อำเภอบางบ่อ	Amphoe Bang Bo	bang-bo
+1103	11	บางพลี	Bang Phli	อำเภอบางพลี	Amphoe Bang Phli	bang-phli
+1104	11	พระประแดง	Phra Pradaeng	อำเภอพระประแดง	Amphoe Phra Pradaeng	phra-pradaeng
+1105	11	พระสมุทรเจดีย์	Phra Samut Chedi	อำเภอพระสมุทรเจดีย์	Amphoe Phra Samut Chedi	phra-samut-chedi
+1106	11	บางเสาธง	Bang Sao Thong	อำเภอบางเสาธง	Amphoe Bang Sao Thong	bang-sao-thong
+1201	12	เมืองนนทบุรี	Mueang Nonthaburi	อำเภอเมืองนนทบุรี	Amphoe Mueang Nonthaburi	mueang-nonthaburi
+1202	12	บางกรวย	Bang Kruai	อำเภอบางกรวย	Amphoe Bang Kruai	bang-kruai
+1203	12	บางใหญ่	Bang Yai	อำเภอบางใหญ่	Amphoe Bang Yai	bang-yai
+1204	12	บางบัวทอง	Bang Bua Thong	อำเภอบางบัวทอง	Amphoe Bang Bua Thong	bang-bua-thong
+1205	12	ไทรน้อย	Sai Noi	อำเภอไทรน้อย	Amphoe Sai Noi	sai-noi
+1206	12	ปากเกร็ด	Pak Kret	อำเภอปากเกร็ด	Amphoe Pak Kret	pak-kret
+1301	13	เมืองปทุมธานี	Mueang Pathum Thani	อำเภอเมืองปทุมธานี	Amphoe Mueang Pathum Thani	mueang-pathum-thani
+1302	13	คลองหลวง	Khlong Luang	อำเภอคลองหลวง	Amphoe Khlong Luang	khlong-luang
+1303	13	ธัญบุรี	Thanyaburi	อำเภอธัญบุรี	Amphoe Thanyaburi	thanyaburi
+1304	13	หนองเสือ	Nong Suea	อำเภอหนองเสือ	Amphoe Nong Suea	nong-suea
+1305	13	ลาดหลุมแก้ว	Lat Lum Kaeo	อำเภอลาดหลุมแก้ว	Amphoe Lat Lum Kaeo	lat-lum-kaeo
+1306	13	ลำลูกกา	Lam Luk Ka	อำเภอลำลูกกา	Amphoe Lam Luk Ka	lam-luk-ka
+1307	13	สามโคก	Sam Khok	อำเภอสามโคก	Amphoe Sam Khok	sam-khok
+1401	14	พระนครศรีอยุธยา	Phra Nakhon Si Ayutthaya	อำเภอพระนครศรีอยุธยา	Amphoe Phra Nakhon Si Ayutthaya	phra-nakhon-si-ayutthaya
+1402	14	ท่าเรือ	Tha Ruea	อำเภอท่าเรือ	Amphoe Tha Ruea	tha-ruea
+1403	14	นครหลวง	Nakhon Luang	อำเภอนครหลวง	Amphoe Nakhon Luang	nakhon-luang
+1404	14	บางไทร	Bang Sai	อำเภอบางไทร	Amphoe Bang Sai	bang-sai
+1405	14	บางบาล	Bang Ban	อำเภอบางบาล	Amphoe Bang Ban	bang-ban
+1406	14	บางปะอิน	Bang Pa-in	อำเภอบางปะอิน	Amphoe Bang Pa-in	bang-pa-in
+1407	14	บางปะหัน	Bang Pahan	อำเภอบางปะหัน	Amphoe Bang Pahan	bang-pahan
+1408	14	ผักไห่	Phak Hai	อำเภอผักไห่	Amphoe Phak Hai	phak-hai
+1409	14	ภาชี	Phachi	อำเภอภาชี	Amphoe Phachi	phachi
+1410	14	ลาดบัวหลวง	Lat Bua Luang	อำเภอลาดบัวหลวง	Amphoe Lat Bua Luang	lat-bua-luang
+1411	14	วังน้อย	Wang Noi	อำเภอวังน้อย	Amphoe Wang Noi	wang-noi
+1412	14	เสนา	Sena	อำเภอเสนา	Amphoe Sena	sena
+1413	14	บางซ้าย	Bang Sai	อำเภอบางซ้าย	Amphoe Bang Sai	bang-sai
+1414	14	อุทัย	Uthai	อำเภออุทัย	Amphoe Uthai	uthai
+1415	14	มหาราช	Maha Rat	อำเภอมหาราช	Amphoe Maha Rat	maha-rat
+1416	14	บ้านแพรก	Ban Phraek	อำเภอบ้านแพรก	Amphoe Ban Phraek	ban-phraek
+1501	15	เมืองอ่างทอง	Mueang Ang Thong	อำเภอเมืองอ่างทอง	Amphoe Mueang Ang Thong	mueang-ang-thong
+1502	15	ไชโย	Chaiyo	อำเภอไชโย	Amphoe Chaiyo	chaiyo
+1503	15	ป่าโมก	Pa Mok	อำเภอป่าโมก	Amphoe Pa Mok	pa-mok
+1504	15	โพธิ์ทอง	Pho Thong	อำเภอโพธิ์ทอง	Amphoe Pho Thong	pho-thong
+1505	15	แสวงหา	Sawaeng Ha	อำเภอแสวงหา	Amphoe Sawaeng Ha	sawaeng-ha
+1506	15	วิเศษชัยชาญ	Wiset Chai Chan	อำเภอวิเศษชัยชาญ	Amphoe Wiset Chai Chan	wiset-chai-chan
+1507	15	สามโก้	Samko	อำเภอสามโก้	Amphoe Samko	samko
+1601	16	เมืองลพบุรี	Mueang Lop Buri	อำเภอเมืองลพบุรี	Amphoe Mueang Lop Buri	mueang-lop-buri
+1602	16	พัฒนานิคม	Phatthana Nikhom	อำเภอพัฒนานิคม	Amphoe Phatthana Nikhom	phatthana-nikhom
+1603	16	โคกสำโรง	Khok Samrong	อำเภอโคกสำโรง	Amphoe Khok Samrong	khok-samrong
+1604	16	ชัยบาดาล	Chai Badan	อำเภอชัยบาดาล	Amphoe Chai Badan	chai-badan
+1605	16	ท่าวุ้ง	Tha Wung	อำเภอท่าวุ้ง	Amphoe Tha Wung	tha-wung
+1606	16	บ้านหมี่	Ban Mi	อำเภอบ้านหมี่	Amphoe Ban Mi	ban-mi
+1607	16	ท่าหลวง	Tha Luang	อำเภอท่าหลวง	Amphoe Tha Luang	tha-luang
+1608	16	สระโบสถ์	Sa Bot	อำเภอสระโบสถ์	Amphoe Sa Bot	sa-bot
+1609	16	โคกเจริญ	Khok Charoen	อำเภอโคกเจริญ	Amphoe Khok Charoen	khok-charoen
+1610	16	ลำสนธิ	Lam Sonthi	อำเภอลำสนธิ	Amphoe Lam Sonthi	lam-sonthi
+1611	16	หนองม่วง	Nong Muang	อำเภอหนองม่วง	Amphoe Nong Muang	nong-muang
+1701	17	เมืองสิงห์บุรี	Mueang Sing Buri	อำเภอเมืองสิงห์บุรี	Amphoe Mueang Sing Buri	mueang-sing-buri
+1702	17	บางระจัน	Bang Rachan	อำเภอบางระจัน	Amphoe Bang Rachan	bang-rachan
+1703	17	ค่ายบางระจัน	Khai Bang Rachan	อำเภอค่ายบางระจัน	Amphoe Khai Bang Rachan	khai-bang-rachan
+1704	17	พรหมบุรี	Phrom Buri	อำเภอพรหมบุรี	Amphoe Phrom Buri	phrom-buri
+1705	17	ท่าช้าง	Tha Chang	อำเภอท่าช้าง	Amphoe Tha Chang	tha-chang
+1706	17	อินทร์บุรี	In Buri	อำเภออินทร์บุรี	Amphoe In Buri	in-buri
+1801	18	เมืองชัยนาท	Mueang Chai Nat	อำเภอเมืองชัยนาท	Amphoe Mueang Chai Nat	mueang-chai-nat
+1802	18	มโนรมย์	Manorom	อำเภอมโนรมย์	Amphoe Manorom	manorom
+1803	18	วัดสิงห์	Wat Sing	อำเภอวัดสิงห์	Amphoe Wat Sing	wat-sing
+1804	18	สรรพยา	Sapphaya	อำเภอสรรพยา	Amphoe Sapphaya	sapphaya
+1805	18	สรรคบุรี	Sankhaburi	อำเภอสรรคบุรี	Amphoe Sankhaburi	sankhaburi
+1806	18	หันคา	Hankha	อำเภอหันคา	Amphoe Hankha	hankha
+1807	18	หนองมะโมง	Nong Mamong	อำเภอหนองมะโมง	Amphoe Nong Mamong	nong-mamong
+1808	18	เนินขาม	Noen Kham	อำเภอเนินขาม	Amphoe Noen Kham	noen-kham
+1901	19	เมืองสระบุรี	Mueang Saraburi	อำเภอเมืองสระบุรี	Amphoe Mueang Saraburi	mueang-saraburi
+1902	19	แก่งคอย	Kaeng Khoi	อำเภอแก่งคอย	Amphoe Kaeng Khoi	kaeng-khoi
+1903	19	หนองแค	Nong Khae	อำเภอหนองแค	Amphoe Nong Khae	nong-khae
+1904	19	วิหารแดง	Wihan Daeng	อำเภอวิหารแดง	Amphoe Wihan Daeng	wihan-daeng
+1905	19	หนองแซง	Nong Saeng	อำเภอหนองแซง	Amphoe Nong Saeng	nong-saeng
+1906	19	บ้านหมอ	Ban Mo	อำเภอบ้านหมอ	Amphoe Ban Mo	ban-mo
+1907	19	ดอนพุด	Don Phut	อำเภอดอนพุด	Amphoe Don Phut	don-phut
+1908	19	หนองโดน	Nong Don	อำเภอหนองโดน	Amphoe Nong Don	nong-don
+1909	19	พระพุทธบาท	Phra Phutthabat	อำเภอพระพุทธบาท	Amphoe Phra Phutthabat	phra-phutthabat
+1910	19	เสาไห้	Sao Hai	อำเภอเสาไห้	Amphoe Sao Hai	sao-hai
+1911	19	มวกเหล็ก	Muak Lek	อำเภอมวกเหล็ก	Amphoe Muak Lek	muak-lek
+1912	19	วังม่วง	Wang Muang	อำเภอวังม่วง	Amphoe Wang Muang	wang-muang
+1913	19	เฉลิมพระเกียรติ	Chaloem Phra Kiat	อำเภอเฉลิมพระเกียรติ	Amphoe Chaloem Phra Kiat	chaloem-phra-kiat
+2001	20	เมืองชลบุรี	Mueang Chon Buri	อำเภอเมืองชลบุรี	Amphoe Mueang Chon Buri	mueang-chon-buri
+2002	20	บ้านบึง	Ban Bueng	อำเภอบ้านบึง	Amphoe Ban Bueng	ban-bueng
+2003	20	หนองใหญ่	Nong Yai	อำเภอหนองใหญ่	Amphoe Nong Yai	nong-yai
+2004	20	บางละมุง	Bang Lamung	อำเภอบางละมุง	Amphoe Bang Lamung	bang-lamung
+2005	20	พานทอง	Phan Thong	อำเภอพานทอง	Amphoe Phan Thong	phan-thong
+2006	20	พนัสนิคม	Phanat Nikhom	อำเภอพนัสนิคม	Amphoe Phanat Nikhom	phanat-nikhom
+2007	20	ศรีราชา	Si Racha	อำเภอศรีราชา	Amphoe Si Racha	si-racha
+2008	20	เกาะสีชัง	Ko Sichang	อำเภอเกาะสีชัง	Amphoe Ko Sichang	ko-sichang
+2009	20	สัตหีบ	Sattahip	อำเภอสัตหีบ	Amphoe Sattahip	sattahip
+2010	20	บ่อทอง	Bo Thong	อำเภอบ่อทอง	Amphoe Bo Thong	bo-thong
+2011	20	เกาะจันทร์	Ko Chan	อำเภอเกาะจันทร์	Amphoe Ko Chan	ko-chan
+2101	21	เมืองระยอง	Mueang Rayong	อำเภอเมืองระยอง	Amphoe Mueang Rayong	mueang-rayong
+2102	21	บ้านฉาง	Ban Chang	อำเภอบ้านฉาง	Amphoe Ban Chang	ban-chang
+2103	21	แกลง	Klaeng	อำเภอแกลง	Amphoe Klaeng	klaeng
+2104	21	วังจันทร์	Wang Chan	อำเภอวังจันทร์	Amphoe Wang Chan	wang-chan
+2105	21	บ้านค่าย	Ban Khai	อำเภอบ้านค่าย	Amphoe Ban Khai	ban-khai
+2106	21	ปลวกแดง	Pluak Daeng	อำเภอปลวกแดง	Amphoe Pluak Daeng	pluak-daeng
+2107	21	เขาชะเมา	Khao Chamao	อำเภอเขาชะเมา	Amphoe Khao Chamao	khao-chamao
+2108	21	นิคมพัฒนา	Nikhom Phatthana	อำเภอนิคมพัฒนา	Amphoe Nikhom Phatthana	nikhom-phatthana
+2201	22	เมืองจันทบุรี	Mueang Chanthaburi	อำเภอเมืองจันทบุรี	Amphoe Mueang Chanthaburi	mueang-chanthaburi
+2202	22	ขลุง	Khlung	อำเภอขลุง	Amphoe Khlung	khlung
+2203	22	ท่าใหม่	Tha Mai	อำเภอท่าใหม่	Amphoe Tha Mai	tha-mai
+2204	22	โป่งน้ำร้อน	Pong Nam Ron	อำเภอโป่งน้ำร้อน	Amphoe Pong Nam Ron	pong-nam-ron
+2205	22	มะขาม	Makham	อำเภอมะขาม	Amphoe Makham	makham
+2206	22	แหลมสิงห์	Laem Sing	อำเภอแหลมสิงห์	Amphoe Laem Sing	laem-sing
+2207	22	สอยดาว	Soi Dao	อำเภอสอยดาว	Amphoe Soi Dao	soi-dao
+2208	22	แก่งหางแมว	Kaeng Hang Maeo	อำเภอแก่งหางแมว	Amphoe Kaeng Hang Maeo	kaeng-hang-maeo
+2209	22	นายายอาม	Na Yai Am	อำเภอนายายอาม	Amphoe Na Yai Am	na-yai-am
+2210	22	เขาคิชฌกูฏ	Khao Khitchakut	อำเภอเขาคิชฌกูฏ	Amphoe Khao Khitchakut	khao-khitchakut
+2301	23	เมืองตราด	Mueang Trat	อำเภอเมืองตราด	Amphoe Mueang Trat	mueang-trat
+2302	23	คลองใหญ่	Khlong Yai	อำเภอคลองใหญ่	Amphoe Khlong Yai	khlong-yai
+2303	23	เขาสมิง	Khao Saming	อำเภอเขาสมิง	Amphoe Khao Saming	khao-saming
+2304	23	บ่อไร่	Bo Rai	อำเภอบ่อไร่	Amphoe Bo Rai	bo-rai
+2305	23	แหลมงอบ	Laem Ngop	อำเภอแหลมงอบ	Amphoe Laem Ngop	laem-ngop
+2306	23	เกาะกูด	Ko Kut	อำเภอเกาะกูด	Amphoe Ko Kut	ko-kut
+2307	23	เกาะช้าง	Ko Chang	อำเภอเกาะช้าง	Amphoe Ko Chang	ko-chang
+2401	24	เมืองฉะเชิงเทรา	Mueang Chachoengsao	อำเภอเมืองฉะเชิงเทรา	Amphoe Mueang Chachoengsao	mueang-chachoengsao
+2402	24	บางคล้า	Bang Khla	อำเภอบางคล้า	Amphoe Bang Khla	bang-khla
+2403	24	บางน้ำเปรี้ยว	Bang Nam Priao	อำเภอบางน้ำเปรี้ยว	Amphoe Bang Nam Priao	bang-nam-priao
+2404	24	บางปะกง	Bang Pakong	อำเภอบางปะกง	Amphoe Bang Pakong	bang-pakong
+2405	24	บ้านโพธิ์	Ban Pho	อำเภอบ้านโพธิ์	Amphoe Ban Pho	ban-pho
+2406	24	พนมสารคาม	Phanom Sarakham	อำเภอพนมสารคาม	Amphoe Phanom Sarakham	phanom-sarakham
+2407	24	ราชสาส์น	Ratchasan	อำเภอราชสาส์น	Amphoe Ratchasan	ratchasan
+2408	24	สนามชัยเขต	Sanam Chai Khet	อำเภอสนามชัยเขต	Amphoe Sanam Chai Khet	sanam-chai-khet
+2409	24	แปลงยาว	Plaeng Yao	อำเภอแปลงยาว	Amphoe Plaeng Yao	plaeng-yao
+2410	24	ท่าตะเกียบ	Tha Takiap	อำเภอท่าตะเกียบ	Amphoe Tha Takiap	tha-takiap
+2411	24	คลองเขื่อน	Khlong Khuean	อำเภอคลองเขื่อน	Amphoe Khlong Khuean	khlong-khuean
+2501	25	เมืองปราจีนบุรี	Mueang Prachin Buri	อำเภอเมืองปราจีนบุรี	Amphoe Mueang Prachin Buri	mueang-prachin-buri
+2502	25	กบินทร์บุรี	Kabin Buri	อำเภอกบินทร์บุรี	Amphoe Kabin Buri	kabin-buri
+2503	25	นาดี	Na Di	อำเภอนาดี	Amphoe Na Di	na-di
+2506	25	บ้านสร้าง	Ban Sang	อำเภอบ้านสร้าง	Amphoe Ban Sang	ban-sang
+2507	25	ประจันตคาม	Prachantakham	อำเภอประจันตคาม	Amphoe Prachantakham	prachantakham
+2508	25	ศรีมหาโพธิ	Si Maha Phot	อำเภอศรีมหาโพธิ	Amphoe Si Maha Phot	si-maha-phot
+2509	25	ศรีมโหสถ	Si Mahosot	อำเภอศรีมโหสถ	Amphoe Si Mahosot	si-mahosot
+2601	26	เมืองนครนายก	Mueang Nakhon Nayok	อำเภอเมืองนครนายก	Amphoe Mueang Nakhon Nayok	mueang-nakhon-nayok
+2602	26	ปากพลี	Pak Phli	อำเภอปากพลี	Amphoe Pak Phli	pak-phli
+2603	26	บ้านนา	Ban Na	อำเภอบ้านนา	Amphoe Ban Na	ban-na
+2604	26	องครักษ์	Ongkharak	อำเภอองครักษ์	Amphoe Ongkharak	ongkharak
+2701	27	เมืองสระแก้ว	Mueang Sa Kaeo	อำเภอเมืองสระแก้ว	Amphoe Mueang Sa Kaeo	mueang-sa-kaeo
+2702	27	คลองหาด	Khlong Hat	อำเภอคลองหาด	Amphoe Khlong Hat	khlong-hat
+2703	27	ตาพระยา	Ta Phraya	อำเภอตาพระยา	Amphoe Ta Phraya	ta-phraya
+2704	27	วังน้ำเย็น	Wang Nam Yen	อำเภอวังน้ำเย็น	Amphoe Wang Nam Yen	wang-nam-yen
+2705	27	วัฒนานคร	Watthana Nakhon	อำเภอวัฒนานคร	Amphoe Watthana Nakhon	watthana-nakhon
+2706	27	อรัญประเทศ	Aranyaprathet	อำเภออรัญประเทศ	Amphoe Aranyaprathet	aranyaprathet
+2707	27	เขาฉกรรจ์	Khao Chakan	อำเภอเขาฉกรรจ์	Amphoe Khao Chakan	khao-chakan
+2708	27	โคกสูง	Khok Sung	อำเภอโคกสูง	Amphoe Khok Sung	khok-sung
+2709	27	วังสมบูรณ์	Wang Sombun	อำเภอวังสมบูรณ์	Amphoe Wang Sombun	wang-sombun
+3001	30	เมืองนครราชสีมา	Mueang Nakhon Ratchasima	อำเภอเมืองนครราชสีมา	Amphoe Mueang Nakhon Ratchasima	mueang-nakhon-ratchasima
+3002	30	ครบุรี	Khon Buri	อำเภอครบุรี	Amphoe Khon Buri	khon-buri
+3003	30	เสิงสาง	Soeng Sang	อำเภอเสิงสาง	Amphoe Soeng Sang	soeng-sang
+3004	30	คง	Khong	อำเภอคง	Amphoe Khong	khong
+3005	30	บ้านเหลื่อม	Ban Lueam	อำเภอบ้านเหลื่อม	Amphoe Ban Lueam	ban-lueam
+3006	30	จักราช	Chakkarat	อำเภอจักราช	Amphoe Chakkarat	chakkarat
+3007	30	โชคชัย	Chok Chai	อำเภอโชคชัย	Amphoe Chok Chai	chok-chai
+3008	30	ด่านขุนทด	Dan Khun Thot	อำเภอด่านขุนทด	Amphoe Dan Khun Thot	dan-khun-thot
+3009	30	โนนไทย	Non Thai	อำเภอโนนไทย	Amphoe Non Thai	non-thai
+3010	30	โนนสูง	Non Sung	อำเภอโนนสูง	Amphoe Non Sung	non-sung
+3011	30	ขามสะแกแสง	Kham Sakaesaeng	อำเภอขามสะแกแสง	Amphoe Kham Sakaesaeng	kham-sakaesaeng
+3012	30	บัวใหญ่	Bua Yai	อำเภอบัวใหญ่	Amphoe Bua Yai	bua-yai
+3013	30	ประทาย	Prathai	อำเภอประทาย	Amphoe Prathai	prathai
+3014	30	ปักธงชัย	Pak Thong Chai	อำเภอปักธงชัย	Amphoe Pak Thong Chai	pak-thong-chai
+3015	30	พิมาย	Phimai	อำเภอพิมาย	Amphoe Phimai	phimai
+3016	30	ห้วยแถลง	Huai Thalaeng	อำเภอห้วยแถลง	Amphoe Huai Thalaeng	huai-thalaeng
+3017	30	ชุมพวง	Chum Phuang	อำเภอชุมพวง	Amphoe Chum Phuang	chum-phuang
+3018	30	สูงเนิน	Sung Noen	อำเภอสูงเนิน	Amphoe Sung Noen	sung-noen
+3019	30	ขามทะเลสอ	Kham Thale So	อำเภอขามทะเลสอ	Amphoe Kham Thale So	kham-thale-so
+3020	30	สีคิ้ว	Sikhio	อำเภอสีคิ้ว	Amphoe Sikhio	sikhio
+3021	30	ปากช่อง	Pak Chong	อำเภอปากช่อง	Amphoe Pak Chong	pak-chong
+3022	30	หนองบุญมาก	Nong Bunmak	อำเภอหนองบุญมาก	Amphoe Nong Bunmak	nong-bunmak
+3023	30	แก้งสนามนาง	Kaeng Sanam Nang	อำเภอแก้งสนามนาง	Amphoe Kaeng Sanam Nang	kaeng-sanam-nang
+3024	30	โนนแดง	Non Daeng	อำเภอโนนแดง	Amphoe Non Daeng	non-daeng
+3025	30	วังน้ำเขียว	Wang Nam Khiao	อำเภอวังน้ำเขียว	Amphoe Wang Nam Khiao	wang-nam-khiao
+3026	30	เทพารักษ์	Thepharak	อำเภอเทพารักษ์	Amphoe Thepharak	thepharak
+3027	30	เมืองยาง	Mueang Yang	อำเภอเมืองยาง	Amphoe Mueang Yang	mueang-yang
+3028	30	พระทองคำ	Phra Thong Kham	อำเภอพระทองคำ	Amphoe Phra Thong Kham	phra-thong-kham
+3029	30	ลำทะเมนชัย	Lam Thamenchai	อำเภอลำทะเมนชัย	Amphoe Lam Thamenchai	lam-thamenchai
+3030	30	บัวลาย	Bua Lai	อำเภอบัวลาย	Amphoe Bua Lai	bua-lai
+3031	30	สีดา	Sida	อำเภอสีดา	Amphoe Sida	sida
+3032	30	เฉลิมพระเกียรติ	Chaloem Phra Kiat	อำเภอเฉลิมพระเกียรติ	Amphoe Chaloem Phra Kiat	chaloem-phra-kiat
+3101	31	เมืองบุรีรัมย์	Mueang Buri Ram	อำเภอเมืองบุรีรัมย์	Amphoe Mueang Buri Ram	mueang-buri-ram
+3102	31	คูเมือง	Khu Mueang	อำเภอคูเมือง	Amphoe Khu Mueang	khu-mueang
+3103	31	กระสัง	Krasang	อำเภอกระสัง	Amphoe Krasang	krasang
+3104	31	นางรอง	Nang Rong	อำเภอนางรอง	Amphoe Nang Rong	nang-rong
+3105	31	หนองกี่	Nong Ki	อำเภอหนองกี่	Amphoe Nong Ki	nong-ki
+3106	31	ละหานทราย	Lahan Sai	อำเภอละหานทราย	Amphoe Lahan Sai	lahan-sai
+3107	31	ประโคนชัย	Prakhon Chai	อำเภอประโคนชัย	Amphoe Prakhon Chai	prakhon-chai
+3108	31	บ้านกรวด	Ban Kruat	อำเภอบ้านกรวด	Amphoe Ban Kruat	ban-kruat
+3109	31	พุทไธสง	Phutthaisong	อำเภอพุทไธสง	Amphoe Phutthaisong	phutthaisong
+3110	31	ลำปลายมาศ	Lam Plai Mat	อำเภอลำปลายมาศ	Amphoe Lam Plai Mat	lam-plai-mat
+3111	31	สตึก	Satuek	อำเภอสตึก	Amphoe Satuek	satuek
+3112	31	ปะคำ	Pakham	อำเภอปะคำ	Amphoe Pakham	pakham
+3113	31	นาโพธิ์	Na Pho	อำเภอนาโพธิ์	Amphoe Na Pho	na-pho
+3114	31	หนองหงส์	Nong Hong	อำเภอหนองหงส์	Amphoe Nong Hong	nong-hong
+3115	31	พลับพลาชัย	Phlapphla Chai	อำเภอพลับพลาชัย	Amphoe Phlapphla Chai	phlapphla-chai
+3116	31	ห้วยราช	Huai Rat	อำเภอห้วยราช	Amphoe Huai Rat	huai-rat
+3117	31	โนนสุวรรณ	Non Suwan	อำเภอโนนสุวรรณ	Amphoe Non Suwan	non-suwan
+3118	31	ชำนิ	Chamni	อำเภอชำนิ	Amphoe Chamni	chamni
+3119	31	บ้านใหม่ไชยพจน์	Ban Mai Chaiyaphot	อำเภอบ้านใหม่ไชยพจน์	Amphoe Ban Mai Chaiyaphot	ban-mai-chaiyaphot
+3120	31	โนนดินแดง	Non Din Daeng	อำเภอโนนดินแดง	Amphoe Non Din Daeng	non-din-daeng
+3121	31	บ้านด่าน	Ban Dan	อำเภอบ้านด่าน	Amphoe Ban Dan	ban-dan
+3122	31	แคนดง	Khaen Dong	อำเภอแคนดง	Amphoe Khaen Dong	khaen-dong
+3123	31	เฉลิมพระเกียรติ	Chaloem Phra Kiat	อำเภอเฉลิมพระเกียรติ	Amphoe Chaloem Phra Kiat	chaloem-phra-kiat
+3201	32	เมืองสุรินทร์	Mueang Surin	อำเภอเมืองสุรินทร์	Amphoe Mueang Surin	mueang-surin
+3202	32	ชุมพลบุรี	Chumphon Buri	อำเภอชุมพลบุรี	Amphoe Chumphon Buri	chumphon-buri
+3203	32	ท่าตูม	Tha Tum	อำเภอท่าตูม	Amphoe Tha Tum	tha-tum
+3204	32	จอมพระ	Chom Phra	อำเภอจอมพระ	Amphoe Chom Phra	chom-phra
+3205	32	ปราสาท	Prasat	อำเภอปราสาท	Amphoe Prasat	prasat
+3206	32	กาบเชิง	Kap Choeng	อำเภอกาบเชิง	Amphoe Kap Choeng	kap-choeng
+3207	32	รัตนบุรี	Rattanaburi	อำเภอรัตนบุรี	Amphoe Rattanaburi	rattanaburi
+3208	32	สนม	Sanom	อำเภอสนม	Amphoe Sanom	sanom
+3209	32	ศีขรภูมิ	Sikhoraphum	อำเภอศีขรภูมิ	Amphoe Sikhoraphum	sikhoraphum
+3210	32	สังขะ	Sangkha	อำเภอสังขะ	Amphoe Sangkha	sangkha
+3211	32	ลำดวน	Lamduan	อำเภอลำดวน	Amphoe Lamduan	lamduan
+3212	32	สำโรงทาบ	Samrong Thap	อำเภอสำโรงทาบ	Amphoe Samrong Thap	samrong-thap
+3213	32	บัวเชด	Buachet	อำเภอบัวเชด	Amphoe Buachet	buachet
+3214	32	พนมดงรัก	Phanom Dong Rak	อำเภอพนมดงรัก	Amphoe Phanom Dong Rak	phanom-dong-rak
+3215	32	ศรีณรงค์	Si Narong	อำเภอศรีณรงค์	Amphoe Si Narong	si-narong
+3216	32	เขวาสินรินทร์	Khwao Sinrin	อำเภอเขวาสินรินทร์	Amphoe Khwao Sinrin	khwao-sinrin
+3217	32	โนนนารายณ์	Non Narai	อำเภอโนนนารายณ์	Amphoe Non Narai	non-narai
+3301	33	เมืองศรีสะเกษ	Mueang Si Sa Ket	อำเภอเมืองศรีสะเกษ	Amphoe Mueang Si Sa Ket	mueang-si-sa-ket
+3302	33	ยางชุมน้อย	Yang Chum Noi	อำเภอยางชุมน้อย	Amphoe Yang Chum Noi	yang-chum-noi
+3303	33	กันทรารมย์	Kanthararom	อำเภอกันทรารมย์	Amphoe Kanthararom	kanthararom
+3304	33	กันทรลักษ์	Kantharalak	อำเภอกันทรลักษ์	Amphoe Kantharalak	kantharalak
+3305	33	ขุขันธ์	Khukhan	อำเภอขุขันธ์	Amphoe Khukhan	khukhan
+3306	33	ไพรบึง	Phrai Bueng	อำเภอไพรบึง	Amphoe Phrai Bueng	phrai-bueng
+3307	33	ปรางค์กู่	Prang Ku	อำเภอปรางค์กู่	Amphoe Prang Ku	prang-ku
+3308	33	ขุนหาญ	Khun Han	อำเภอขุนหาญ	Amphoe Khun Han	khun-han
+3309	33	ราษีไศล	Rasi Salai	อำเภอราษีไศล	Amphoe Rasi Salai	rasi-salai
+3310	33	อุทุมพรพิสัย	Uthumphon Phisai	อำเภออุทุมพรพิสัย	Amphoe Uthumphon Phisai	uthumphon-phisai
+3311	33	บึงบูรพ์	Bueng Bun	อำเภอบึงบูรพ์	Amphoe Bueng Bun	bueng-bun
+3312	33	ห้วยทับทัน	Huai Thap Than	อำเภอห้วยทับทัน	Amphoe Huai Thap Than	huai-thap-than
+3313	33	โนนคูณ	Non Khun	อำเภอโนนคูณ	Amphoe Non Khun	non-khun
+3314	33	ศรีรัตนะ	Si Rattana	อำเภอศรีรัตนะ	Amphoe Si Rattana	si-rattana
+3315	33	น้ำเกลี้ยง	Nam Kliang	อำเภอน้ำเกลี้ยง	Amphoe Nam Kliang	nam-kliang
+3316	33	วังหิน	Wang Hin	อำเภอวังหิน	Amphoe Wang Hin	wang-hin
+3317	33	ภูสิงห์	Phu Sing	อำเภอภูสิงห์	Amphoe Phu Sing	phu-sing
+3318	33	เมืองจันทร์	Mueang Chan	อำเภอเมืองจันทร์	Amphoe Mueang Chan	mueang-chan
+3319	33	เบญจลักษ์	Benchalak	อำเภอเบญจลักษ์	Amphoe Benchalak	benchalak
+3320	33	พยุห์	Phayu	อำเภอพยุห์	Amphoe Phayu	phayu
+3321	33	โพธิ์ศรีสุวรรณ	Pho Si Suwan	อำเภอโพธิ์ศรีสุวรรณ	Amphoe Pho Si Suwan	pho-si-suwan
+3322	33	ศิลาลาด	Sila Lat	อำเภอศิลาลาด	Amphoe Sila Lat	sila-lat
+3401	34	เมืองอุบลราชธานี	Mueang Ubon Ratchathani	อำเภอเมืองอุบลราชธานี	Amphoe Mueang Ubon Ratchathani	mueang-ubon-ratchathani
+3402	34	ศรีเมืองใหม่	Si Mueang Mai	อำเภอศรีเมืองใหม่	Amphoe Si Mueang Mai	si-mueang-mai
+3403	34	โขงเจียม	Khong Chiam	อำเภอโขงเจียม	Amphoe Khong Chiam	khong-chiam
+3404	34	เขื่องใน	Khueang Nai	อำเภอเขื่องใน	Amphoe Khueang Nai	khueang-nai
+3405	34	เขมราฐ	Khemarat	อำเภอเขมราฐ	Amphoe Khemarat	khemarat
+3407	34	เดชอุดม	Det Udom	อำเภอเดชอุดม	Amphoe Det Udom	det-udom
+3408	34	นาจะหลวย	Na Chaluai	อำเภอนาจะหลวย	Amphoe Na Chaluai	na-chaluai
+3409	34	น้ำยืน	Nam Yuen	อำเภอน้ำยืน	Amphoe Nam Yuen	nam-yuen
+3410	34	บุณฑริก	Buntharik	อำเภอบุณฑริก	Amphoe Buntharik	buntharik
+3411	34	ตระการพืชผล	Trakan Phuet Phon	อำเภอตระการพืชผล	Amphoe Trakan Phuet Phon	trakan-phuet-phon
+3412	34	กุดข้าวปุ้น	Kut Khaopun	อำเภอกุดข้าวปุ้น	Amphoe Kut Khaopun	kut-khaopun
+3414	34	ม่วงสามสิบ	Muang Sam Sip	อำเภอม่วงสามสิบ	Amphoe Muang Sam Sip	muang-sam-sip
+3415	34	วารินชำราบ	Warin Chamrap	อำเภอวารินชำราบ	Amphoe Warin Chamrap	warin-chamrap
+3419	34	พิบูลมังสาหาร	Phibun Mangsahan	อำเภอพิบูลมังสาหาร	Amphoe Phibun Mangsahan	phibun-mangsahan
+3420	34	ตาลสุม	Tan Sum	อำเภอตาลสุม	Amphoe Tan Sum	tan-sum
+3421	34	โพธิ์ไทร	Pho Sai	อำเภอโพธิ์ไทร	Amphoe Pho Sai	pho-sai
+3422	34	สำโรง	Samrong	อำเภอสำโรง	Amphoe Samrong	samrong
+3424	34	ดอนมดแดง	Don Mot Daeng	อำเภอดอนมดแดง	Amphoe Don Mot Daeng	don-mot-daeng
+3425	34	สิรินธร	Sirindhorn	อำเภอสิรินธร	Amphoe Sirindhorn	sirindhorn
+3426	34	ทุ่งศรีอุดม	Thung Si Udom	อำเภอทุ่งศรีอุดม	Amphoe Thung Si Udom	thung-si-udom
+3429	34	นาเยีย	Na Yia	อำเภอนาเยีย	Amphoe Na Yia	na-yia
+3430	34	นาตาล	Na Tan	อำเภอนาตาล	Amphoe Na Tan	na-tan
+3431	34	เหล่าเสือโก้ก	Lao Suea Kok	อำเภอเหล่าเสือโก้ก	Amphoe Lao Suea Kok	lao-suea-kok
+3432	34	สว่างวีระวงศ์	Sawang Wirawong	อำเภอสว่างวีระวงศ์	Amphoe Sawang Wirawong	sawang-wirawong
+3433	34	น้ำขุ่น	Nam Khun	อำเภอน้ำขุ่น	Amphoe Nam Khun	nam-khun
+3501	35	เมืองยโสธร	Mueang Yasothon	อำเภอเมืองยโสธร	Amphoe Mueang Yasothon	mueang-yasothon
+3502	35	ทรายมูล	Sai Mun	อำเภอทรายมูล	Amphoe Sai Mun	sai-mun
+3503	35	กุดชุม	Kut Chum	อำเภอกุดชุม	Amphoe Kut Chum	kut-chum
+3504	35	คำเขื่อนแก้ว	Kham Khuean Kaeo	อำเภอคำเขื่อนแก้ว	Amphoe Kham Khuean Kaeo	kham-khuean-kaeo
+3505	35	ป่าติ้ว	Pa Tio	อำเภอป่าติ้ว	Amphoe Pa Tio	pa-tio
+3506	35	มหาชนะชัย	Maha Chana Chai	อำเภอมหาชนะชัย	Amphoe Maha Chana Chai	maha-chana-chai
+3507	35	ค้อวัง	Kho Wang	อำเภอค้อวัง	Amphoe Kho Wang	kho-wang
+3508	35	เลิงนกทา	Loeng Nok Tha	อำเภอเลิงนกทา	Amphoe Loeng Nok Tha	loeng-nok-tha
+3509	35	ไทยเจริญ	Thai Charoen	อำเภอไทยเจริญ	Amphoe Thai Charoen	thai-charoen
+3601	36	เมืองชัยภูมิ	Mueang Chaiyaphum	อำเภอเมืองชัยภูมิ	Amphoe Mueang Chaiyaphum	mueang-chaiyaphum
+3602	36	บ้านเขว้า	Ban Khwao	อำเภอบ้านเขว้า	Amphoe Ban Khwao	ban-khwao
+3603	36	คอนสวรรค์	Khon Sawan	อำเภอคอนสวรรค์	Amphoe Khon Sawan	khon-sawan
+3604	36	เกษตรสมบูรณ์	Kaset Sombun	อำเภอเกษตรสมบูรณ์	Amphoe Kaset Sombun	kaset-sombun
+3605	36	หนองบัวแดง	Nong Bua Daeng	อำเภอหนองบัวแดง	Amphoe Nong Bua Daeng	nong-bua-daeng
+3606	36	จัตุรัส	Chatturat	อำเภอจัตุรัส	Amphoe Chatturat	chatturat
+3607	36	บำเหน็จณรงค์	Bamnet Narong	อำเภอบำเหน็จณรงค์	Amphoe Bamnet Narong	bamnet-narong
+3608	36	หนองบัวระเหว	Nong Bua Rawe	อำเภอหนองบัวระเหว	Amphoe Nong Bua Rawe	nong-bua-rawe
+3609	36	เทพสถิต	Thep Sathit	อำเภอเทพสถิต	Amphoe Thep Sathit	thep-sathit
+3610	36	ภูเขียว	Phu Khiao	อำเภอภูเขียว	Amphoe Phu Khiao	phu-khiao
+3611	36	บ้านแท่น	Ban Thaen	อำเภอบ้านแท่น	Amphoe Ban Thaen	ban-thaen
+3612	36	แก้งคร้อ	Kaeng Khro	อำเภอแก้งคร้อ	Amphoe Kaeng Khro	kaeng-khro
+3613	36	คอนสาร	Khon San	อำเภอคอนสาร	Amphoe Khon San	khon-san
+3614	36	ภักดีชุมพล	Phakdi Chumphon	อำเภอภักดีชุมพล	Amphoe Phakdi Chumphon	phakdi-chumphon
+3615	36	เนินสง่า	Noen Sa-nga	อำเภอเนินสง่า	Amphoe Noen Sa-nga	noen-sa-nga
+3616	36	ซับใหญ่	Sap Yai	อำเภอซับใหญ่	Amphoe Sap Yai	sap-yai
+3701	37	เมืองอำนาจเจริญ	Mueang Amnat Charoen	อำเภอเมืองอำนาจเจริญ	Amphoe Mueang Amnat Charoen	mueang-amnat-charoen
+3702	37	ชานุมาน	Chanuman	อำเภอชานุมาน	Amphoe Chanuman	chanuman
+3703	37	ปทุมราชวงศา	Pathum Ratchawongsa	อำเภอปทุมราชวงศา	Amphoe Pathum Ratchawongsa	pathum-ratchawongsa
+3704	37	พนา	Phana	อำเภอพนา	Amphoe Phana	phana
+3705	37	เสนางคนิคม	Senangkhanikhom	อำเภอเสนางคนิคม	Amphoe Senangkhanikhom	senangkhanikhom
+3706	37	หัวตะพาน	Hua Taphan	อำเภอหัวตะพาน	Amphoe Hua Taphan	hua-taphan
+3707	37	ลืออำนาจ	Lue Amnat	อำเภอลืออำนาจ	Amphoe Lue Amnat	lue-amnat
+3801	38	เมืองบึงกาฬ	Mueang Bueng Kan	อำเภอเมืองบึงกาฬ	Amphoe Mueang Bueng Kan	mueang-bueng-kan
+3802	38	พรเจริญ	Phon Charoen	อำเภอพรเจริญ	Amphoe Phon Charoen	phon-charoen
+3803	38	โซ่พิสัย	So Phisai	อำเภอโซ่พิสัย	Amphoe So Phisai	so-phisai
+3804	38	เซกา	Seka	อำเภอเซกา	Amphoe Seka	seka
+3805	38	ปากคาด	Pak Khat	อำเภอปากคาด	Amphoe Pak Khat	pak-khat
+3806	38	บึงโขงหลง	Bueng Khong Long	อำเภอบึงโขงหลง	Amphoe Bueng Khong Long	bueng-khong-long
+3807	38	ศรีวิไล	Si Wilai	อำเภอศรีวิไล	Amphoe Si Wilai	si-wilai
+3808	38	บุ่งคล้า	Bung Khla	อำเภอบุ่งคล้า	Amphoe Bung Khla	bung-khla
+3901	39	เมืองหนองบัวลำภู	Mueang Nong Bua Lam Phu	อำเภอเมืองหนองบัวลำภู	Amphoe Mueang Nong Bua Lam Phu	mueang-nong-bua-lam-phu
+3902	39	นากลาง	Na Klang	อำเภอนากลาง	Amphoe Na Klang	na-klang
+3903	39	โนนสัง	Non Sang	อำเภอโนนสัง	Amphoe Non Sang	non-sang
+3904	39	ศรีบุญเรือง	Si Bun Rueang	อำเภอศรีบุญเรือง	Amphoe Si Bun Rueang	si-bun-rueang
+3905	39	สุวรรณคูหา	Suwannakhuha	อำเภอสุวรรณคูหา	Amphoe Suwannakhuha	suwannakhuha
+3906	39	นาวัง	Na Wang	อำเภอนาวัง	Amphoe Na Wang	na-wang
+4001	40	เมืองขอนแก่น	Mueang Khon Kaen	อำเภอเมืองขอนแก่น	Amphoe Mueang Khon Kaen	mueang-khon-kaen
+4002	40	บ้านฝาง	Ban Fang	อำเภอบ้านฝาง	Amphoe Ban Fang	ban-fang
+4003	40	พระยืน	Phra Yuen	อำเภอพระยืน	Amphoe Phra Yuen	phra-yuen
+4004	40	หนองเรือ	Nong Ruea	อำเภอหนองเรือ	Amphoe Nong Ruea	nong-ruea
+4005	40	ชุมแพ	Chum Phae	อำเภอชุมแพ	Amphoe Chum Phae	chum-phae
+4006	40	สีชมพู	Si Chomphu	อำเภอสีชมพู	Amphoe Si Chomphu	si-chomphu
+4007	40	น้ำพอง	Nam Phong	อำเภอน้ำพอง	Amphoe Nam Phong	nam-phong
+4008	40	อุบลรัตน์	Ubolratana	อำเภออุบลรัตน์	Amphoe Ubolratana	ubolratana
+4009	40	กระนวน	Kranuan	อำเภอกระนวน	Amphoe Kranuan	kranuan
+4010	40	บ้านไผ่	Ban Phai	อำเภอบ้านไผ่	Amphoe Ban Phai	ban-phai
+4011	40	เปือยน้อย	Pueai Noi	อำเภอเปือยน้อย	Amphoe Pueai Noi	pueai-noi
+4012	40	พล	Phon	อำเภอพล	Amphoe Phon	phon
+4013	40	แวงใหญ่	Waeng Yai	อำเภอแวงใหญ่	Amphoe Waeng Yai	waeng-yai
+4014	40	แวงน้อย	Waeng Noi	อำเภอแวงน้อย	Amphoe Waeng Noi	waeng-noi
+4015	40	หนองสองห้อง	Nong Song Hong	อำเภอหนองสองห้อง	Amphoe Nong Song Hong	nong-song-hong
+4016	40	ภูเวียง	Phu Wiang	อำเภอภูเวียง	Amphoe Phu Wiang	phu-wiang
+4017	40	มัญจาคีรี	Mancha Khiri	อำเภอมัญจาคีรี	Amphoe Mancha Khiri	mancha-khiri
+4018	40	ชนบท	Chonnabot	อำเภอชนบท	Amphoe Chonnabot	chonnabot
+4019	40	เขาสวนกวาง	Khao Suan Kwang	อำเภอเขาสวนกวาง	Amphoe Khao Suan Kwang	khao-suan-kwang
+4020	40	ภูผาม่าน	Phu Pha Man	อำเภอภูผาม่าน	Amphoe Phu Pha Man	phu-pha-man
+4021	40	ซำสูง	Sam Sung	อำเภอซำสูง	Amphoe Sam Sung	sam-sung
+4022	40	โคกโพธิ์ไชย	Khok Pho Chai	อำเภอโคกโพธิ์ไชย	Amphoe Khok Pho Chai	khok-pho-chai
+4023	40	หนองนาคำ	Nong Na Kham	อำเภอหนองนาคำ	Amphoe Nong Na Kham	nong-na-kham
+4024	40	บ้านแฮด	Ban Haet	อำเภอบ้านแฮด	Amphoe Ban Haet	ban-haet
+4025	40	โนนศิลา	Non Sila	อำเภอโนนศิลา	Amphoe Non Sila	non-sila
+4029	40	เวียงเก่า	Wiang Kao	อำเภอเวียงเก่า	Amphoe Wiang Kao	wiang-kao
+4101	41	เมืองอุดรธานี	Mueang Udon Thani	อำเภอเมืองอุดรธานี	Amphoe Mueang Udon Thani	mueang-udon-thani
+4102	41	กุดจับ	Kut Chap	อำเภอกุดจับ	Amphoe Kut Chap	kut-chap
+4103	41	หนองวัวซอ	Nong Wua So	อำเภอหนองวัวซอ	Amphoe Nong Wua So	nong-wua-so
+4104	41	กุมภวาปี	Kumphawapi	อำเภอกุมภวาปี	Amphoe Kumphawapi	kumphawapi
+4105	41	โนนสะอาด	Non Sa-at	อำเภอโนนสะอาด	Amphoe Non Sa-at	non-sa-at
+4106	41	หนองหาน	Nong Han	อำเภอหนองหาน	Amphoe Nong Han	nong-han
+4107	41	ทุ่งฝน	Thung Fon	อำเภอทุ่งฝน	Amphoe Thung Fon	thung-fon
+4108	41	ไชยวาน	Chai Wan	อำเภอไชยวาน	Amphoe Chai Wan	chai-wan
+4109	41	ศรีธาตุ	Si That	อำเภอศรีธาตุ	Amphoe Si That	si-that
+4110	41	วังสามหมอ	Wang Sam Mo	อำเภอวังสามหมอ	Amphoe Wang Sam Mo	wang-sam-mo
+4111	41	บ้านดุง	Ban Dung	อำเภอบ้านดุง	Amphoe Ban Dung	ban-dung
+4117	41	บ้านผือ	Ban Phue	อำเภอบ้านผือ	Amphoe Ban Phue	ban-phue
+4118	41	น้ำโสม	Nam Som	อำเภอน้ำโสม	Amphoe Nam Som	nam-som
+4119	41	เพ็ญ	Phen	อำเภอเพ็ญ	Amphoe Phen	phen
+4120	41	สร้างคอม	Sang Khom	อำเภอสร้างคอม	Amphoe Sang Khom	sang-khom
+4121	41	หนองแสง	Nong Saeng	อำเภอหนองแสง	Amphoe Nong Saeng	nong-saeng
+4122	41	นายูง	Na Yung	อำเภอนายูง	Amphoe Na Yung	na-yung
+4123	41	พิบูลย์รักษ์	Phibun Rak	อำเภอพิบูลย์รักษ์	Amphoe Phibun Rak	phibun-rak
+4124	41	กู่แก้ว	Ku Kaeo	อำเภอกู่แก้ว	Amphoe Ku Kaeo	ku-kaeo
+4125	41	ประจักษ์ศิลปาคม	Prachak Sinlapakhom	อำเภอประจักษ์ศิลปาคม	Amphoe Prachak Sinlapakhom	prachak-sinlapakhom
+4201	42	เมืองเลย	Mueang Loei	อำเภอเมืองเลย	Amphoe Mueang Loei	mueang-loei
+4202	42	นาด้วง	Na Duang	อำเภอนาด้วง	Amphoe Na Duang	na-duang
+4203	42	เชียงคาน	Chiang Khan	อำเภอเชียงคาน	Amphoe Chiang Khan	chiang-khan
+4204	42	ปากชม	Pak Chom	อำเภอปากชม	Amphoe Pak Chom	pak-chom
+4205	42	ด่านซ้าย	Dan Sai	อำเภอด่านซ้าย	Amphoe Dan Sai	dan-sai
+4206	42	นาแห้ว	Na Haeo	อำเภอนาแห้ว	Amphoe Na Haeo	na-haeo
+4207	42	ภูเรือ	Phu Ruea	อำเภอภูเรือ	Amphoe Phu Ruea	phu-ruea
+4208	42	ท่าลี่	Tha Li	อำเภอท่าลี่	Amphoe Tha Li	tha-li
+4209	42	วังสะพุง	Wang Saphung	อำเภอวังสะพุง	Amphoe Wang Saphung	wang-saphung
+4210	42	ภูกระดึง	Phu Kradueng	อำเภอภูกระดึง	Amphoe Phu Kradueng	phu-kradueng
+4211	42	ภูหลวง	Phu Luang	อำเภอภูหลวง	Amphoe Phu Luang	phu-luang
+4212	42	ผาขาว	Pha Khao	อำเภอผาขาว	Amphoe Pha Khao	pha-khao
+4213	42	เอราวัณ	Erawan	อำเภอเอราวัณ	Amphoe Erawan	erawan
+4214	42	หนองหิน	Nong Hin	อำเภอหนองหิน	Amphoe Nong Hin	nong-hin
+4301	43	เมืองหนองคาย	Mueang Nong Khai	อำเภอเมืองหนองคาย	Amphoe Mueang Nong Khai	mueang-nong-khai
+4302	43	ท่าบ่อ	Tha Bo	อำเภอท่าบ่อ	Amphoe Tha Bo	tha-bo
+4305	43	โพนพิสัย	Phon Phisai	อำเภอโพนพิสัย	Amphoe Phon Phisai	phon-phisai
+4307	43	ศรีเชียงใหม่	Si Chiang Mai	อำเภอศรีเชียงใหม่	Amphoe Si Chiang Mai	si-chiang-mai
+4308	43	สังคม	Sangkhom	อำเภอสังคม	Amphoe Sangkhom	sangkhom
+4314	43	สระใคร	Sakhrai	อำเภอสระใคร	Amphoe Sakhrai	sakhrai
+4315	43	เฝ้าไร่	Fao Rai	อำเภอเฝ้าไร่	Amphoe Fao Rai	fao-rai
+4316	43	รัตนวาปี	Rattanawapi	อำเภอรัตนวาปี	Amphoe Rattanawapi	rattanawapi
+4317	43	โพธิ์ตาก	Pho Tak	อำเภอโพธิ์ตาก	Amphoe Pho Tak	pho-tak
+4401	44	เมืองมหาสารคาม	Mueang Maha Sarakham	อำเภอเมืองมหาสารคาม	Amphoe Mueang Maha Sarakham	mueang-maha-sarakham
+4402	44	แกดำ	Kae Dam	อำเภอแกดำ	Amphoe Kae Dam	kae-dam
+4403	44	โกสุมพิสัย	Kosum Phisai	อำเภอโกสุมพิสัย	Amphoe Kosum Phisai	kosum-phisai
+4404	44	กันทรวิชัย	Kantharawichai	อำเภอกันทรวิชัย	Amphoe Kantharawichai	kantharawichai
+4405	44	เชียงยืน	Chiang Yuen	อำเภอเชียงยืน	Amphoe Chiang Yuen	chiang-yuen
+4406	44	บรบือ	Borabue	อำเภอบรบือ	Amphoe Borabue	borabue
+4407	44	นาเชือก	Na Chueak	อำเภอนาเชือก	Amphoe Na Chueak	na-chueak
+4408	44	พยัคฆภูมิพิสัย	Phayakkhaphum Phisai	อำเภอพยัคฆภูมิพิสัย	Amphoe Phayakkhaphum Phisai	phayakkhaphum-phisai
+4409	44	วาปีปทุม	Wapi Pathum	อำเภอวาปีปทุม	Amphoe Wapi Pathum	wapi-pathum
+4410	44	นาดูน	Na Dun	อำเภอนาดูน	Amphoe Na Dun	na-dun
+4411	44	ยางสีสุราช	Yang Si Surat	อำเภอยางสีสุราช	Amphoe Yang Si Surat	yang-si-surat
+4412	44	กุดรัง	Kut Rang	อำเภอกุดรัง	Amphoe Kut Rang	kut-rang
+4413	44	ชื่นชม	Chuen Chom	อำเภอชื่นชม	Amphoe Chuen Chom	chuen-chom
+4501	45	เมืองร้อยเอ็ด	Mueang Roi Et	อำเภอเมืองร้อยเอ็ด	Amphoe Mueang Roi Et	mueang-roi-et
+4502	45	เกษตรวิสัย	Kaset Wisai	อำเภอเกษตรวิสัย	Amphoe Kaset Wisai	kaset-wisai
+4503	45	ปทุมรัตต์	Pathum Rat	อำเภอปทุมรัตต์	Amphoe Pathum Rat	pathum-rat
+4504	45	จตุรพักตรพิมาน	Chaturaphak Phiman	อำเภอจตุรพักตรพิมาน	Amphoe Chaturaphak Phiman	chaturaphak-phiman
+4505	45	ธวัชบุรี	Thawat Buri	อำเภอธวัชบุรี	Amphoe Thawat Buri	thawat-buri
+4506	45	พนมไพร	Phanom Phrai	อำเภอพนมไพร	Amphoe Phanom Phrai	phanom-phrai
+4507	45	โพนทอง	Phon Thong	อำเภอโพนทอง	Amphoe Phon Thong	phon-thong
+4508	45	โพธิ์ชัย	Pho Chai	อำเภอโพธิ์ชัย	Amphoe Pho Chai	pho-chai
+4509	45	หนองพอก	Nong Phok	อำเภอหนองพอก	Amphoe Nong Phok	nong-phok
+4510	45	เสลภูมิ	Selaphum	อำเภอเสลภูมิ	Amphoe Selaphum	selaphum
+4511	45	สุวรรณภูมิ	Suwannaphum	อำเภอสุวรรณภูมิ	Amphoe Suwannaphum	suwannaphum
+4512	45	เมืองสรวง	Mueang Suang	อำเภอเมืองสรวง	Amphoe Mueang Suang	mueang-suang
+4513	45	โพนทราย	Phon Sai	อำเภอโพนทราย	Amphoe Phon Sai	phon-sai
+4514	45	อาจสามารถ	At Samat	อำเภออาจสามารถ	Amphoe At Samat	at-samat
+4515	45	เมยวดี	Moei Wadi	อำเภอเมยวดี	Amphoe Moei Wadi	moei-wadi
+4516	45	ศรีสมเด็จ	Si Somdet	อำเภอศรีสมเด็จ	Amphoe Si Somdet	si-somdet
+4517	45	จังหาร	Changhan	อำเภอจังหาร	Amphoe Changhan	changhan
+4518	45	เชียงขวัญ	Chiang Khwan	อำเภอเชียงขวัญ	Amphoe Chiang Khwan	chiang-khwan
+4519	45	หนองฮี	Nong Hi	อำเภอหนองฮี	Amphoe Nong Hi	nong-hi
+4520	45	ทุ่งเขาหลวง	Thung Khao Luang	อำเภอทุ่งเขาหลวง	Amphoe Thung Khao Luang	thung-khao-luang
+4601	46	เมืองกาฬสินธุ์	Mueang Kalasin	อำเภอเมืองกาฬสินธุ์	Amphoe Mueang Kalasin	mueang-kalasin
+4602	46	นามน	Na Mon	อำเภอนามน	Amphoe Na Mon	na-mon
+4603	46	กมลาไสย	Kamalasai	อำเภอกมลาไสย	Amphoe Kamalasai	kamalasai
+4604	46	ร่องคำ	Rong Kham	อำเภอร่องคำ	Amphoe Rong Kham	rong-kham
+4605	46	กุฉินารายณ์	Kuchinarai	อำเภอกุฉินารายณ์	Amphoe Kuchinarai	kuchinarai
+4606	46	เขาวง	Khao Wong	อำเภอเขาวง	Amphoe Khao Wong	khao-wong
+4607	46	ยางตลาด	Yang Talat	อำเภอยางตลาด	Amphoe Yang Talat	yang-talat
+4608	46	ห้วยเม็ก	Huai Mek	อำเภอห้วยเม็ก	Amphoe Huai Mek	huai-mek
+4609	46	สหัสขันธ์	Sahatsakhan	อำเภอสหัสขันธ์	Amphoe Sahatsakhan	sahatsakhan
+4610	46	คำม่วง	Kham Muang	อำเภอคำม่วง	Amphoe Kham Muang	kham-muang
+4611	46	ท่าคันโท	Tha Khantho	อำเภอท่าคันโท	Amphoe Tha Khantho	tha-khantho
+4612	46	หนองกุงศรี	Nong Kung Si	อำเภอหนองกุงศรี	Amphoe Nong Kung Si	nong-kung-si
+4613	46	สมเด็จ	Somdet	อำเภอสมเด็จ	Amphoe Somdet	somdet
+4614	46	ห้วยผึ้ง	Huai Phueng	อำเภอห้วยผึ้ง	Amphoe Huai Phueng	huai-phueng
+4615	46	สามชัย	Sam Chai	อำเภอสามชัย	Amphoe Sam Chai	sam-chai
+4616	46	นาคู	Na Khu	อำเภอนาคู	Amphoe Na Khu	na-khu
+4617	46	ดอนจาน	Don Chan	อำเภอดอนจาน	Amphoe Don Chan	don-chan
+4618	46	ฆ้องชัย	Khong Chai	อำเภอฆ้องชัย	Amphoe Khong Chai	khong-chai
+4701	47	เมืองสกลนคร	Mueang Sakon Nakhon	อำเภอเมืองสกลนคร	Amphoe Mueang Sakon Nakhon	mueang-sakon-nakhon
+4702	47	กุสุมาลย์	Kusuman	อำเภอกุสุมาลย์	Amphoe Kusuman	kusuman
+4703	47	กุดบาก	Kut Bak	อำเภอกุดบาก	Amphoe Kut Bak	kut-bak
+4704	47	พรรณานิคม	Phanna Nikhom	อำเภอพรรณานิคม	Amphoe Phanna Nikhom	phanna-nikhom
+4705	47	พังโคน	Phang Khon	อำเภอพังโคน	Amphoe Phang Khon	phang-khon
+4706	47	วาริชภูมิ	Waritchaphum	อำเภอวาริชภูมิ	Amphoe Waritchaphum	waritchaphum
+4707	47	นิคมน้ำอูน	Nikhom Nam Un	อำเภอนิคมน้ำอูน	Amphoe Nikhom Nam Un	nikhom-nam-un
+4708	47	วานรนิวาส	Wanon Niwat	อำเภอวานรนิวาส	Amphoe Wanon Niwat	wanon-niwat
+4709	47	คำตากล้า	Kham Ta Kla	อำเภอคำตากล้า	Amphoe Kham Ta Kla	kham-ta-kla
+4710	47	บ้านม่วง	Ban Muang	อำเภอบ้านม่วง	Amphoe Ban Muang	ban-muang
+4711	47	อากาศอำนวย	Akat Amnuai	อำเภออากาศอำนวย	Amphoe Akat Amnuai	akat-amnuai
+4712	47	สว่างแดนดิน	Sawang Daen Din	อำเภอสว่างแดนดิน	Amphoe Sawang Daen Din	sawang-daen-din
+4713	47	ส่องดาว	Song Dao	อำเภอส่องดาว	Amphoe Song Dao	song-dao
+4714	47	เต่างอย	Tao Ngoi	อำเภอเต่างอย	Amphoe Tao Ngoi	tao-ngoi
+4715	47	โคกศรีสุพรรณ	Khok Si Suphan	อำเภอโคกศรีสุพรรณ	Amphoe Khok Si Suphan	khok-si-suphan
+4716	47	เจริญศิลป์	Charoen Sin	อำเภอเจริญศิลป์	Amphoe Charoen Sin	charoen-sin
+4717	47	โพนนาแก้ว	Phon Na Kaeo	อำเภอโพนนาแก้ว	Amphoe Phon Na Kaeo	phon-na-kaeo
+4718	47	ภูพาน	Phu Phan	อำเภอภูพาน	Amphoe Phu Phan	phu-phan
+4801	48	เมืองนครพนม	Mueang Nakhon Phanom	อำเภอเมืองนครพนม	Amphoe Mueang Nakhon Phanom	mueang-nakhon-phanom
+4802	48	ปลาปาก	Pla Pak	อำเภอปลาปาก	Amphoe Pla Pak	pla-pak
+4803	48	ท่าอุเทน	Tha Uthen	อำเภอท่าอุเทน	Amphoe Tha Uthen	tha-uthen
+4804	48	บ้านแพง	Ban Phaeng	อำเภอบ้านแพง	Amphoe Ban Phaeng	ban-phaeng
+4805	48	ธาตุพนม	That Phanom	อำเภอธาตุพนม	Amphoe That Phanom	that-phanom
+4806	48	เรณูนคร	Renu Nakhon	อำเภอเรณูนคร	Amphoe Renu Nakhon	renu-nakhon
+4807	48	นาแก	Na Kae	อำเภอนาแก	Amphoe Na Kae	na-kae
+4808	48	ศรีสงคราม	Si Songkhram	อำเภอศรีสงคราม	Amphoe Si Songkhram	si-songkhram
+4809	48	นาหว้า	Na Wa	อำเภอนาหว้า	Amphoe Na Wa	na-wa
+4810	48	โพนสวรรค์	Phon Sawan	อำเภอโพนสวรรค์	Amphoe Phon Sawan	phon-sawan
+4811	48	นาทม	Na Thom	อำเภอนาทม	Amphoe Na Thom	na-thom
+4812	48	วังยาง	Wang Yang	อำเภอวังยาง	Amphoe Wang Yang	wang-yang
+4901	49	เมืองมุกดาหาร	Mueang Mukdahan	อำเภอเมืองมุกดาหาร	Amphoe Mueang Mukdahan	mueang-mukdahan
+4902	49	นิคมคำสร้อย	Nikhom Kham Soi	อำเภอนิคมคำสร้อย	Amphoe Nikhom Kham Soi	nikhom-kham-soi
+4903	49	ดอนตาล	Don Tan	อำเภอดอนตาล	Amphoe Don Tan	don-tan
+4904	49	ดงหลวง	Dong Luang	อำเภอดงหลวง	Amphoe Dong Luang	dong-luang
+4905	49	คำชะอี	Khamcha-i	อำเภอคำชะอี	Amphoe Khamcha-i	khamcha-i
+4906	49	หว้านใหญ่	Wan Yai	อำเภอหว้านใหญ่	Amphoe Wan Yai	wan-yai
+4907	49	หนองสูง	Nong Sung	อำเภอหนองสูง	Amphoe Nong Sung	nong-sung
+5001	50	เมืองเชียงใหม่	Mueang Chiang Mai	อำเภอเมืองเชียงใหม่	Amphoe Mueang Chiang Mai	mueang-chiang-mai
+5002	50	จอมทอง	Chom Thong	อำเภอจอมทอง	Amphoe Chom Thong	chom-thong
+5003	50	แม่แจ่ม	Mae Chaem	อำเภอแม่แจ่ม	Amphoe Mae Chaem	mae-chaem
+5004	50	เชียงดาว	Chiang Dao	อำเภอเชียงดาว	Amphoe Chiang Dao	chiang-dao
+5005	50	ดอยสะเก็ด	Doi Saket	อำเภอดอยสะเก็ด	Amphoe Doi Saket	doi-saket
+5006	50	แม่แตง	Mae Taeng	อำเภอแม่แตง	Amphoe Mae Taeng	mae-taeng
+5007	50	แม่ริม	Mae Rim	อำเภอแม่ริม	Amphoe Mae Rim	mae-rim
+5008	50	สะเมิง	Samoeng	อำเภอสะเมิง	Amphoe Samoeng	samoeng
+5009	50	ฝาง	Fang	อำเภอฝาง	Amphoe Fang	fang
+5010	50	แม่อาย	Mae Ai	อำเภอแม่อาย	Amphoe Mae Ai	mae-ai
+5011	50	พร้าว	Phrao	อำเภอพร้าว	Amphoe Phrao	phrao
+5012	50	สันป่าตอง	San Pa Tong	อำเภอสันป่าตอง	Amphoe San Pa Tong	san-pa-tong
+5013	50	สันกำแพง	San Kamphaeng	อำเภอสันกำแพง	Amphoe San Kamphaeng	san-kamphaeng
+5014	50	สันทราย	San Sai	อำเภอสันทราย	Amphoe San Sai	san-sai
+5015	50	หางดง	Hang Dong	อำเภอหางดง	Amphoe Hang Dong	hang-dong
+5016	50	ฮอด	Hot	อำเภอฮอด	Amphoe Hot	hot
+5017	50	ดอยเต่า	Doi Tao	อำเภอดอยเต่า	Amphoe Doi Tao	doi-tao
+5018	50	อมก๋อย	Omkoi	อำเภออมก๋อย	Amphoe Omkoi	omkoi
+5019	50	สารภี	Saraphi	อำเภอสารภี	Amphoe Saraphi	saraphi
+5020	50	เวียงแหง	Wiang Haeng	อำเภอเวียงแหง	Amphoe Wiang Haeng	wiang-haeng
+5021	50	ไชยปราการ	Chai Prakan	อำเภอไชยปราการ	Amphoe Chai Prakan	chai-prakan
+5022	50	แม่วาง	Mae Wang	อำเภอแม่วาง	Amphoe Mae Wang	mae-wang
+5023	50	แม่ออน	Mae On	อำเภอแม่ออน	Amphoe Mae On	mae-on
+5024	50	ดอยหล่อ	Doi Lo	อำเภอดอยหล่อ	Amphoe Doi Lo	doi-lo
+5025	50	กัลยาณิวัฒนา	Galayani Vadhana	อำเภอกัลยาณิวัฒนา	Amphoe Galayani Vadhana	galayani-vadhana
+5101	51	เมืองลำพูน	Mueang Lamphun	อำเภอเมืองลำพูน	Amphoe Mueang Lamphun	mueang-lamphun
+5102	51	แม่ทา	Mae Tha	อำเภอแม่ทา	Amphoe Mae Tha	mae-tha
+5103	51	บ้านโฮ่ง	Ban Hong	อำเภอบ้านโฮ่ง	Amphoe Ban Hong	ban-hong
+5104	51	ลี้	Li	อำเภอลี้	Amphoe Li	li
+5105	51	ทุ่งหัวช้าง	Thung Hua Chang	อำเภอทุ่งหัวช้าง	Amphoe Thung Hua Chang	thung-hua-chang
+5106	51	ป่าซาง	Pa Sang	อำเภอป่าซาง	Amphoe Pa Sang	pa-sang
+5107	51	บ้านธิ	Ban Thi	อำเภอบ้านธิ	Amphoe Ban Thi	ban-thi
+5108	51	เวียงหนองล่อง	Wiang Nong Long	อำเภอเวียงหนองล่อง	Amphoe Wiang Nong Long	wiang-nong-long
+5201	52	เมืองลำปาง	Mueang Lampang	อำเภอเมืองลำปาง	Amphoe Mueang Lampang	mueang-lampang
+5202	52	แม่เมาะ	Mae Mo	อำเภอแม่เมาะ	Amphoe Mae Mo	mae-mo
+5203	52	เกาะคา	Ko Kha	อำเภอเกาะคา	Amphoe Ko Kha	ko-kha
+5204	52	เสริมงาม	Soem Ngam	อำเภอเสริมงาม	Amphoe Soem Ngam	soem-ngam
+5205	52	งาว	Ngao	อำเภองาว	Amphoe Ngao	ngao
+5206	52	แจ้ห่ม	Chae Hom	อำเภอแจ้ห่ม	Amphoe Chae Hom	chae-hom
+5207	52	วังเหนือ	Wang Nuea	อำเภอวังเหนือ	Amphoe Wang Nuea	wang-nuea
+5208	52	เถิน	Thoen	อำเภอเถิน	Amphoe Thoen	thoen
+5209	52	แม่พริก	Mae Phrik	อำเภอแม่พริก	Amphoe Mae Phrik	mae-phrik
+5210	52	แม่ทะ	Mae Tha	อำเภอแม่ทะ	Amphoe Mae Tha	mae-tha
+5211	52	สบปราบ	Sop Prap	อำเภอสบปราบ	Amphoe Sop Prap	sop-prap
+5212	52	ห้างฉัตร	Hang Chat	อำเภอห้างฉัตร	Amphoe Hang Chat	hang-chat
+5213	52	เมืองปาน	Mueang Pan	อำเภอเมืองปาน	Amphoe Mueang Pan	mueang-pan
+5301	53	เมืองอุตรดิตถ์	Mueang Uttaradit	อำเภอเมืองอุตรดิตถ์	Amphoe Mueang Uttaradit	mueang-uttaradit
+5302	53	ตรอน	Tron	อำเภอตรอน	Amphoe Tron	tron
+5303	53	ท่าปลา	Tha Pla	อำเภอท่าปลา	Amphoe Tha Pla	tha-pla
+5304	53	น้ำปาด	Nam Pat	อำเภอน้ำปาด	Amphoe Nam Pat	nam-pat
+5305	53	ฟากท่า	Fak Tha	อำเภอฟากท่า	Amphoe Fak Tha	fak-tha
+5306	53	บ้านโคก	Ban Khok	อำเภอบ้านโคก	Amphoe Ban Khok	ban-khok
+5307	53	พิชัย	Phichai	อำเภอพิชัย	Amphoe Phichai	phichai
+5308	53	ลับแล	Laplae	อำเภอลับแล	Amphoe Laplae	laplae
+5309	53	ทองแสนขัน	Thong Saen Khan	อำเภอทองแสนขัน	Amphoe Thong Saen Khan	thong-saen-khan
+5401	54	เมืองแพร่	Mueang Phrae	อำเภอเมืองแพร่	Amphoe Mueang Phrae	mueang-phrae
+5402	54	ร้องกวาง	Rong Kwang	อำเภอร้องกวาง	Amphoe Rong Kwang	rong-kwang
+5403	54	ลอง	Long	อำเภอลอง	Amphoe Long	long
+5404	54	สูงเม่น	Sung Men	อำเภอสูงเม่น	Amphoe Sung Men	sung-men
+5405	54	เด่นชัย	Den Chai	อำเภอเด่นชัย	Amphoe Den Chai	den-chai
+5406	54	สอง	Song	อำเภอสอง	Amphoe Song	song
+5407	54	วังชิ้น	Wang Chin	อำเภอวังชิ้น	Amphoe Wang Chin	wang-chin
+5408	54	หนองม่วงไข่	Nong Muang Khai	อำเภอหนองม่วงไข่	Amphoe Nong Muang Khai	nong-muang-khai
+5501	55	เมืองน่าน	Mueang Nan	อำเภอเมืองน่าน	Amphoe Mueang Nan	mueang-nan
+5502	55	แม่จริม	Mae Charim	อำเภอแม่จริม	Amphoe Mae Charim	mae-charim
+5503	55	บ้านหลวง	Ban Luang	อำเภอบ้านหลวง	Amphoe Ban Luang	ban-luang
+5504	55	นาน้อย	Na Noi	อำเภอนาน้อย	Amphoe Na Noi	na-noi
+5505	55	ปัว	Pua	อำเภอปัว	Amphoe Pua	pua
+5506	55	ท่าวังผา	Tha Wang Pha	อำเภอท่าวังผา	Amphoe Tha Wang Pha	tha-wang-pha
+5507	55	เวียงสา	Wiang Sa	อำเภอเวียงสา	Amphoe Wiang Sa	wiang-sa
+5508	55	ทุ่งช้าง	Thung Chang	อำเภอทุ่งช้าง	Amphoe Thung Chang	thung-chang
+5509	55	เชียงกลาง	Chiang Klang	อำเภอเชียงกลาง	Amphoe Chiang Klang	chiang-klang
+5510	55	นาหมื่น	Na Muen	อำเภอนาหมื่น	Amphoe Na Muen	na-muen
+5511	55	สันติสุข	Santi Suk	อำเภอสันติสุข	Amphoe Santi Suk	santi-suk
+5512	55	บ่อเกลือ	Bo Kluea	อำเภอบ่อเกลือ	Amphoe Bo Kluea	bo-kluea
+5513	55	สองแคว	Song Khwae	อำเภอสองแคว	Amphoe Song Khwae	song-khwae
+5514	55	ภูเพียง	Phu Phiang	อำเภอภูเพียง	Amphoe Phu Phiang	phu-phiang
+5515	55	เฉลิมพระเกียรติ	Chaloem Phra Kiat	อำเภอเฉลิมพระเกียรติ	Amphoe Chaloem Phra Kiat	chaloem-phra-kiat
+5601	56	เมืองพะเยา	Mueang Phayao	อำเภอเมืองพะเยา	Amphoe Mueang Phayao	mueang-phayao
+5602	56	จุน	Chun	อำเภอจุน	Amphoe Chun	chun
+5603	56	เชียงคำ	Chiang Kham	อำเภอเชียงคำ	Amphoe Chiang Kham	chiang-kham
+5604	56	เชียงม่วน	Chiang Muan	อำเภอเชียงม่วน	Amphoe Chiang Muan	chiang-muan
+5605	56	ดอกคำใต้	Dok Khamtai	อำเภอดอกคำใต้	Amphoe Dok Khamtai	dok-khamtai
+5606	56	ปง	Pong	อำเภอปง	Amphoe Pong	pong
+5607	56	แม่ใจ	Mae Chai	อำเภอแม่ใจ	Amphoe Mae Chai	mae-chai
+5608	56	ภูซาง	Phu Sang	อำเภอภูซาง	Amphoe Phu Sang	phu-sang
+5609	56	ภูกามยาว	Phu Kamyao	อำเภอภูกามยาว	Amphoe Phu Kamyao	phu-kamyao
+5701	57	เมืองเชียงราย	Mueang Chiang Rai	อำเภอเมืองเชียงราย	Amphoe Mueang Chiang Rai	mueang-chiang-rai
+5702	57	เวียงชัย	Wiang Chai	อำเภอเวียงชัย	Amphoe Wiang Chai	wiang-chai
+5703	57	เชียงของ	Chiang Khong	อำเภอเชียงของ	Amphoe Chiang Khong	chiang-khong
+5704	57	เทิง	Thoeng	อำเภอเทิง	Amphoe Thoeng	thoeng
+5705	57	พาน	Phan	อำเภอพาน	Amphoe Phan	phan
+5706	57	ป่าแดด	Pa Daet	อำเภอป่าแดด	Amphoe Pa Daet	pa-daet
+5707	57	แม่จัน	Mae Chan	อำเภอแม่จัน	Amphoe Mae Chan	mae-chan
+5708	57	เชียงแสน	Chiang Saen	อำเภอเชียงแสน	Amphoe Chiang Saen	chiang-saen
+5709	57	แม่สาย	Mae Sai	อำเภอแม่สาย	Amphoe Mae Sai	mae-sai
+5710	57	แม่สรวย	Mae Suai	อำเภอแม่สรวย	Amphoe Mae Suai	mae-suai
+5711	57	เวียงป่าเป้า	Wiang Pa Pao	อำเภอเวียงป่าเป้า	Amphoe Wiang Pa Pao	wiang-pa-pao
+5712	57	พญาเม็งราย	Phaya Mengrai	อำเภอพญาเม็งราย	Amphoe Phaya Mengrai	phaya-mengrai
+5713	57	เวียงแก่น	Wiang Kaen	อำเภอเวียงแก่น	Amphoe Wiang Kaen	wiang-kaen
+5714	57	ขุนตาล	Khun Tan	อำเภอขุนตาล	Amphoe Khun Tan	khun-tan
+5715	57	แม่ฟ้าหลวง	Mae Fa Luang	อำเภอแม่ฟ้าหลวง	Amphoe Mae Fa Luang	mae-fa-luang
+5716	57	แม่ลาว	Mae Lao	อำเภอแม่ลาว	Amphoe Mae Lao	mae-lao
+5717	57	เวียงเชียงรุ้ง	Wiang Chiang Rung	อำเภอเวียงเชียงรุ้ง	Amphoe Wiang Chiang Rung	wiang-chiang-rung
+5718	57	ดอยหลวง	Doi Luang	อำเภอดอยหลวง	Amphoe Doi Luang	doi-luang
+5801	58	เมืองแม่ฮ่องสอน	Mueang Mae Hong Son	อำเภอเมืองแม่ฮ่องสอน	Amphoe Mueang Mae Hong Son	mueang-mae-hong-son
+5802	58	ขุนยวม	Khun Yuam	อำเภอขุนยวม	Amphoe Khun Yuam	khun-yuam
+5803	58	ปาย	Pai	อำเภอปาย	Amphoe Pai	pai
+5804	58	แม่สะเรียง	Mae Sariang	อำเภอแม่สะเรียง	Amphoe Mae Sariang	mae-sariang
+5805	58	แม่ลาน้อย	Mae La Noi	อำเภอแม่ลาน้อย	Amphoe Mae La Noi	mae-la-noi
+5806	58	สบเมย	Sop Moei	อำเภอสบเมย	Amphoe Sop Moei	sop-moei
+5807	58	ปางมะผ้า	Pang Mapha	อำเภอปางมะผ้า	Amphoe Pang Mapha	pang-mapha
+6001	60	เมืองนครสวรรค์	Mueang Nakhon Sawan	อำเภอเมืองนครสวรรค์	Amphoe Mueang Nakhon Sawan	mueang-nakhon-sawan
+6002	60	โกรกพระ	Krok Phra	อำเภอโกรกพระ	Amphoe Krok Phra	krok-phra
+6003	60	ชุมแสง	Chum Saeng	อำเภอชุมแสง	Amphoe Chum Saeng	chum-saeng
+6004	60	หนองบัว	Nong Bua	อำเภอหนองบัว	Amphoe Nong Bua	nong-bua
+6005	60	บรรพตพิสัย	Banphot Phisai	อำเภอบรรพตพิสัย	Amphoe Banphot Phisai	banphot-phisai
+6006	60	เก้าเลี้ยว	Kao Liao	อำเภอเก้าเลี้ยว	Amphoe Kao Liao	kao-liao
+6007	60	ตาคลี	Takhli	อำเภอตาคลี	Amphoe Takhli	takhli
+6008	60	ท่าตะโก	Tha Tako	อำเภอท่าตะโก	Amphoe Tha Tako	tha-tako
+6009	60	ไพศาลี	Phaisali	อำเภอไพศาลี	Amphoe Phaisali	phaisali
+6010	60	พยุหะคีรี	Phayuha Khiri	อำเภอพยุหะคีรี	Amphoe Phayuha Khiri	phayuha-khiri
+6011	60	ลาดยาว	Lat Yao	อำเภอลาดยาว	Amphoe Lat Yao	lat-yao
+6012	60	ตากฟ้า	Tak Fa	อำเภอตากฟ้า	Amphoe Tak Fa	tak-fa
+6013	60	แม่วงก์	Mae Wong	อำเภอแม่วงก์	Amphoe Mae Wong	mae-wong
+6014	60	แม่เปิน	Mae Poen	อำเภอแม่เปิน	Amphoe Mae Poen	mae-poen
+6015	60	ชุมตาบง	Chum Ta Bong	อำเภอชุมตาบง	Amphoe Chum Ta Bong	chum-ta-bong
+6101	61	เมืองอุทัยธานี	Mueang Uthai Thani	อำเภอเมืองอุทัยธานี	Amphoe Mueang Uthai Thani	mueang-uthai-thani
+6102	61	ทัพทัน	Thap Than	อำเภอทัพทัน	Amphoe Thap Than	thap-than
+6103	61	สว่างอารมณ์	Sawang Arom	อำเภอสว่างอารมณ์	Amphoe Sawang Arom	sawang-arom
+6104	61	หนองฉาง	Nong Chang	อำเภอหนองฉาง	Amphoe Nong Chang	nong-chang
+6105	61	หนองขาหย่าง	Nong Khayang	อำเภอหนองขาหย่าง	Amphoe Nong Khayang	nong-khayang
+6106	61	บ้านไร่	Ban Rai	อำเภอบ้านไร่	Amphoe Ban Rai	ban-rai
+6107	61	ลานสัก	Lan Sak	อำเภอลานสัก	Amphoe Lan Sak	lan-sak
+6108	61	ห้วยคต	Huai Khot	อำเภอห้วยคต	Amphoe Huai Khot	huai-khot
+6201	62	เมืองกำแพงเพชร	Mueang Kamphaeng Phet	อำเภอเมืองกำแพงเพชร	Amphoe Mueang Kamphaeng Phet	mueang-kamphaeng-phet
+6202	62	ไทรงาม	Sai Ngam	อำเภอไทรงาม	Amphoe Sai Ngam	sai-ngam
+6203	62	คลองลาน	Khlong Lan	อำเภอคลองลาน	Amphoe Khlong Lan	khlong-lan
+6204	62	ขาณุวรลักษบุรี	Khanu Woralaksaburi	อำเภอขาณุวรลักษบุรี	Amphoe Khanu Woralaksaburi	khanu-woralaksaburi
+6205	62	คลองขลุง	Khlong Khlung	อำเภอคลองขลุง	Amphoe Khlong Khlung	khlong-khlung
+6206	62	พรานกระต่าย	Phran Kratai	อำเภอพรานกระต่าย	Amphoe Phran Kratai	phran-kratai
+6207	62	ลานกระบือ	Lan Krabue	อำเภอลานกระบือ	Amphoe Lan Krabue	lan-krabue
+6208	62	ทรายทองวัฒนา	Sai Thong Watthana	อำเภอทรายทองวัฒนา	Amphoe Sai Thong Watthana	sai-thong-watthana
+6209	62	ปางศิลาทอง	Pang Sila Thong	อำเภอปางศิลาทอง	Amphoe Pang Sila Thong	pang-sila-thong
+6210	62	บึงสามัคคี	Bueng Samakkhi	อำเภอบึงสามัคคี	Amphoe Bueng Samakkhi	bueng-samakkhi
+6211	62	โกสัมพีนคร	Kosamphi Nakhon	อำเภอโกสัมพีนคร	Amphoe Kosamphi Nakhon	kosamphi-nakhon
+6301	63	เมืองตาก	Mueang Tak	อำเภอเมืองตาก	Amphoe Mueang Tak	mueang-tak
+6302	63	บ้านตาก	Ban Tak	อำเภอบ้านตาก	Amphoe Ban Tak	ban-tak
+6303	63	สามเงา	Sam Ngao	อำเภอสามเงา	Amphoe Sam Ngao	sam-ngao
+6304	63	แม่ระมาด	Mae Ramat	อำเภอแม่ระมาด	Amphoe Mae Ramat	mae-ramat
+6305	63	ท่าสองยาง	Tha Song Yang	อำเภอท่าสองยาง	Amphoe Tha Song Yang	tha-song-yang
+6306	63	แม่สอด	Mae Sot	อำเภอแม่สอด	Amphoe Mae Sot	mae-sot
+6307	63	พบพระ	Phop Phra	อำเภอพบพระ	Amphoe Phop Phra	phop-phra
+6308	63	อุ้มผาง	Umphang	อำเภออุ้มผาง	Amphoe Umphang	umphang
+6309	63	วังเจ้า	Wang Chao	อำเภอวังเจ้า	Amphoe Wang Chao	wang-chao
+6401	64	เมืองสุโขทัย	Mueang Sukhothai	อำเภอเมืองสุโขทัย	Amphoe Mueang Sukhothai	mueang-sukhothai
+6402	64	บ้านด่านลานหอย	Ban Dan Lan Hoi	อำเภอบ้านด่านลานหอย	Amphoe Ban Dan Lan Hoi	ban-dan-lan-hoi
+6403	64	คีรีมาศ	Khiri Mat	อำเภอคีรีมาศ	Amphoe Khiri Mat	khiri-mat
+6404	64	กงไกรลาศ	Kong Krailat	อำเภอกงไกรลาศ	Amphoe Kong Krailat	kong-krailat
+6405	64	ศรีสัชนาลัย	Si Satchanalai	อำเภอศรีสัชนาลัย	Amphoe Si Satchanalai	si-satchanalai
+6406	64	ศรีสำโรง	Si Samrong	อำเภอศรีสำโรง	Amphoe Si Samrong	si-samrong
+6407	64	สวรรคโลก	Sawankhalok	อำเภอสวรรคโลก	Amphoe Sawankhalok	sawankhalok
+6408	64	ศรีนคร	Si Nakhon	อำเภอศรีนคร	Amphoe Si Nakhon	si-nakhon
+6409	64	ทุ่งเสลี่ยม	Thung Saliam	อำเภอทุ่งเสลี่ยม	Amphoe Thung Saliam	thung-saliam
+6501	65	เมืองพิษณุโลก	Mueang Phitsanulok	อำเภอเมืองพิษณุโลก	Amphoe Mueang Phitsanulok	mueang-phitsanulok
+6502	65	นครไทย	Nakhon Thai	อำเภอนครไทย	Amphoe Nakhon Thai	nakhon-thai
+6503	65	ชาติตระการ	Chat Trakan	อำเภอชาติตระการ	Amphoe Chat Trakan	chat-trakan
+6504	65	บางระกำ	Bang Rakam	อำเภอบางระกำ	Amphoe Bang Rakam	bang-rakam
+6505	65	บางกระทุ่ม	Bang Krathum	อำเภอบางกระทุ่ม	Amphoe Bang Krathum	bang-krathum
+6506	65	พรหมพิราม	Phrom Phiram	อำเภอพรหมพิราม	Amphoe Phrom Phiram	phrom-phiram
+6507	65	วัดโบสถ์	Wat Bot	อำเภอวัดโบสถ์	Amphoe Wat Bot	wat-bot
+6508	65	วังทอง	Wang Thong	อำเภอวังทอง	Amphoe Wang Thong	wang-thong
+6509	65	เนินมะปราง	Noen Maprang	อำเภอเนินมะปราง	Amphoe Noen Maprang	noen-maprang
+6601	66	เมืองพิจิตร	Mueang Phichit	อำเภอเมืองพิจิตร	Amphoe Mueang Phichit	mueang-phichit
+6602	66	วังทรายพูน	Wang Sai Phun	อำเภอวังทรายพูน	Amphoe Wang Sai Phun	wang-sai-phun
+6603	66	โพธิ์ประทับช้าง	Pho Prathap Chang	อำเภอโพธิ์ประทับช้าง	Amphoe Pho Prathap Chang	pho-prathap-chang
+6604	66	ตะพานหิน	Taphan Hin	อำเภอตะพานหิน	Amphoe Taphan Hin	taphan-hin
+6605	66	บางมูลนาก	Bang Mun Nak	อำเภอบางมูลนาก	Amphoe Bang Mun Nak	bang-mun-nak
+6606	66	โพทะเล	Pho Thale	อำเภอโพทะเล	Amphoe Pho Thale	pho-thale
+6607	66	สามง่าม	Sam Ngam	อำเภอสามง่าม	Amphoe Sam Ngam	sam-ngam
+6608	66	ทับคล้อ	Thap Khlo	อำเภอทับคล้อ	Amphoe Thap Khlo	thap-khlo
+6609	66	สากเหล็ก	Sak Lek	อำเภอสากเหล็ก	Amphoe Sak Lek	sak-lek
+6610	66	บึงนาราง	Bueng Na Rang	อำเภอบึงนาราง	Amphoe Bueng Na Rang	bueng-na-rang
+6611	66	ดงเจริญ	Dong Charoen	อำเภอดงเจริญ	Amphoe Dong Charoen	dong-charoen
+6612	66	วชิรบารมี	Wachirabarami	อำเภอวชิรบารมี	Amphoe Wachirabarami	wachirabarami
+6701	67	เมืองเพชรบูรณ์	Mueang Phetchabun	อำเภอเมืองเพชรบูรณ์	Amphoe Mueang Phetchabun	mueang-phetchabun
+6702	67	ชนแดน	Chon Daen	อำเภอชนแดน	Amphoe Chon Daen	chon-daen
+6703	67	หล่มสัก	Lom Sak	อำเภอหล่มสัก	Amphoe Lom Sak	lom-sak
+6704	67	หล่มเก่า	Lom Kao	อำเภอหล่มเก่า	Amphoe Lom Kao	lom-kao
+6705	67	วิเชียรบุรี	Wichian Buri	อำเภอวิเชียรบุรี	Amphoe Wichian Buri	wichian-buri
+6706	67	ศรีเทพ	Si Thep	อำเภอศรีเทพ	Amphoe Si Thep	si-thep
+6707	67	หนองไผ่	Nong Phai	อำเภอหนองไผ่	Amphoe Nong Phai	nong-phai
+6708	67	บึงสามพัน	Bueng Sam Phan	อำเภอบึงสามพัน	Amphoe Bueng Sam Phan	bueng-sam-phan
+6709	67	น้ำหนาว	Nam Nao	อำเภอน้ำหนาว	Amphoe Nam Nao	nam-nao
+6710	67	วังโป่ง	Wang Pong	อำเภอวังโป่ง	Amphoe Wang Pong	wang-pong
+6711	67	เขาค้อ	Khao Kho	อำเภอเขาค้อ	Amphoe Khao Kho	khao-kho
+7001	70	เมืองราชบุรี	Mueang Ratchaburi	อำเภอเมืองราชบุรี	Amphoe Mueang Ratchaburi	mueang-ratchaburi
+7002	70	จอมบึง	Chom Bueng	อำเภอจอมบึง	Amphoe Chom Bueng	chom-bueng
+7003	70	สวนผึ้ง	Suan Phueng	อำเภอสวนผึ้ง	Amphoe Suan Phueng	suan-phueng
+7004	70	ดำเนินสะดวก	Damnoen Saduak	อำเภอดำเนินสะดวก	Amphoe Damnoen Saduak	damnoen-saduak
+7005	70	บ้านโป่ง	Ban Pong	อำเภอบ้านโป่ง	Amphoe Ban Pong	ban-pong
+7006	70	บางแพ	Bang Phae	อำเภอบางแพ	Amphoe Bang Phae	bang-phae
+7007	70	โพธาราม	Photharam	อำเภอโพธาราม	Amphoe Photharam	photharam
+7008	70	ปากท่อ	Pak Tho	อำเภอปากท่อ	Amphoe Pak Tho	pak-tho
+7009	70	วัดเพลง	Wat Phleng	อำเภอวัดเพลง	Amphoe Wat Phleng	wat-phleng
+7010	70	บ้านคา	Ban Kha	อำเภอบ้านคา	Amphoe Ban Kha	ban-kha
+7101	71	เมืองกาญจนบุรี	Mueang Kanchanaburi	อำเภอเมืองกาญจนบุรี	Amphoe Mueang Kanchanaburi	mueang-kanchanaburi
+7102	71	ไทรโยค	Sai Yok	อำเภอไทรโยค	Amphoe Sai Yok	sai-yok
+7103	71	บ่อพลอย	Bo Phloi	อำเภอบ่อพลอย	Amphoe Bo Phloi	bo-phloi
+7104	71	ศรีสวัสดิ์	Si Sawat	อำเภอศรีสวัสดิ์	Amphoe Si Sawat	si-sawat
+7105	71	ท่ามะกา	Tha Maka	อำเภอท่ามะกา	Amphoe Tha Maka	tha-maka
+7106	71	ท่าม่วง	Tha Muang	อำเภอท่าม่วง	Amphoe Tha Muang	tha-muang
+7107	71	ทองผาภูมิ	Thong Pha Phum	อำเภอทองผาภูมิ	Amphoe Thong Pha Phum	thong-pha-phum
+7108	71	สังขละบุรี	Sangkhla Buri	อำเภอสังขละบุรี	Amphoe Sangkhla Buri	sangkhla-buri
+7109	71	พนมทวน	Phanom Thuan	อำเภอพนมทวน	Amphoe Phanom Thuan	phanom-thuan
+7110	71	เลาขวัญ	Lao Khwan	อำเภอเลาขวัญ	Amphoe Lao Khwan	lao-khwan
+7111	71	ด่านมะขามเตี้ย	Dan Makham Tia	อำเภอด่านมะขามเตี้ย	Amphoe Dan Makham Tia	dan-makham-tia
+7112	71	หนองปรือ	Nong Prue	อำเภอหนองปรือ	Amphoe Nong Prue	nong-prue
+7113	71	ห้วยกระเจา	Huai Krachao	อำเภอห้วยกระเจา	Amphoe Huai Krachao	huai-krachao
+7201	72	เมืองสุพรรณบุรี	Mueang Suphan Buri	อำเภอเมืองสุพรรณบุรี	Amphoe Mueang Suphan Buri	mueang-suphan-buri
+7202	72	เดิมบางนางบวช	Doem Bang Nang Buat	อำเภอเดิมบางนางบวช	Amphoe Doem Bang Nang Buat	doem-bang-nang-buat
+7203	72	ด่านช้าง	Dan Chang	อำเภอด่านช้าง	Amphoe Dan Chang	dan-chang
+7204	72	บางปลาม้า	Bang Pla Ma	อำเภอบางปลาม้า	Amphoe Bang Pla Ma	bang-pla-ma
+7205	72	ศรีประจันต์	Si Prachan	อำเภอศรีประจันต์	Amphoe Si Prachan	si-prachan
+7206	72	ดอนเจดีย์	Don Chedi	อำเภอดอนเจดีย์	Amphoe Don Chedi	don-chedi
+7207	72	สองพี่น้อง	Song Phi Nong	อำเภอสองพี่น้อง	Amphoe Song Phi Nong	song-phi-nong
+7208	72	สามชุก	Sam Chuk	อำเภอสามชุก	Amphoe Sam Chuk	sam-chuk
+7209	72	อู่ทอง	U Thong	อำเภออู่ทอง	Amphoe U Thong	u-thong
+7210	72	หนองหญ้าไซ	Nong Ya Sai	อำเภอหนองหญ้าไซ	Amphoe Nong Ya Sai	nong-ya-sai
+7301	73	เมืองนครปฐม	Mueang Nakhon Pathom	อำเภอเมืองนครปฐม	Amphoe Mueang Nakhon Pathom	mueang-nakhon-pathom
+7302	73	กำแพงแสน	Kamphaeng Saen	อำเภอกำแพงแสน	Amphoe Kamphaeng Saen	kamphaeng-saen
+7303	73	นครชัยศรี	Nakhon Chai Si	อำเภอนครชัยศรี	Amphoe Nakhon Chai Si	nakhon-chai-si
+7304	73	ดอนตูม	Don Tum	อำเภอดอนตูม	Amphoe Don Tum	don-tum
+7305	73	บางเลน	Bang Len	อำเภอบางเลน	Amphoe Bang Len	bang-len
+7306	73	สามพราน	Sam Phran	อำเภอสามพราน	Amphoe Sam Phran	sam-phran
+7307	73	พุทธมณฑล	Phutthamonthon	อำเภอพุทธมณฑล	Amphoe Phutthamonthon	phutthamonthon
+7401	74	เมืองสมุทรสาคร	Mueang Samut Sakhon	อำเภอเมืองสมุทรสาคร	Amphoe Mueang Samut Sakhon	mueang-samut-sakhon
+7402	74	กระทุ่มแบน	Krathum Baen	อำเภอกระทุ่มแบน	Amphoe Krathum Baen	krathum-baen
+7403	74	บ้านแพ้ว	Ban Phaeo	อำเภอบ้านแพ้ว	Amphoe Ban Phaeo	ban-phaeo
+7501	75	เมืองสมุทรสงคราม	Mueang Samut Songkhram	อำเภอเมืองสมุทรสงคราม	Amphoe Mueang Samut Songkhram	mueang-samut-songkhram
+7502	75	บางคนที	Bang Khonthi	อำเภอบางคนที	Amphoe Bang Khonthi	bang-khonthi
+7503	75	อัมพวา	Amphawa	อำเภออัมพวา	Amphoe Amphawa	amphawa
+7601	76	เมืองเพชรบุรี	Mueang Phetchaburi	อำเภอเมืองเพชรบุรี	Amphoe Mueang Phetchaburi	mueang-phetchaburi
+7602	76	เขาย้อย	Khao Yoi	อำเภอเขาย้อย	Amphoe Khao Yoi	khao-yoi
+7603	76	หนองหญ้าปล้อง	Nong Ya Plong	อำเภอหนองหญ้าปล้อง	Amphoe Nong Ya Plong	nong-ya-plong
+7604	76	ชะอำ	Cha-am	อำเภอชะอำ	Amphoe Cha-am	cha-am
+7605	76	ท่ายาง	Tha Yang	อำเภอท่ายาง	Amphoe Tha Yang	tha-yang
+7606	76	บ้านลาด	Ban Lat	อำเภอบ้านลาด	Amphoe Ban Lat	ban-lat
+7607	76	บ้านแหลม	Ban Laem	อำเภอบ้านแหลม	Amphoe Ban Laem	ban-laem
+7608	76	แก่งกระจาน	Kaeng Krachan	อำเภอแก่งกระจาน	Amphoe Kaeng Krachan	kaeng-krachan
+7701	77	เมืองประจวบคีรีขันธ์	Mueang Prachuap Khiri Khan	อำเภอเมืองประจวบคีรีขันธ์	Amphoe Mueang Prachuap Khiri Khan	mueang-prachuap-khiri-khan
+7702	77	กุยบุรี	Kui Buri	อำเภอกุยบุรี	Amphoe Kui Buri	kui-buri
+7703	77	ทับสะแก	Thap Sakae	อำเภอทับสะแก	Amphoe Thap Sakae	thap-sakae
+7704	77	บางสะพาน	Bang Saphan	อำเภอบางสะพาน	Amphoe Bang Saphan	bang-saphan
+7705	77	บางสะพานน้อย	Bang Saphan Noi	อำเภอบางสะพานน้อย	Amphoe Bang Saphan Noi	bang-saphan-noi
+7706	77	ปราณบุรี	Pran Buri	อำเภอปราณบุรี	Amphoe Pran Buri	pran-buri
+7707	77	หัวหิน	Hua Hin	อำเภอหัวหิน	Amphoe Hua Hin	hua-hin
+7708	77	สามร้อยยอด	Sam Roi Yot	อำเภอสามร้อยยอด	Amphoe Sam Roi Yot	sam-roi-yot
+8001	80	เมืองนครศรีธรรมราช	Mueang Nakhon Si Thammarat	อำเภอเมืองนครศรีธรรมราช	Amphoe Mueang Nakhon Si Thammarat	mueang-nakhon-si-thammarat
+8002	80	พรหมคีรี	Phrom Khiri	อำเภอพรหมคีรี	Amphoe Phrom Khiri	phrom-khiri
+8003	80	ลานสกา	Lan Saka	อำเภอลานสกา	Amphoe Lan Saka	lan-saka
+8004	80	ฉวาง	Chawang	อำเภอฉวาง	Amphoe Chawang	chawang
+8005	80	พิปูน	Phipun	อำเภอพิปูน	Amphoe Phipun	phipun
+8006	80	เชียรใหญ่	Chian Yai	อำเภอเชียรใหญ่	Amphoe Chian Yai	chian-yai
+8007	80	ชะอวด	Cha-uat	อำเภอชะอวด	Amphoe Cha-uat	cha-uat
+8008	80	ท่าศาลา	Tha Sala	อำเภอท่าศาลา	Amphoe Tha Sala	tha-sala
+8009	80	ทุ่งสง	Thung Song	อำเภอทุ่งสง	Amphoe Thung Song	thung-song
+8010	80	นาบอน	Na Bon	อำเภอนาบอน	Amphoe Na Bon	na-bon
+8011	80	ทุ่งใหญ่	Thung Yai	อำเภอทุ่งใหญ่	Amphoe Thung Yai	thung-yai
+8012	80	ปากพนัง	Pak Phanang	อำเภอปากพนัง	Amphoe Pak Phanang	pak-phanang
+8013	80	ร่อนพิบูลย์	Ron Phibun	อำเภอร่อนพิบูลย์	Amphoe Ron Phibun	ron-phibun
+8014	80	สิชล	Sichon	อำเภอสิชล	Amphoe Sichon	sichon
+8015	80	ขนอม	Khanom	อำเภอขนอม	Amphoe Khanom	khanom
+8016	80	หัวไทร	Hua Sai	อำเภอหัวไทร	Amphoe Hua Sai	hua-sai
+8017	80	บางขัน	Bang Khan	อำเภอบางขัน	Amphoe Bang Khan	bang-khan
+8018	80	ถ้ำพรรณรา	Tham Phannara	อำเภอถ้ำพรรณรา	Amphoe Tham Phannara	tham-phannara
+8019	80	จุฬาภรณ์	Chulabhorn	อำเภอจุฬาภรณ์	Amphoe Chulabhorn	chulabhorn
+8020	80	พระพรหม	Phra Phrom	อำเภอพระพรหม	Amphoe Phra Phrom	phra-phrom
+8021	80	นบพิตำ	Nopphitam	อำเภอนบพิตำ	Amphoe Nopphitam	nopphitam
+8022	80	ช้างกลาง	Chang Klang	อำเภอช้างกลาง	Amphoe Chang Klang	chang-klang
+8023	80	เฉลิมพระเกียรติ	Chaloem Phra Kiat	อำเภอเฉลิมพระเกียรติ	Amphoe Chaloem Phra Kiat	chaloem-phra-kiat
+8101	81	เมืองกระบี่	Mueang Krabi	อำเภอเมืองกระบี่	Amphoe Mueang Krabi	mueang-krabi
+8102	81	เขาพนม	Khao Phanom	อำเภอเขาพนม	Amphoe Khao Phanom	khao-phanom
+8103	81	เกาะลันตา	Ko Lanta	อำเภอเกาะลันตา	Amphoe Ko Lanta	ko-lanta
+8104	81	คลองท่อม	Khlong Thom	อำเภอคลองท่อม	Amphoe Khlong Thom	khlong-thom
+8105	81	อ่าวลึก	Ao Luek	อำเภออ่าวลึก	Amphoe Ao Luek	ao-luek
+8106	81	ปลายพระยา	Plai Phraya	อำเภอปลายพระยา	Amphoe Plai Phraya	plai-phraya
+8107	81	ลำทับ	Lam Thap	อำเภอลำทับ	Amphoe Lam Thap	lam-thap
+8108	81	เหนือคลอง	Nuea Khlong	อำเภอเหนือคลอง	Amphoe Nuea Khlong	nuea-khlong
+8201	82	เมืองพังงา	Mueang Phang-nga	อำเภอเมืองพังงา	Amphoe Mueang Phang-nga	mueang-phang-nga
+8202	82	เกาะยาว	Ko Yao	อำเภอเกาะยาว	Amphoe Ko Yao	ko-yao
+8203	82	กะปง	Kapong	อำเภอกะปง	Amphoe Kapong	kapong
+8204	82	ตะกั่วทุ่ง	Takua Thung	อำเภอตะกั่วทุ่ง	Amphoe Takua Thung	takua-thung
+8205	82	ตะกั่วป่า	Takua Pa	อำเภอตะกั่วป่า	Amphoe Takua Pa	takua-pa
+8206	82	คุระบุรี	Khura Buri	อำเภอคุระบุรี	Amphoe Khura Buri	khura-buri
+8207	82	ทับปุด	Thap Put	อำเภอทับปุด	Amphoe Thap Put	thap-put
+8208	82	ท้ายเหมือง	Thai Mueang	อำเภอท้ายเหมือง	Amphoe Thai Mueang	thai-mueang
+8301	83	เมืองภูเก็ต	Mueang Phuket	อำเภอเมืองภูเก็ต	Amphoe Mueang Phuket	mueang-phuket
+8302	83	กะทู้	Kathu	อำเภอกะทู้	Amphoe Kathu	kathu
+8303	83	ถลาง	Thalang	อำเภอถลาง	Amphoe Thalang	thalang
+8401	84	เมืองสุราษฎร์ธานี	Mueang Surat Thani	อำเภอเมืองสุราษฎร์ธานี	Amphoe Mueang Surat Thani	mueang-surat-thani
+8402	84	กาญจนดิษฐ์	Kanchanadit	อำเภอกาญจนดิษฐ์	Amphoe Kanchanadit	kanchanadit
+8403	84	ดอนสัก	Don Sak	อำเภอดอนสัก	Amphoe Don Sak	don-sak
+8404	84	เกาะสมุย	Ko Samui	อำเภอเกาะสมุย	Amphoe Ko Samui	ko-samui
+8405	84	เกาะพะงัน	Ko Pha-ngan	อำเภอเกาะพะงัน	Amphoe Ko Pha-ngan	ko-pha-ngan
+8406	84	ไชยา	Chaiya	อำเภอไชยา	Amphoe Chaiya	chaiya
+8407	84	ท่าชนะ	Tha Chana	อำเภอท่าชนะ	Amphoe Tha Chana	tha-chana
+8408	84	คีรีรัฐนิคม	Khiri Rat Nikhom	อำเภอคีรีรัฐนิคม	Amphoe Khiri Rat Nikhom	khiri-rat-nikhom
+8409	84	บ้านตาขุน	Ban Ta Khun	อำเภอบ้านตาขุน	Amphoe Ban Ta Khun	ban-ta-khun
+8410	84	พนม	Phanom	อำเภอพนม	Amphoe Phanom	phanom
+8411	84	ท่าฉาง	Tha Chang	อำเภอท่าฉาง	Amphoe Tha Chang	tha-chang
+8412	84	บ้านนาสาร	Ban Na San	อำเภอบ้านนาสาร	Amphoe Ban Na San	ban-na-san
+8413	84	บ้านนาเดิม	Ban Na Doem	อำเภอบ้านนาเดิม	Amphoe Ban Na Doem	ban-na-doem
+8414	84	เคียนซา	Khian Sa	อำเภอเคียนซา	Amphoe Khian Sa	khian-sa
+8415	84	เวียงสระ	Wiang Sa	อำเภอเวียงสระ	Amphoe Wiang Sa	wiang-sa
+8416	84	พระแสง	Phrasaeng	อำเภอพระแสง	Amphoe Phrasaeng	phrasaeng
+8417	84	พุนพิน	Phunphin	อำเภอพุนพิน	Amphoe Phunphin	phunphin
+8418	84	ชัยบุรี	Chai Buri	อำเภอชัยบุรี	Amphoe Chai Buri	chai-buri
+8419	84	วิภาวดี	Vibhavadi	อำเภอวิภาวดี	Amphoe Vibhavadi	vibhavadi
+8501	85	เมืองระนอง	Mueang Ranong	อำเภอเมืองระนอง	Amphoe Mueang Ranong	mueang-ranong
+8502	85	ละอุ่น	La-un	อำเภอละอุ่น	Amphoe La-un	la-un
+8503	85	กะเปอร์	Kapoe	อำเภอกะเปอร์	Amphoe Kapoe	kapoe
+8504	85	กระบุรี	Kra Buri	อำเภอกระบุรี	Amphoe Kra Buri	kra-buri
+8505	85	สุขสำราญ	Suk Samran	อำเภอสุขสำราญ	Amphoe Suk Samran	suk-samran
+8601	86	เมืองชุมพร	Mueang Chumphon	อำเภอเมืองชุมพร	Amphoe Mueang Chumphon	mueang-chumphon
+8602	86	ท่าแซะ	Tha Sae	อำเภอท่าแซะ	Amphoe Tha Sae	tha-sae
+8603	86	ปะทิว	Pathio	อำเภอปะทิว	Amphoe Pathio	pathio
+8604	86	หลังสวน	Lang Suan	อำเภอหลังสวน	Amphoe Lang Suan	lang-suan
+8605	86	ละแม	Lamae	อำเภอละแม	Amphoe Lamae	lamae
+8606	86	พะโต๊ะ	Phato	อำเภอพะโต๊ะ	Amphoe Phato	phato
+8607	86	สวี	Sawi	อำเภอสวี	Amphoe Sawi	sawi
+8608	86	ทุ่งตะโก	Thung Tako	อำเภอทุ่งตะโก	Amphoe Thung Tako	thung-tako
+9001	90	เมืองสงขลา	Mueang Songkhla	อำเภอเมืองสงขลา	Amphoe Mueang Songkhla	mueang-songkhla
+9002	90	สทิงพระ	Sathing Phra	อำเภอสทิงพระ	Amphoe Sathing Phra	sathing-phra
+9003	90	จะนะ	Chana	อำเภอจะนะ	Amphoe Chana	chana
+9004	90	นาทวี	Na Thawi	อำเภอนาทวี	Amphoe Na Thawi	na-thawi
+9005	90	เทพา	Thepha	อำเภอเทพา	Amphoe Thepha	thepha
+9006	90	สะบ้าย้อย	Saba Yoi	อำเภอสะบ้าย้อย	Amphoe Saba Yoi	saba-yoi
+9007	90	ระโนด	Ranot	อำเภอระโนด	Amphoe Ranot	ranot
+9008	90	กระแสสินธุ์	Krasae Sin	อำเภอกระแสสินธุ์	Amphoe Krasae Sin	krasae-sin
+9009	90	รัตภูมิ	Rattaphum	อำเภอรัตภูมิ	Amphoe Rattaphum	rattaphum
+9010	90	สะเดา	Sadao	อำเภอสะเดา	Amphoe Sadao	sadao
+9011	90	หาดใหญ่	Hat Yai	อำเภอหาดใหญ่	Amphoe Hat Yai	hat-yai
+9012	90	นาหม่อม	Na Mom	อำเภอนาหม่อม	Amphoe Na Mom	na-mom
+9013	90	ควนเนียง	Khuan Niang	อำเภอควนเนียง	Amphoe Khuan Niang	khuan-niang
+9014	90	บางกล่ำ	Bang Klam	อำเภอบางกล่ำ	Amphoe Bang Klam	bang-klam
+9015	90	สิงหนคร	Singhanakhon	อำเภอสิงหนคร	Amphoe Singhanakhon	singhanakhon
+9016	90	คลองหอยโข่ง	Khlong Hoi Khong	อำเภอคลองหอยโข่ง	Amphoe Khlong Hoi Khong	khlong-hoi-khong
+9101	91	เมืองสตูล	Mueang Satun	อำเภอเมืองสตูล	Amphoe Mueang Satun	mueang-satun
+9102	91	ควนโดน	Khuan Don	อำเภอควนโดน	Amphoe Khuan Don	khuan-don
+9103	91	ควนกาหลง	Khuan Kalong	อำเภอควนกาหลง	Amphoe Khuan Kalong	khuan-kalong
+9104	91	ท่าแพ	Tha Phae	อำเภอท่าแพ	Amphoe Tha Phae	tha-phae
+9105	91	ละงู	La-ngu	อำเภอละงู	Amphoe La-ngu	la-ngu
+9106	91	ทุ่งหว้า	Thung Wa	อำเภอทุ่งหว้า	Amphoe Thung Wa	thung-wa
+9107	91	มะนัง	Manang	อำเภอมะนัง	Amphoe Manang	manang
+9201	92	เมืองตรัง	Mueang Trang	อำเภอเมืองตรัง	Amphoe Mueang Trang	mueang-trang
+9202	92	กันตัง	Kantang	อำเภอกันตัง	Amphoe Kantang	kantang
+9203	92	ย่านตาขาว	Yan Ta Khao	อำเภอย่านตาขาว	Amphoe Yan Ta Khao	yan-ta-khao
+9204	92	ปะเหลียน	Palian	อำเภอปะเหลียน	Amphoe Palian	palian
+9205	92	สิเกา	Sikao	อำเภอสิเกา	Amphoe Sikao	sikao
+9206	92	ห้วยยอด	Huai Yot	อำเภอห้วยยอด	Amphoe Huai Yot	huai-yot
+9207	92	วังวิเศษ	Wang Wiset	อำเภอวังวิเศษ	Amphoe Wang Wiset	wang-wiset
+9208	92	นาโยง	Na Yong	อำเภอนาโยง	Amphoe Na Yong	na-yong
+9209	92	รัษฎา	Ratsada	อำเภอรัษฎา	Amphoe Ratsada	ratsada
+9210	92	หาดสำราญ	Hat Samran	อำเภอหาดสำราญ	Amphoe Hat Samran	hat-samran
+9301	93	เมืองพัทลุง	Mueang Phatthalung	อำเภอเมืองพัทลุง	Amphoe Mueang Phatthalung	mueang-phatthalung
+9302	93	กงหรา	Kong Ra	อำเภอกงหรา	Amphoe Kong Ra	kong-ra
+9303	93	เขาชัยสน	Khao Chaison	อำเภอเขาชัยสน	Amphoe Khao Chaison	khao-chaison
+9304	93	ตะโหมด	Tamot	อำเภอตะโหมด	Amphoe Tamot	tamot
+9305	93	ควนขนุน	Khuan Khanun	อำเภอควนขนุน	Amphoe Khuan Khanun	khuan-khanun
+9306	93	ปากพะยูน	Pak Phayun	อำเภอปากพะยูน	Amphoe Pak Phayun	pak-phayun
+9307	93	ศรีบรรพต	Si Banphot	อำเภอศรีบรรพต	Amphoe Si Banphot	si-banphot
+9308	93	ป่าบอน	Pa Bon	อำเภอป่าบอน	Amphoe Pa Bon	pa-bon
+9309	93	บางแก้ว	Bang Kaeo	อำเภอบางแก้ว	Amphoe Bang Kaeo	bang-kaeo
+9310	93	ป่าพะยอม	Pa Phayom	อำเภอป่าพะยอม	Amphoe Pa Phayom	pa-phayom
+9311	93	ศรีนครินทร์	Srinagarindra	อำเภอศรีนครินทร์	Amphoe Srinagarindra	srinagarindra
+9401	94	เมืองปัตตานี	Mueang Pattani	อำเภอเมืองปัตตานี	Amphoe Mueang Pattani	mueang-pattani
+9402	94	โคกโพธิ์	Khok Pho	อำเภอโคกโพธิ์	Amphoe Khok Pho	khok-pho
+9403	94	หนองจิก	Nong Chik	อำเภอหนองจิก	Amphoe Nong Chik	nong-chik
+9404	94	ปะนาเระ	Panare	อำเภอปะนาเระ	Amphoe Panare	panare
+9405	94	มายอ	Mayo	อำเภอมายอ	Amphoe Mayo	mayo
+9406	94	ทุ่งยางแดง	Thung Yang Daeng	อำเภอทุ่งยางแดง	Amphoe Thung Yang Daeng	thung-yang-daeng
+9407	94	สายบุรี	Sai Buri	อำเภอสายบุรี	Amphoe Sai Buri	sai-buri
+9408	94	ไม้แก่น	Mai Kaen	อำเภอไม้แก่น	Amphoe Mai Kaen	mai-kaen
+9409	94	ยะหริ่ง	Yaring	อำเภอยะหริ่ง	Amphoe Yaring	yaring
+9410	94	ยะรัง	Yarang	อำเภอยะรัง	Amphoe Yarang	yarang
+9411	94	กะพ้อ	Kapho	อำเภอกะพ้อ	Amphoe Kapho	kapho
+9412	94	แม่ลาน	Mae Lan	อำเภอแม่ลาน	Amphoe Mae Lan	mae-lan
+9501	95	เมืองยะลา	Mueang Yala	อำเภอเมืองยะลา	Amphoe Mueang Yala	mueang-yala
+9502	95	เบตง	Betong	อำเภอเบตง	Amphoe Betong	betong
+9503	95	บันนังสตา	Bannang Sata	อำเภอบันนังสตา	Amphoe Bannang Sata	bannang-sata
+9504	95	ธารโต	Than To	อำเภอธารโต	Amphoe Than To	than-to
+9505	95	ยะหา	Yaha	อำเภอยะหา	Amphoe Yaha	yaha
+9506	95	รามัน	Raman	อำเภอรามัน	Amphoe Raman	raman
+9507	95	กาบัง	Kabang	อำเภอกาบัง	Amphoe Kabang	kabang
+9508	95	กรงปินัง	Krong Pinang	อำเภอกรงปินัง	Amphoe Krong Pinang	krong-pinang
+9601	96	เมืองนราธิวาส	Mueang Narathiwat	อำเภอเมืองนราธิวาส	Amphoe Mueang Narathiwat	mueang-narathiwat
+9602	96	ตากใบ	Tak Bai	อำเภอตากใบ	Amphoe Tak Bai	tak-bai
+9603	96	บาเจาะ	Bacho	อำเภอบาเจาะ	Amphoe Bacho	bacho
+9604	96	ยี่งอ	Yi-ngo	อำเภอยี่งอ	Amphoe Yi-ngo	yi-ngo
+9605	96	ระแงะ	Ra-ngae	อำเภอระแงะ	Amphoe Ra-ngae	ra-ngae
+9606	96	รือเสาะ	Rueso	อำเภอรือเสาะ	Amphoe Rueso	rueso
+9607	96	ศรีสาคร	Si Sakhon	อำเภอศรีสาคร	Amphoe Si Sakhon	si-sakhon
+9608	96	แว้ง	Waeng	อำเภอแว้ง	Amphoe Waeng	waeng
+9609	96	สุคิริน	Sukhirin	อำเภอสุคิริน	Amphoe Sukhirin	sukhirin
+9610	96	สุไหงโก-ลก	Su-ngai Kolok	อำเภอสุไหงโก-ลก	Amphoe Su-ngai Kolok	su-ngai-kolok
+9611	96	สุไหงปาดี	Su-ngai Padi	อำเภอสุไหงปาดี	Amphoe Su-ngai Padi	su-ngai-padi
+9612	96	จะแนะ	Chanae	อำเภอจะแนะ	Amphoe Chanae	chanae
+9613	96	เจาะไอร้อง	Cho-airong	อำเภอเจาะไอร้อง	Amphoe Cho-airong	cho-airong
