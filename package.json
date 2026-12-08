@@ -1,6 +1,6 @@
 {
   "name": "@nakorncode/thai-geo-db",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Thailand provinces, districts, subdistricts and postal codes with DOPA codes, as static JSON data with a tiny lookup API. Based on the ThepExcel dataset.",
   "type": "module",
   "exports": {
