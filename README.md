@@ -54,6 +54,8 @@ https://raw.githubusercontent.com/nakorncode/thai-geo-db/main/dist/relational/pr
 https://cdn.jsdelivr.net/gh/nakorncode/thai-geo-db@main/dist/relational/provinces.json
 ```
 
+jsDelivr ไม่ให้บริการไฟล์ `.xlsx` ให้ใช้ลิงก์ `raw.githubusercontent.com` สำหรับไฟล์ Excel
+
 `main` คือข้อมูลล่าสุดเสมอ ถ้าใช้ใน production ให้เปลี่ยน `main` เป็น tag ของ [release](https://github.com/nakorncode/thai-geo-db/releases) หรือ commit hash เพื่อไม่ให้ข้อมูลเปลี่ยนเองโดยไม่รู้ตัว
 
 ## ใช้ผ่าน npm
