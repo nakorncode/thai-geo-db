@@ -7,3 +7,6 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+*.tgz
+__pycache__/
+custom/

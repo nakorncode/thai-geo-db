@@ -6,6 +6,7 @@ import { checkbox, confirm, input } from '@inquirer/prompts';
 import { ALL_FORMATS, DEFAULT_OUTPUT_DIR, DEFAULT_SLUG_STYLE, DEFAULT_SOURCE, DEFAULT_SQL_OPTIONS, DEFAULT_TABLE_NAME, SLUG_STYLES } from './defaults.js';
 import { extractPostalCodesFromXlsx } from './extract.js';
 import { generateOutputs, readCanonicalRecords, writeCanonicalRecords } from './generate.js';
+import { DEFAULT_SOURCE_URL, updateSource } from './update.js';
 
 const require = createRequire(import.meta.url);
 const { version } = require('../package.json');
@@ -61,6 +62,18 @@ program
     for (const filePath of written) {
       console.log(`- ${filePath}`);
     }
+  });
+
+program
+  .command('update')
+  .description('Download the latest ThepExcel workbook and rebuild every output when it changed.')
+  .option('--url <url>', 'workbook URL', DEFAULT_SOURCE_URL)
+  .option('-s, --source <path>', 'committed source XLSX path', DEFAULT_SOURCE)
+  .option('-t, --table <name>', 'Excel table name', DEFAULT_TABLE_NAME)
+  .option('-o, --output-dir <dir>', 'output directory', DEFAULT_OUTPUT_DIR)
+  .option('--check', 'report the difference without writing any file', false)
+  .action(async (options) => {
+    await updateSource(options);
   });
 
 program

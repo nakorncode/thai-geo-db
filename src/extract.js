@@ -3,20 +3,36 @@ import { normalizeRecords, normalizeText } from './normalize.js';
 
 const HEADER_ALIASES = {
   tambonId: ['tambonid', 'subdistrictid'],
-  provinceId: ['provinceid'],
   province: ['province', 'provincethai', 'จังหวัด'],
   provinceEn: ['provinceeng', 'provinceen'],
-  districtId: ['districtid'],
+  provinceFull: ['provincethai'],
+  provinceFullEn: ['provinceeng'],
+  provinceId: ['provinceid'],
   district: ['districtthaishort', 'district', 'districtthai', 'อำเภอ', 'อําเภอ', 'เขต'],
   districtEn: ['districtengshort', 'districteng', 'districten'],
+  districtFull: ['districtthai'],
+  districtFullEn: ['districteng'],
+  districtId: ['districtid'],
   subdistrict: ['tambonthaishort', 'subdistrict', 'tambonthai', 'ตำบล', 'ตําบล', 'แขวง'],
   subdistrictEn: ['tambonengshort', 'subdistricteng', 'tamboneng', 'subdistricten'],
+  subdistrictFull: ['tambonthai'],
+  subdistrictFullEn: ['tamboneng'],
   postalCode: ['postalcode', 'post_code', 'postcode', 'zip', 'zipcode', 'รหัสไปรษณีย์'],
-  region: ['ภูมิภาคอย่างเป็นทางการ', 'region'],
-  regionGroup: ['ภูมิภาคแบบสี่ภูมิภาค', 'ภูมิภาคแบบสี่ภาคีภาค', 'regiongroup'],
-  tourismRegion: ['ภูมิภาคการท่องเที่ยวแห่งประเทศไทย', 'ภูมิภาคท่องเที่ยวแห่งประเทศไทย', 'tourismregion'],
-  bangkokMetropolitan: ['กรุงเทพปริมณฑลต่างจังหวัด', 'bangkokmetropolitan']
+  postalCodeMain: ['postcodemain'],
+  postalCodeAll: ['postcodeall'],
+  region: ['ภูมิภาคอย่างเป็นทางการ'],
+  regionFourGroups: ['ภูมิภาคแบบสี่ภูมิภาค'],
+  regionTourism: ['ภูมิภาคการท่องเที่ยวแห่งประเทศไทย', 'ภูมิภาคท่องเที่ยวแห่งประเทศไทย'],
+  regionMetropolitan: ['กรุงเทพปริมณฑลต่างจังหวัด']
 };
+
+const JOINED_FIELDS = [
+  'provinceEn', 'provinceFull', 'provinceFullEn', 'provinceId',
+  'districtEn', 'districtFull', 'districtFullEn', 'districtId',
+  'subdistrictEn', 'subdistrictFull', 'subdistrictFullEn',
+  'postalCodeMain', 'postalCodeAll',
+  'region', 'regionFourGroups', 'regionTourism', 'regionMetropolitan'
+];
 
 export async function extractPostalCodesFromXlsx(sourcePath, options = {}) {
   const tableName = options.tableName ?? options.table ?? 'รหัสไปรษณีย์';
@@ -41,26 +57,18 @@ export async function extractPostalCodesFromXlsx(sourcePath, options = {}) {
 
   const tambonDatabase = readTambonDatabase(workbook);
   const rawRows = rows.slice(1).map((row) => {
-    // DOPA codes come from the tambon master row for this TambonID, never from the
-    // postal row itself; an unmatched row keeps them null instead of a guess.
-    const tambon = lookupTambon(tambonDatabase, row, headerMap.tambonId);
-
-    return {
-      provinceId: tambon?.provinceId,
+    const joined = (field) => valueWithTambonFallback(row, headerMap[field], tambonDatabase, headerMap.tambonId, field);
+    const record = {
+      tambonId: headerMap.tambonId === undefined ? undefined : row[headerMap.tambonId],
       province: row[headerMap.province],
-      provinceEn: valueWithTambonFallback(row, headerMap.provinceEn, tambon, 'provinceEn'),
-      districtId: tambon?.districtId,
       district: row[headerMap.district],
-      districtEn: valueWithTambonFallback(row, headerMap.districtEn, tambon, 'districtEn'),
-      subdistrictId: tambon?.subdistrictId,
       subdistrict: row[headerMap.subdistrict],
-      subdistrictEn: valueWithTambonFallback(row, headerMap.subdistrictEn, tambon, 'subdistrictEn'),
-      postalCode: row[headerMap.postalCode],
-      region: valueWithTambonFallback(row, headerMap.region, tambon, 'region'),
-      regionGroup: valueWithTambonFallback(row, headerMap.regionGroup, tambon, 'regionGroup'),
-      tourismRegion: valueWithTambonFallback(row, headerMap.tourismRegion, tambon, 'tourismRegion'),
-      bangkokMetropolitan: valueWithTambonFallback(row, headerMap.bangkokMetropolitan, tambon, 'bangkokMetropolitan')
+      postalCode: row[headerMap.postalCode]
     };
+    for (const field of JOINED_FIELDS) {
+      record[field] = joined(field);
+    }
+    return record;
   });
 
   return normalizeRecords(rawRows, { slugStyle: options.slugStyle });
@@ -89,39 +97,25 @@ function readTambonDatabase(workbook) {
       continue;
     }
 
-    tambons.set(tambonId, {
-      provinceId: columnValue(row, headerMap.provinceId),
-      districtId: columnValue(row, headerMap.districtId),
-      subdistrictId: columnValue(row, headerMap.tambonId),
-      region: columnValue(row, headerMap.region),
-      regionGroup: columnValue(row, headerMap.regionGroup),
-      tourismRegion: columnValue(row, headerMap.tourismRegion),
-      bangkokMetropolitan: columnValue(row, headerMap.bangkokMetropolitan),
-      provinceEn: columnValue(row, headerMap.provinceEn) ?? '',
-      districtEn: columnValue(row, headerMap.districtEn) ?? '',
-      subdistrictEn: columnValue(row, headerMap.subdistrictEn) ?? ''
-    });
+    const entry = {};
+    for (const field of JOINED_FIELDS) {
+      entry[field] = headerMap[field] === undefined ? '' : row[headerMap[field]];
+    }
+    tambons.set(tambonId, entry);
   }
 
   return tambons;
 }
 
-function columnValue(row, columnIndex) {
-  return columnIndex === undefined ? undefined : row[columnIndex];
-}
-
-function lookupTambon(tambonDatabase, row, tambonIdColumnIndex) {
-  if (tambonIdColumnIndex === undefined) {
-    return undefined;
-  }
-  return tambonDatabase.get(normalizeText(row[tambonIdColumnIndex]));
-}
-
-function valueWithTambonFallback(row, columnIndex, tambon, field) {
+function valueWithTambonFallback(row, columnIndex, tambonDatabase, tambonIdColumnIndex, field) {
   if (columnIndex !== undefined) {
     return row[columnIndex];
   }
-  return tambon?.[field];
+  if (tambonIdColumnIndex === undefined) {
+    return undefined;
+  }
+  const tambonId = normalizeText(row[tambonIdColumnIndex]);
+  return tambonDatabase.get(tambonId)?.[field];
 }
 
 function findWorkbookTable(workbook, tableName) {
@@ -230,18 +224,21 @@ function normalizeHeader(value) {
 }
 
 function normalizeCellValue(value) {
-  if (value && typeof value === 'object') {
-    if ('text' in value) {
-      return value.text;
-    }
-    if ('result' in value) {
-      return value.result;
-    }
-    if ('richText' in value) {
-      return value.richText.map((part) => part.text).join('');
-    }
+  if (!value || typeof value !== 'object' || value instanceof Date) {
+    return value;
   }
-  return value;
+  if ('richText' in value) {
+    return value.richText.map((part) => part.text).join('');
+  }
+  if ('error' in value) {
+    // Kept visible so that validation can refuse it.
+    return value.error;
+  }
+  if ('text' in value) {
+    return normalizeCellValue(value.text);
+  }
+  // A formula without a cached result reads as empty.
+  return normalizeCellValue(value.result ?? '');
 }
 
 function parseRange(ref) {

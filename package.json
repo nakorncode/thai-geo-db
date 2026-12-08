@@ -1,41 +1,86 @@
 {
-  "name": "thai-geo-db",
+  "name": "@nakorncode/thai-geo-db",
   "version": "2.0.0",
-  "description": "Extract Thai geography data with DOPA province, district, and subdistrict codes plus region fields from XLSX, and generate JSON, YAML, CSV, SQL, MongoDB, and plain text outputs.",
+  "description": "Thailand provinces, districts, subdistricts and postal codes with DOPA codes, as static JSON data with a tiny lookup API. Based on the ThepExcel dataset.",
   "type": "module",
-  "bin": {
-    "thai-geo-db": "./src/cli.js"
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./provinces.json": "./dist/relational/provinces.json",
+    "./districts.json": "./dist/relational/districts.json",
+    "./subdistricts.json": "./dist/relational/subdistricts.json",
+    "./postal-codes.json": "./dist/relational/postal-codes.json",
+    "./records.json": "./dist/thai-postal-codes.json",
+    "./tree.json": "./dist/thai-postal-codes.tree.min.json",
+    "./package.json": "./package.json"
   },
+  "types": "./lib/index.d.ts",
   "files": [
-    "src",
-    "dist",
+    "lib",
+    "dist/relational/*.json",
+    "dist/thai-postal-codes.json",
+    "dist/thai-postal-codes.tree.min.json",
+    "CHANGELOG.md",
     "README.md",
     "README.en.md",
     "LICENSE"
   ],
+  "sideEffects": false,
   "scripts": {
-    "extract": "node src/cli.js extract --source sources/thai-postal-codes.xlsx --table \"รหัสไปรษณีย์\"",
+    "extract": "node src/cli.js extract",
     "build:outputs": "node src/cli.js build",
+    "build": "npm run extract && npm run build:outputs",
+    "update": "node src/cli.js update",
     "wizard": "node src/cli.js wizard",
-    "test": "node --test"
+    "test": "node --test",
+    "verify:dist": "node scripts/verify-dist.mjs",
+    "verify:formats": "python scripts/verify-formats.py",
+    "verify:databases": "node scripts/verify-databases.mjs",
+    "verify:package": "node scripts/verify-package.mjs"
   },
   "keywords": [
     "thai",
+    "thailand",
     "geography",
+    "address",
     "postal-code",
-    "xlsx",
-    "sql",
-    "mongodb",
-    "json",
-    "yaml"
+    "zipcode",
+    "province",
+    "district",
+    "subdistrict",
+    "tambon",
+    "amphoe",
+    "changwat",
+    "dataset",
+    "json"
   ],
   "author": "NakornCode",
   "license": "MIT",
-  "dependencies": {
-    "@inquirer/prompts": "^7.10.1",
-    "commander": "^14.0.1",
-    "exceljs": "^4.4.0",
-    "yaml": "^2.8.1"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nakorncode/thai-geo-db.git"
   },
-  "devDependencies": {}
+  "homepage": "https://github.com/nakorncode/thai-geo-db#readme",
+  "bugs": {
+    "url": "https://github.com/nakorncode/thai-geo-db/issues"
+  },
+  "engines": {
+    "node": ">=20.10"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@inquirer/prompts": "^7.10.1",
+    "commander": "^14.0.3",
+    "esbuild": "^0.28.2",
+    "exceljs": "^4.4.0",
+    "hyparquet": "^1.34.3",
+    "hyparquet-writer": "^0.18.6",
+    "jszip": "^3.10.2",
+    "typescript": "^7.0.2",
+    "yaml": "^2.9.1"
+  }
 }

@@ -1,0 +1,47 @@
+name: Check source data
+
+on:
+  schedule:
+    - cron: '0 2 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24.x
+          cache: npm
+      - run: npm ci
+
+      - name: Compare with the latest ThepExcel workbook
+        id: update
+        shell: bash
+        run: node src/cli.js update --check | tee update.log
+
+      - name: Open an issue when the data changed
+        if: steps.update.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="ThepExcel source data changed"
+          if [ -n "$(gh issue list --state open --search "$title in:title" --json number --jq '.[].number')" ]; then
+            echo "An issue is already open."
+            exit 0
+          fi
+          {
+            echo "The published ThepExcel workbook differs from \`sources/\`."
+            echo
+            echo '```'
+            head -n 80 update.log
+            echo '```'
+            echo
+            echo "Run \`npm run update && npm test\`, then commit \`sources/\` and \`dist/\`."
+          } > issue.md
+          gh issue create --title "$title" --body-file issue.md

@@ -1,27 +1,21 @@
+import { createHash } from 'node:crypto';
+import { RECORD_FIELDS } from './schema.js';
+
 export function normalizeText(value) {
   return String(value ?? '').replace(/\s+/g, ' ').trim();
+}
+
+export function splitPostalCodes(value) {
+  return normalizeText(value)
+    .split('/')
+    .map((part) => normalizePostalCode(part))
+    .filter((part) => part.length > 0);
 }
 
 export function normalizePostalCode(value) {
   const text = normalizeText(value).replace(/\.0$/, '');
   const digits = text.replace(/\D/g, '');
   return digits.length > 0 ? digits.padStart(5, '0') : text;
-}
-
-// DOPA codes (ProvinceID, DistrictID, TambonID) are whole numbers in the source
-// workbook, so anything that is not a whole number is a gap and stays null.
-export function normalizeCode(value) {
-  const text = normalizeText(value).replace(/\.0+$/, '');
-  if (!/^\d+$/.test(text)) {
-    return null;
-  }
-  return Number(text);
-}
-
-// Region columns keep the source Thai text as-is; an empty cell is a gap, not a value.
-function normalizeRegion(value) {
-  const text = normalizeText(value);
-  return text === '' ? null : text;
 }
 
 export function toSlug(value, style = 'slug-case') {
@@ -60,11 +54,26 @@ export function normalizeRecords(rows, options = {}) {
   for (const row of rows) {
     const province = normalizeText(row.province);
     const provinceEn = normalizeText(row.provinceEn);
+    const provinceId = normalizeText(row.provinceId);
     const district = normalizeText(row.district);
     const districtEn = normalizeText(row.districtEn);
+    const districtId = normalizeText(row.districtId);
     const subdistrict = normalizeText(row.subdistrict);
     const subdistrictEn = normalizeText(row.subdistrictEn);
+    const tambonId = normalizeText(row.tambonId);
     const postalCode = normalizePostalCode(row.postalCode);
+    const postalCodeMain = normalizePostalCode(row.postalCodeMain);
+    const postalCodeAll = splitPostalCodes(row.postalCodeAll);
+    const provinceFull = normalizeText(row.provinceFull);
+    const provinceFullEn = normalizeText(row.provinceFullEn);
+    const districtFull = normalizeText(row.districtFull);
+    const districtFullEn = normalizeText(row.districtFullEn);
+    const subdistrictFull = normalizeText(row.subdistrictFull);
+    const subdistrictFullEn = normalizeText(row.subdistrictFullEn);
+    const region = normalizeText(row.region);
+    const regionFourGroups = normalizeText(row.regionFourGroups);
+    const regionTourism = normalizeText(row.regionTourism);
+    const regionMetropolitan = normalizeText(row.regionMetropolitan);
 
     if (!province || !district || !subdistrict || !postalCode) {
       continue;
@@ -77,20 +86,28 @@ export function normalizeRecords(rows, options = {}) {
     seen.add(key);
 
     records.push({
-      provinceId: normalizeCode(row.provinceId),
       province,
       provinceEn,
-      districtId: normalizeCode(row.districtId),
+      provinceFull,
+      provinceFullEn,
+      provinceId,
       district,
       districtEn,
-      subdistrictId: normalizeCode(row.subdistrictId),
+      districtFull,
+      districtFullEn,
+      districtId,
       subdistrict,
       subdistrictEn,
+      subdistrictFull,
+      subdistrictFullEn,
+      tambonId,
       postalCode,
-      region: normalizeRegion(row.region),
-      regionGroup: normalizeRegion(row.regionGroup),
-      tourismRegion: normalizeRegion(row.tourismRegion),
-      bangkokMetropolitan: normalizeRegion(row.bangkokMetropolitan)
+      postalCodeMain,
+      postalCodeAll,
+      region,
+      regionFourGroups,
+      regionTourism,
+      regionMetropolitan
     });
   }
 
@@ -101,32 +118,77 @@ export function normalizeRecords(rows, options = {}) {
     a.postalCode.localeCompare(b.postalCode)
   ));
 
-  return records.map((record, index) => ({
-    id: index + 1,
-    provinceId: record.provinceId,
-    province: record.province,
-    provinceEn: record.provinceEn,
-    districtId: record.districtId,
-    district: record.district,
-    districtEn: record.districtEn,
-    subdistrictId: record.subdistrictId,
-    subdistrict: record.subdistrict,
-    subdistrictEn: record.subdistrictEn,
-    postalCode: record.postalCode,
-    region: record.region,
-    regionGroup: record.regionGroup,
-    tourismRegion: record.tourismRegion,
-    bangkokMetropolitan: record.bangkokMetropolitan,
-    provinceSlug: toSlug(record.provinceEn || record.province, slugStyle),
-    districtSlug: toSlug(record.districtEn || record.district, slugStyle),
-    subdistrictSlug: toSlug(record.subdistrictEn || record.subdistrict, slugStyle)
+  return disambiguateSubdistricts(records.map((record) => {
+    const provinceSlug = toSlug(record.provinceEn || record.province, slugStyle);
+    const districtSlug = toSlug(record.districtEn || record.district, slugStyle);
+    const subdistrictSlug = toSlug(record.subdistrictEn || record.subdistrict, slugStyle);
+
+    return {
+      ...record,
+      provinceSlug,
+      districtSlug,
+      subdistrictSlug
+    };
   }));
+}
+
+function subdistrictIdentity(record) {
+  return record.tambonId || [record.province, record.district, record.subdistrict].join('|');
+}
+
+function candidateSlug(record) {
+  return [record.provinceSlug, record.districtSlug, record.subdistrictSlug].join('/');
+}
+
+// Two subdistricts can share a name once English transliteration collapses them,
+// for example แม่คะ and แม่ข่า both becoming mae-kha. The parent path cannot tell
+// them apart, so a colliding subdistrict carries a stable suffix: its source id,
+// or a digest of its Thai name when the source carries no id.
+function disambiguateSubdistricts(records) {
+  const subdistrictsBySlug = new Map();
+  for (const record of records) {
+    const slug = candidateSlug(record);
+    if (!subdistrictsBySlug.has(slug)) {
+      subdistrictsBySlug.set(slug, new Map());
+    }
+    const group = subdistrictsBySlug.get(slug);
+    if (!group.has(subdistrictIdentity(record))) {
+      group.set(subdistrictIdentity(record), record);
+    }
+  }
+
+  const suffixByIdentity = new Map();
+  for (const group of subdistrictsBySlug.values()) {
+    if (group.size < 2) {
+      continue;
+    }
+    for (const [identity, record] of group) {
+      suffixByIdentity.set(identity, record.tambonId || stableDigest(record.subdistrict));
+    }
+  }
+
+  return records.map((record) => {
+    const suffix = suffixByIdentity.get(subdistrictIdentity(record));
+    const subdistrictSlug = suffix ? `${record.subdistrictSlug}-${suffix}` : record.subdistrictSlug;
+
+    const complete = {
+      ...record,
+      subdistrictSlug,
+      fullSlug: [record.provinceSlug, record.districtSlug, subdistrictSlug].join('/')
+    };
+
+    return Object.fromEntries(RECORD_FIELDS.map((field) => [field, complete[field]]));
+  });
+}
+
+function stableDigest(value) {
+  return createHash('sha1').update(normalizeText(value)).digest('hex').slice(0, 6);
 }
 
 function slugWords(value) {
   return normalizeText(value)
     .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[\u0300-\u036F]/g, '')
     .match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
 }
 

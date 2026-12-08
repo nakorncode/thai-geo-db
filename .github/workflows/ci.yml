@@ -2,19 +2,31 @@ name: CI
 
 on:
   push:
+    branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
-    runs-on: ubuntu-latest
+    name: test (node ${{ matrix.node-version }}, ${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
+        os: [ubuntu-latest]
         node-version: [22.x, 24.x]
+        include:
+          - os: windows-latest
+            node-version: 24.x
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -23,3 +35,38 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+
+  outputs:
+    name: outputs and package
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24.x
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: pip install -r scripts/requirements.txt
+      - name: dist matches the workbook
+        run: npm run verify:dist
+      - name: third-party readers agree on every format
+        run: npm run verify:formats
+      - name: packed npm package works for consumers
+        run: npm run verify:package -- --docker
+
+  databases:
+    name: import into ${{ matrix.engine }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [postgresql, mysql, mariadb, mssql, mongodb]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24.x
+      - run: node scripts/verify-databases.mjs ${{ matrix.engine }}

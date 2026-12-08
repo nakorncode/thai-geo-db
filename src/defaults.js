@@ -15,20 +15,13 @@ export const DEFAULT_SQL_OPTIONS = {
     postalCodes: 'postal_codes'
   },
   columns: {
-    id: 'id',
+    id: 'full_slug',
     province: 'province',
     provinceEn: 'province_en',
     district: 'district',
     districtEn: 'district_en',
     subdistrict: 'subdistrict',
     subdistrictEn: 'subdistrict_en',
-    provinceId: 'province_id',
-    districtId: 'district_id',
-    subdistrictId: 'subdistrict_id',
-    region: 'region',
-    regionGroup: 'region_group',
-    tourismRegion: 'tourism_region',
-    bangkokMetropolitan: 'bangkok_metropolitan',
     postalCode: 'postal_code'
   },
   dropTable: false,
@@ -53,7 +46,13 @@ export const ALL_FORMATS = [
   'csv',
   'txt',
   'yaml',
+  'xml',
+  'tree',
+  'xlsx',
+  'sqlite',
+  'parquet',
   'postgresql',
   'mysql',
+  'mssql',
   'mongodb'
 ];
