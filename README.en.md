@@ -23,7 +23,7 @@ The data comes from [ThepExcel](https://www.thepexcel.com/thailand-tambon-databa
 | `dist/thai-postal-codes.*` | Combined records; the xlsx and sqlite files also contain the relational tables |
 | `dist/thai-postal-codes.tree.json`, `.tree.min.json` | Nested province, district, subdistrict, postal codes |
 
-Direct links work with `https://raw.githubusercontent.com/nakorncode/thai-geo-db/main/<path>` or `https://cdn.jsdelivr.net/gh/nakorncode/thai-geo-db@main/<path>`. Replace `main` with a release tag or commit hash in production.
+Direct links work with `https://raw.githubusercontent.com/nakorncode/thai-geo-db/main/<path>` or `https://cdn.jsdelivr.net/gh/nakorncode/thai-geo-db@main/<path>`. jsDelivr refuses `.xlsx` files, so use the `raw.githubusercontent.com` link for Excel. Replace `main` with a release tag or commit hash in production.
 
 ## npm
 
